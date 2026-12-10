@@ -1,0 +1,21 @@
+section[id] { scroll-margin-top: 84px; }
+.section-head .theme-promise { margin-bottom: 14px; color: var(--text-bright); font-weight: 700; }
+.theme-gallery { display: grid; gap: 48px; }
+.theme-gallery .shot { display: block; text-decoration: none; }
+.theme-gallery .shot:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 6px; }
+.theme-gallery figcaption { margin-top: 16px; color: var(--text-muted); font-size: .95rem; }
+.theme-gallery figcaption strong { color: var(--text-bright); }
+.theme-gallery-note { max-width: 700px; margin: 28px auto 0; text-align: center; font-size: .85rem; color: var(--text-muted); }
+.forum-examples { display: grid; gap: 24px; min-width: 0; }
+.forum-examples .shot { display: block; }
+.forum-examples .shot:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 6px; }
+.forum-examples figcaption { margin-top: 10px; font-size: .85rem; color: var(--text-muted); }
+.feature-tag { display: block; color: #bba3fb; font-size: .72rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 12px; }
+@media (max-width: 560px) {
+  .theme-gallery { gap: 32px; }
+  .theme-gallery figcaption { font-size: .85rem; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .grid > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+.section-head h2 { text-wrap: balance; }
