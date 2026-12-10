@@ -1,4 +1,5 @@
 section[id] { scroll-margin-top: 84px; }
+.section-head .theme-promise { margin-bottom: 14px; color: var(--text-bright); font-weight: 700; }
 .theme-gallery { display: grid; gap: 48px; }
 .theme-gallery .shot { display: block; text-decoration: none; }
 .theme-gallery .shot:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 6px; }
