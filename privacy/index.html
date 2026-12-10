@@ -110,8 +110,9 @@
     <div class="summary">
       <h2>The short version</h2>
       <ul>
-        <li>We collect what we need to run your chats, calls and file sharing — and nothing for advertising.</li>
         <li>We don't sell your data, share it for advertising, or train AI models on your messages.</li>
+        <li>Hasht Cloud stores the <a href="#messages-and-files">messages and files you send</a> so we can deliver them and you can see your chat history.</li>
+        <li>We <a href="#calls">don't record voice or video calls</a>. We keep a record of who joined and when the call started and ended.</li>
         <li>The hasht apps contain no ads, ad SDKs or third-party analytics.</li>
         <li>If you connect an app to a <strong>self-hosted</strong> server, that server's operator controls your data there, not us.</li>
         <li>We ask for your birthday to check you're old enough to use hasht. It stays hidden from other people unless you choose to show it.</li>
@@ -181,10 +182,10 @@
 
     <h3>Account information</h3>
     <p>
-      When you create a Hasht Cloud account we collect your username, email address, birthday and
-      password (stored only as a salted hash). You may optionally add a display name, profile picture,
-      banner, bio, status and other profile details. Profile information is visible to other people on
-      the servers and in the channels you join.
+      To create a Hasht Cloud account, you provide a username, email address, birthday and
+      password. We store a salted hash of your password rather than the password itself. You can also
+      add a display name, profile picture, banner, bio, status and other profile details. Profile
+      information is visible to other people on the servers and in the channels you join.
     </p>
     <p>
       Your email address is never shown to other users. Your birthday is hidden from other users by
@@ -194,19 +195,19 @@
       for how we use your birthday.
     </p>
 
-    <h3>Content you create</h3>
+    <h3 id="messages-and-files">Messages, files and chat history</h3>
     <p>
-      We store the content you send so we can deliver it and show you your history: messages,
-      reactions, edits, files, images, voice messages and other attachments, along with the channels,
-      servers and direct conversations you create or join. File metadata (name, size, type and upload
-      time) is stored with each file. Content is visible to the people you share it with.
+      Hasht Cloud stores messages, reactions, edits and attachments, including images and voice
+      messages. This lets us deliver what you send and show your chat history. We also keep a record of
+      the channels, servers and direct conversations you create or join. Each uploaded file is stored
+      with its name, size, type and upload time. The people you share content with can see it.
     </p>
 
-    <h3>Contacts and social graph</h3>
+    <h3>Memberships, permissions and blocked users</h3>
     <p>
-      We store the servers and channels you belong to, the people you message, your roles and
-      permissions, and any users you block. We do <strong>not</strong> access or upload your phone's
-      address book.
+      Hasht Cloud records your server and channel memberships, who you have direct conversations with,
+      your roles and permissions, and who you've blocked. The apps don't access or upload your phone's
+      contacts.
     </p>
 
     <h3>Billing information</h3>
@@ -226,20 +227,19 @@
 
     <h3 id="diagnostics">Diagnostics and crash reports</h3>
     <p>
-      Hasht Cloud uses <a href="https://sentry.io/privacy/">Sentry</a> to detect and fix errors and
-      performance problems. When something goes wrong, a diagnostic report may be sent containing the
-      error and stack trace, the page or feature in use, timing information, device, OS and app or
-      browser version, IP address, and an internal user ID so we can follow up on a problem affecting
-      your account. Diagnostic reports are used only to keep the service working; they are not used for
-      advertising or profiling.
+      Hasht Cloud may send an error report to <a href="https://sentry.io/privacy/">Sentry</a> to help us
+      diagnose bugs and performance problems. The report may include the error and stack trace, the
+      page or feature in use, timing, your device and operating system, your app or browser version,
+      your IP address, and an internal account ID so we can investigate issues affecting your account.
+      We don't use these reports for advertising or profiling.
     </p>
 
     <h3 id="push">Push notifications</h3>
     <p>
       If you allow notifications on mobile, your device receives a push token from Apple (APNs) or
-      Google (Firebase Cloud Messaging). We store that token with your account so we can tell you about
-      new messages and incoming calls. Notification contents are delivered through Apple's or Google's
-      push service. When you sign out or turn notifications off, the token is unregistered.
+      Google (Firebase Cloud Messaging). We use that token to send alerts about new messages and calls
+      to your device. We store the token with your account, and Apple or Google delivers the
+      notification contents. When you sign out or turn notifications off, we unregister the token.
     </p>
     <p>
       If you use a self-hosted server, that server may deliver its notifications through a hasht relay,
@@ -291,7 +291,7 @@
 
     <h2 id="use">6. How we use information</h2>
     <ul>
-      <li><strong>To provide the service</strong> — delivering messages, files and calls, syncing across your devices, and sending notifications.</li>
+      <li><strong>To deliver what you send</strong> — sending messages and files, connecting calls, syncing your history across devices, and delivering notifications.</li>
       <li><strong>To keep it safe</strong> — preventing spam, abuse and fraud, enforcing our terms, and responding to reports.</li>
       <li><strong>To check your age</strong> — making sure everyone who creates or keeps an account meets the minimum age (see <a href="#children">Children and age checks</a>).</li>
       <li><strong>To keep it working</strong> — diagnosing errors, monitoring performance and capacity, and fixing bugs.</li>
