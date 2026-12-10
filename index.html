@@ -6,8 +6,7 @@
   <title>hasht: chat that stays yours</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
-  <link rel="stylesheet" href="/assets/theme-showcase.css" />
-  <script src="/assets/theme-showcase.js" defer></script>
+  <link rel="stylesheet" href="/assets/theme-gallery.css" />
   <script src="/assets/analytics.js" defer></script>
   <meta name="description" content="Chat that looks and feels like yours. Custom themes, channels, threads, polls, voice and video. Join the limited Hasht Cloud open beta." />
   <meta name="theme-color" content="#131417" />
@@ -389,71 +388,25 @@
     <section id="themes" aria-labelledby="themes-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="kicker">Your space. Your style.</span>
-          <h2 id="themes-heading">Same conversation.<br />Entirely your vibe.</h2>
+          <span class="kicker">Custom themes</span>
+          <h2 id="themes-heading">Make it your space.</h2>
           <p>A color, a gradient, or your own wallpaper. Give channels and DMs a shared look, or choose a personal background just for you.</p>
         </div>
-        <div class="theme-showcase reveal">
-          <div class="theme-controls">
-            <span class="theme-label">Make yourself at home</span>
-            <h3>A little more you.</h3>
-            <p>Let your background flow through the whole interface. Keep messages flat, add bubbles, or put your own replies on the right.</p>
-            <form id="theme-demo-controls" aria-label="Customize the illustrative chat preview">
-              <fieldset class="theme-picker">
-                <legend>Try a palette</legend>
-                <label><input type="radio" name="palette" value="dusk" checked /><span class="theme-swatch swatch-dusk"></span><span>Dusk</span></label>
-                <label><input type="radio" name="palette" value="forest" /><span class="theme-swatch swatch-forest"></span><span>Forest</span></label>
-                <label><input type="radio" name="palette" value="sunset" /><span class="theme-swatch swatch-sunset"></span><span>Sunset</span></label>
-                <label><input type="radio" name="palette" value="classic" /><span class="theme-swatch swatch-classic"></span><span>Classic</span></label>
-              </fieldset>
-              <label class="theme-select-label" for="demo-message-style">Message style</label>
-              <select id="demo-message-style" name="messageStyle">
-                <option value="bubbles">Bubbles</option>
-                <option value="two-sided">Bubbles · own messages on the right</option>
-                <option value="flat">Flat</option>
-              </select>
-              <label class="theme-expand"><input type="checkbox" name="expand" checked /> Theme the whole interface</label>
-            </form>
-            <p class="theme-footnote">Your view, your call. Adjust dimming and message backing in the app, or turn backgrounds off altogether.</p>
-            <noscript><p class="theme-footnote">Enable JavaScript to try the preview controls.</p></noscript>
-          </div>
-          <div class="theme-demo-area">
-            <div id="theme-demo" class="theme-demo" data-palette="dusk" data-style="bubbles" data-expanded="true" role="img" aria-label="Illustrative Hasht chat with the Dusk palette, bubbles and whole-interface theming">
-              <div class="demo-rail" aria-hidden="true">
-                <span class="demo-home"><img src="/assets/logo-mark.png" width="28" height="24" alt="" /></span>
-                <span class="demo-server">S</span><span class="demo-server-alt">P</span><span class="demo-add">+</span>
-              </div>
-              <div class="demo-sidebar" aria-hidden="true">
-                <div class="demo-server-name">Studio friends <span>⌄</span></div>
-                <div class="demo-channel-group">OUR LITTLE CORNER</div>
-                <div class="demo-channel"># &nbsp; welcome</div>
-                <div class="demo-channel demo-channel-active"># &nbsp; the-lounge</div>
-                <div class="demo-channel"># &nbsp; things-we-made</div>
-                <div class="demo-channel-group">HANG OUT</div>
-                <div class="demo-channel">♧ &nbsp; listening room</div>
-                <div class="demo-voice-person"><span class="demo-online"></span> Maya</div>
-                <div class="demo-profile"><span class="demo-avatar avatar-you">J</span><span>Jamie<small>Making things</small></span><span class="demo-profile-gear">⚙</span></div>
-              </div>
-              <div class="demo-conversation" aria-hidden="true">
-                <div class="demo-header"><strong><span>#</span> the-lounge</strong><span class="demo-header-topic">A place to be ourselves.</span></div>
-                <div class="demo-messages">
-                  <div class="demo-day">Today</div>
-                  <div class="demo-message"><span class="demo-avatar avatar-maya">M</span><div class="demo-bubble"><div class="demo-author">Maya <time>10:42</time></div><p>Okay, this feels like our place now.</p></div></div>
-                  <div class="demo-message"><span class="demo-avatar avatar-eli">E</span><div class="demo-bubble"><div class="demo-author">Eli <time>10:43</time></div><p>A new look for the late-night ideas club ✨</p><span class="demo-reaction">✨ &nbsp; 3</span></div></div>
-                  <div class="demo-message demo-own"><span class="demo-avatar avatar-you">J</span><div class="demo-bubble"><div class="demo-author">Jamie <time>10:44</time></div><p>Same people. A little more us.</p></div></div>
-                  <div class="demo-typing">Maya is typing<span>…</span></div>
-                </div>
-                <div class="demo-composer"><span>+</span><span>Message #the-lounge</span><span>☺</span></div>
-              </div>
-            </div>
-            <div class="theme-demo-caption"><span class="demo-live-dot"></span><span id="theme-demo-caption" aria-live="polite">Dusk · Bubbles · Whole interface</span><span>Illustrative preview</span></div>
-          </div>
+        <div class="theme-gallery">
+          <figure class="reveal">
+            <a class="shot" href="/assets/screenshots/theme-gradient.jpg" aria-label="View the purple gradient theme screenshot at full size">
+              <img src="/assets/screenshots/theme-gradient.jpg" width="1280" height="800" loading="lazy" alt="The real Hasht app with a blue-to-purple channel background, bubble messages, and matching tinted navigation" />
+            </a>
+            <figcaption><strong>A theme that goes beyond the chat.</strong> Extend your background colors into the sidebars and header.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <a class="shot" href="/assets/screenshots/theme-two-sided.jpg" aria-label="View the green two-sided bubble theme screenshot at full size">
+              <img src="/assets/screenshots/theme-two-sided.jpg" width="1280" height="800" loading="lazy" alt="The real Hasht app with a green gradient theme and two-sided bubbles, with your own messages on the right" />
+            </a>
+            <figcaption><strong>Your messages, your layout.</strong> Choose flat messages or bubbles, with your own replies optionally on the right.</figcaption>
+          </figure>
         </div>
-        <div class="theme-details">
-          <p><strong>Set the mood together.</strong> Shared backgrounds for channels and DMs, with solid colors, gradients and image uploads.</p>
-          <p><strong>Keep your own perspective.</strong> Personal backgrounds and message styles, with optional message-style sync between devices.</p>
-          <p><strong>Or keep it simple.</strong> Light, dark, system and OLED options. Your appearance settings stay on your device.</p>
-        </div>
+        <p class="theme-gallery-note">Real app screenshots with sample conversations. Personal backgrounds, dimming and message backing let you adjust your own view without changing everyone else's.</p>
       </div>
     </section>
 
