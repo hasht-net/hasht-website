@@ -15,3 +15,7 @@ section[id] { scroll-margin-top: 84px; }
   .theme-gallery { gap: 32px; }
   .theme-gallery figcaption { font-size: .85rem; }
 }
+@media (min-width: 601px) and (max-width: 900px) {
+  .grid > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+.section-head h2 { text-wrap: balance; }
