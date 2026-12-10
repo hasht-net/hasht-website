@@ -6,12 +6,14 @@
   <title>hasht: chat that stays yours</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/theme-showcase.css" />
+  <script src="/assets/theme-showcase.js" defer></script>
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Channels, threads, voice and video in one fast app. Join the limited Hasht Cloud open beta. Self-hosting is coming soon." />
+  <meta name="description" content="Chat that looks and feels like yours. Custom themes, channels, threads, polls, voice and video. Join the limited Hasht Cloud open beta." />
   <meta name="theme-color" content="#131417" />
   <link rel="canonical" href="https://hasht.net/" />
   <meta property="og:title" content="hasht: chat that stays yours" />
-  <meta property="og:description" content="The Hasht Cloud open beta is live with limited seats. Self-hosting is coming soon." />
+  <meta property="og:description" content="Make chat feel like your place with custom themes, polls, voice and video. The Hasht Cloud open beta is live with limited seats." />
   <meta property="og:image" content="https://hasht.net/assets/screenshots/hero.jpg" />
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
@@ -350,7 +352,7 @@
       <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
       <div class="nav-links">
         <a href="#features">Features</a>
-        <a href="#voice">Voice &amp; video</a>
+        <a href="#themes">Themes</a>
         <a href="#apps">Apps</a>
         <a href="#self-host">Self-hosting</a>
         <a href="/download">Download</a>
@@ -365,7 +367,7 @@
     <div class="wrap">
       <h1 class="enter" style="--i: 0">The chat server that stays <span class="accent">yours</span>.</h1>
       <p class="lede enter" style="--i: 1">
-        Channels, threads, voice and video, search and push notifications, in one fast app.
+        Channels, threads, voice and video. Now with custom themes that make it feel like your place.
         Try it today on Hasht Cloud. Self-hosting is coming soon.
       </p>
       <p class="beta-note enter" style="--i: 2"><span class="dot"></span>Open beta is live. Seats are limited.</p>
@@ -384,12 +386,110 @@
   </header>
 
   <main>
+    <section id="themes" aria-labelledby="themes-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Your space. Your style.</span>
+          <h2 id="themes-heading">Same conversation.<br />Entirely your vibe.</h2>
+          <p>A color, a gradient, or your own wallpaper. Give channels and DMs a shared look, or choose a personal background just for you.</p>
+        </div>
+        <div class="theme-showcase reveal">
+          <div class="theme-controls">
+            <span class="theme-label">Make yourself at home</span>
+            <h3>A little more you.</h3>
+            <p>Let your background flow through the whole interface. Keep messages flat, add bubbles, or put your own replies on the right.</p>
+            <form id="theme-demo-controls" aria-label="Customize the illustrative chat preview">
+              <fieldset class="theme-picker">
+                <legend>Try a palette</legend>
+                <label><input type="radio" name="palette" value="dusk" checked /><span class="theme-swatch swatch-dusk"></span><span>Dusk</span></label>
+                <label><input type="radio" name="palette" value="forest" /><span class="theme-swatch swatch-forest"></span><span>Forest</span></label>
+                <label><input type="radio" name="palette" value="sunset" /><span class="theme-swatch swatch-sunset"></span><span>Sunset</span></label>
+                <label><input type="radio" name="palette" value="classic" /><span class="theme-swatch swatch-classic"></span><span>Classic</span></label>
+              </fieldset>
+              <label class="theme-select-label" for="demo-message-style">Message style</label>
+              <select id="demo-message-style" name="messageStyle">
+                <option value="bubbles">Bubbles</option>
+                <option value="two-sided">Bubbles · own messages on the right</option>
+                <option value="flat">Flat</option>
+              </select>
+              <label class="theme-expand"><input type="checkbox" name="expand" checked /> Theme the whole interface</label>
+            </form>
+            <p class="theme-footnote">Your view, your call. Adjust dimming and message backing in the app, or turn backgrounds off altogether.</p>
+            <noscript><p class="theme-footnote">Enable JavaScript to try the preview controls.</p></noscript>
+          </div>
+          <div class="theme-demo-area">
+            <div id="theme-demo" class="theme-demo" data-palette="dusk" data-style="bubbles" data-expanded="true" role="img" aria-label="Illustrative Hasht chat with the Dusk palette, bubbles and whole-interface theming">
+              <div class="demo-rail" aria-hidden="true">
+                <span class="demo-home"><img src="/assets/logo-mark.png" width="28" height="24" alt="" /></span>
+                <span class="demo-server">S</span><span class="demo-server-alt">P</span><span class="demo-add">+</span>
+              </div>
+              <div class="demo-sidebar" aria-hidden="true">
+                <div class="demo-server-name">Studio friends <span>⌄</span></div>
+                <div class="demo-channel-group">OUR LITTLE CORNER</div>
+                <div class="demo-channel"># &nbsp; welcome</div>
+                <div class="demo-channel demo-channel-active"># &nbsp; the-lounge</div>
+                <div class="demo-channel"># &nbsp; things-we-made</div>
+                <div class="demo-channel-group">HANG OUT</div>
+                <div class="demo-channel">♧ &nbsp; listening room</div>
+                <div class="demo-voice-person"><span class="demo-online"></span> Maya</div>
+                <div class="demo-profile"><span class="demo-avatar avatar-you">J</span><span>Jamie<small>Making things</small></span><span class="demo-profile-gear">⚙</span></div>
+              </div>
+              <div class="demo-conversation" aria-hidden="true">
+                <div class="demo-header"><strong><span>#</span> the-lounge</strong><span class="demo-header-topic">A place to be ourselves.</span></div>
+                <div class="demo-messages">
+                  <div class="demo-day">Today</div>
+                  <div class="demo-message"><span class="demo-avatar avatar-maya">M</span><div class="demo-bubble"><div class="demo-author">Maya <time>10:42</time></div><p>Okay, this feels like our place now.</p></div></div>
+                  <div class="demo-message"><span class="demo-avatar avatar-eli">E</span><div class="demo-bubble"><div class="demo-author">Eli <time>10:43</time></div><p>A new look for the late-night ideas club ✨</p><span class="demo-reaction">✨ &nbsp; 3</span></div></div>
+                  <div class="demo-message demo-own"><span class="demo-avatar avatar-you">J</span><div class="demo-bubble"><div class="demo-author">Jamie <time>10:44</time></div><p>Same people. A little more us.</p></div></div>
+                  <div class="demo-typing">Maya is typing<span>…</span></div>
+                </div>
+                <div class="demo-composer"><span>+</span><span>Message #the-lounge</span><span>☺</span></div>
+              </div>
+            </div>
+            <div class="theme-demo-caption"><span class="demo-live-dot"></span><span id="theme-demo-caption" aria-live="polite">Dusk · Bubbles · Whole interface</span><span>Illustrative preview</span></div>
+          </div>
+        </div>
+        <div class="theme-details">
+          <p><strong>Set the mood together.</strong> Shared backgrounds for channels and DMs, with solid colors, gradients and image uploads.</p>
+          <p><strong>Keep your own perspective.</strong> Personal backgrounds and message styles, with optional message-style sync between devices.</p>
+          <p><strong>Or keep it simple.</strong> Light, dark, system and OLED options. Your appearance settings stay on your device.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="new" aria-labelledby="new-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">More to make it yours</span>
+          <h2 id="new-heading">A few more reasons to move in.</h2>
+          <p>New ways to decide together, bring your history along, and welcome your people.</p>
+        </div>
+        <div class="grid">
+          <article class="card reveal">
+            <span class="feature-tag">Decide together</span>
+            <h3>Put it to a poll</h3>
+            <p>Create a poll right in chat. Choose how long it runs and when results become visible, with final results posted back to the channel.</p>
+          </article>
+          <article class="card reveal" style="--i: 1">
+            <span class="feature-tag">Bring your community</span>
+            <h3>A way over from Discord</h3>
+            <p>Import your Discord server and text history. Members can link their Discord account to claim their imported messages.</p>
+          </article>
+          <article class="card reveal" style="--i: 2">
+            <span class="feature-tag">A warmer welcome</span>
+            <h3>The right role, on arrival</h3>
+            <p>Link a server role to an invite so people joining through it automatically receive that role. Less setup, more conversation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="features">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Features</span>
           <h2>Keep the conversation going.</h2>
-          <p>Organized channels, real conversations and the tools to keep them tidy. Every screenshot on this page is the real app.</p>
+          <p>Organized channels, real conversations and the tools to keep them tidy. The screenshots below show the real app.</p>
         </div>
 
         <div class="rows">
@@ -415,6 +515,7 @@
               <ul class="ticks">
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Calls go through a relay, so participants never see each other's IP address</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Noise suppression, speaking indicators and a full-screen stage</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Live camera resolution and frame-rate controls</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>A soundboard for the moments that need an airhorn</li>
               </ul>
             </div>
