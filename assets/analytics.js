@@ -2,7 +2,7 @@
 // Privacy Control or visitors who opted out on /privacy. An element with
 // [data-analytics-optout] toggles the opt-out and shows the current state.
 (function () {
-  var GA_ID = 'G-XXT980GLW8';
+  var GA_ID = 'G-KN9HSQBCC1';
   var KEY = 'hasht_analytics_optout';
   var gpc = navigator.globalPrivacyControl === true;
 
