@@ -7,7 +7,7 @@
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Get Hasht for macOS, Windows, Linux and Android, request iOS TestFlight access, or use Hasht Cloud in your browser." />
+  <meta name="description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), request iOS TestFlight access, or use Hasht Cloud in your browser." />
   <meta name="theme-color" content="#131417" />
   <link rel="canonical" href="https://hasht.net/download/" />
   <meta property="og:type" content="website" />
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta property="og:description" content="Get Hasht for macOS, Windows, Linux and Android, request iOS TestFlight access, or use Hasht Cloud in your browser." />
+  <meta property="og:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), request iOS TestFlight access, or use Hasht Cloud in your browser." />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta name="twitter:description" content="Get Hasht for macOS, Windows, Linux and Android, request iOS TestFlight access, or use Hasht Cloud in your browser." />
+  <meta name="twitter:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), request iOS TestFlight access, or use Hasht Cloud in your browser." />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
@@ -255,7 +255,7 @@
       display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
       text-transform: uppercase; color: var(--brand-text); margin-bottom: 12px;
     }
-    .beta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .beta-grid { display: grid; grid-template-columns: 1fr; gap: 16px; max-width: 520px; margin: 0 auto; }
     .beta-grid > * { min-width: 0; }
     @media (max-width: 760px) { .beta-grid { grid-template-columns: 1fr; } }
     .panel {
@@ -363,8 +363,11 @@
             <h3>Android</h3><span class="badge">Your device</span>
           </div>
           <div class="version" data-version="android"></div>
+          <ul class="files">
+            <li><a href="https://play.google.com/store/apps/details?id=net.hasht.app" target="_blank" rel="noopener">Get it on Google Play <span class="size">Recommended</span></a></li>
+          </ul>
           <ul class="files" data-files="android"></ul>
-          <p>Open the APK on your phone to install it. Android may ask you to allow installs from your browser first. Prefer automatic updates? <a href="#beta" class="inline">Join the Google Play beta</a>.</p>
+          <p>Google Play keeps hasht updated automatically. Prefer to sideload? Open the APK on your phone to install it. Android may ask you to allow installs from your browser first.</p>
           <a class="more" href="https://github.com/hasht-net/hasht-app/releases/latest" target="_blank" rel="noopener">Release notes on GitHub →</a>
         </div>
 
@@ -396,9 +399,9 @@
 
       <section class="beta" id="beta">
         <div class="beta-head reveal">
-          <span class="kicker">Mobile beta</span>
-          <h2>Get the app from the store.</h2>
-          <p>Try new builds before they ship and get updates automatically. Ask us for a spot and we'll add you.</p>
+          <span class="kicker">iOS beta</span>
+          <h2>Try hasht on iPhone and iPad.</h2>
+          <p>The App Store release is on its way. Ask us for a spot in the TestFlight beta and we'll add you.</p>
         </div>
         <div class="beta-grid">
           <div class="panel reveal" style="--i: 0">
@@ -418,24 +421,6 @@
             </div>
           </div>
 
-          <div class="panel reveal" style="--i: 1">
-            <div class="card-head">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
-              <h3>Google Play for Android</h3>
-            </div>
-            <ol class="steps">
-              <li><span>Ask to join the <strong>hasht-insiders</strong> Google Group with the Google account on your phone, or email us that address.</span></li>
-              <li><span>Once you're approved, opt in on Google Play and install hasht.</span></li>
-            </ol>
-            <div class="panel-actions">
-              <a class="btn btn-primary" href="https://groups.google.com/g/hasht-insiders" target="_blank" rel="noopener">
-                Request to join hasht-insiders
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </a>
-              <a class="btn btn-ghost" href="mailto:support@hasht.net?subject=hasht%20Google%20Play%20beta%20request&amp;body=Hi%20hasht%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20Android%20beta%20on%20Google%20Play.%0A%0AGoogle%20account%20email%3A%0A">Email support</a>
-            </div>
-            <a class="more" href="https://play.google.com/apps/testing/net.hasht.app" target="_blank" rel="noopener">Already approved? Opt in on Google Play →</a>
-          </div>
         </div>
       </section>
 
@@ -449,7 +434,7 @@
       <nav aria-label="Footer">
         <a href="https://chat.hasht.net">Log in</a>
         <a href="/download/">Download</a>
-        <a href="https://chat.hasht.net/invite/73DL4D1WW2MP">Support (Hasht HQ)</a>
+        <a href="/support/">Support</a>
         <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
@@ -598,6 +583,19 @@
           meta.appendChild(safari);
           return;
         }
+        if (platform === 'android') {
+          btn.href = 'https://play.google.com/store/apps/details?id=net.hasht.app';
+          label.textContent = 'Get it on Google Play';
+          lede.textContent = 'hasht is now on Google Play, with automatic updates.';
+          meta.innerHTML = '';
+          if (primary) {
+            var apk = document.createElement('a');
+            apk.href = primary.asset.browser_download_url;
+            apk.textContent = 'Or download the APK (' + release.tag_name + ')';
+            meta.appendChild(apk);
+          }
+          return;
+        }
         if (!primary) {
           if (platform && REPO_OF[platform]) {
             btn.href = 'https://github.com/' + REPOS[REPO_OF[platform]] + '/releases/latest';
@@ -621,12 +619,6 @@
       current.classList.add('current');
       current.parentNode.insertBefore(current, current.parentNode.firstChild);
       document.querySelectorAll('.grid .card').forEach(function (c, i) { c.style.setProperty('--i', i); });
-      if (platform === 'android') {
-        var panels = document.querySelectorAll('.beta-grid .panel');
-        panels[0].parentNode.insertBefore(panels[1], panels[0]);
-        panels[1].style.setProperty('--i', 0);
-        panels[0].style.setProperty('--i', 1);
-      }
 
       Promise.all([
         fetchLatest(REPOS.desktop),
