@@ -1,0 +1,168 @@
+const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
+const { join } = require('node:path');
+const { test } = require('node:test');
+const { Script } = require('node:vm');
+
+const html = readFileSync(join(__dirname, '../download/index.html'), 'utf8');
+const script = new Script(
+  Array.from(html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi), match => match[1]).join('\n'),
+  { filename: 'download/index.html' }
+);
+const desktop = 'https://github.com/hasht-net/hasht-desktop/releases/';
+const android = 'https://github.com/hasht-net/hasht-app/releases/';
+const playStore = 'https://play.google.com/store/apps/details?id=net.hasht.app';
+const desktopPlatforms = ['mac', 'windows', 'linux'];
+const name = 'hasht test-x86_64.AppImage';
+const installer = desktop + 'download/v1/hasht%20test-x86_64.AppImage';
+const apk = android + 'download/v1/hasht.apk';
+const asset = (url, filename = name, size = 42) => ({ name: filename, browser_download_url: url, size });
+const release = (...assets) => ({ tag_name: 'v1', assets });
+
+function element() {
+  return {
+    children: [],
+    href: '',
+    classList: { add() {} },
+    parentNode: { insertBefore() {} },
+    set textContent(value) { this.children = []; this.text = value; },
+    set innerHTML(value) { this.children = []; this.markup = value; },
+    appendChild(child) { this.children.push(child); }
+  };
+}
+
+async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')), userAgent = 'Linux', failFirstCard = false) {
+  const lists = Object.fromEntries([...desktopPlatforms, 'android'].map(key => [key, element()]));
+  const hero = Object.fromEntries(['btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
+  const versions = ['desktop', 'android'].map(key => Object.assign(element(), { getAttribute: () => key }));
+  const document = {
+    documentElement: element(),
+    querySelector(selector) {
+      const match = selector.match(/data-files="(\w+)"/);
+      return match ? lists[match[1]] : element();
+    },
+    querySelectorAll(selector) { return selector === '[data-version]' ? versions : []; },
+    createElement(tag) {
+      if (tag === 'span' && failFirstCard) {
+        failFirstCard = false;
+        throw new Error('simulated render error');
+      }
+      return element();
+    },
+    createTextNode: text => text,
+    getElementById: id => hero[id]
+  };
+  const fixtures = new Map([
+    ['https://api.github.com/repos/hasht-net/hasht-desktop/releases/latest', apiDesktop],
+    ['https://api.github.com/repos/hasht-net/hasht-app/releases/latest', apiAndroid]
+  ]);
+  function fetch(url) {
+    assert.ok(fixtures.has(url), 'unexpected fetch: ' + url);
+    const fixture = fixtures.get(url);
+    if (fixture instanceof Error) return Promise.reject(fixture);
+    return Promise.resolve({
+      ok: !fixture?.httpError,
+      status: fixture?.httpError ?? 200,
+      async json() {
+        if (fixture?.invalidJson) throw new SyntaxError('invalid JSON');
+        return JSON.parse(JSON.stringify(fixture));
+      }
+    });
+  }
+  const window = { matchMedia: () => ({ matches: true }) };
+  script.runInNewContext({ document, window, navigator: { userAgent }, fetch, URL });
+  await new Promise(setImmediate);
+  return { lists, hero, versions };
+}
+
+function assertFallback(list, repo) {
+  assert.equal(list.children.length, 1);
+  assert.match(list.children[0].markup, /Download from GitHub/);
+  assert.equal(list.children[0].markup.match(/href="([^"]+)"/)?.[1], repo + 'latest');
+}
+
+function assertDesktopFallback({ lists, hero }) {
+  assert.equal(hero['hero-btn'].href, desktop + 'latest');
+  for (const platform of desktopPlatforms) assertFallback(lists[platform], desktop);
+}
+
+function cardUrl(list) {
+  return list.children[0]?.children[0]?.href;
+}
+
+test('valid URLs fill the desktop and Android cards and hero links', async () => {
+  const { lists, hero } = await render(release(asset(installer)));
+  assert.equal(hero['hero-btn'].href, installer);
+  assert.equal(cardUrl(lists.linux), installer);
+  assert.equal(cardUrl(lists.android), apk);
+
+  const mobile = await render(release(asset(installer)), release(asset(apk, 'hasht.apk')), 'Android');
+  assert.equal(mobile.hero['hero-btn'].href, playStore);
+  assert.equal(mobile.hero['hero-meta'].children[0].href, apk);
+});
+
+test('wrong schemes, hosts, repositories, paths or filenames fall back to GitHub', async () => {
+  for (const url of [
+    installer.replace('https:', 'http:'), installer.replace('github.com', 'example.com'),
+    installer.replace('github.com', 'github.com.example.com'), installer.replace('github.com', 'github.com:444'),
+    installer.replace('github.com', 'user@github.com'), apk, installer.replace('hasht-net', 'other-owner'),
+    installer.replace('/download/', '/tag/'), installer.replace('/v1/', '//'),
+    installer.replace('hasht%20test', 'other'), installer.replace('hasht%20test', '%XX'),
+    new URL(installer).pathname
+  ]) {
+    const { lists, hero } = await render(release(asset(url)));
+    assert.equal(hero['hero-btn'].href, desktop + 'latest', url);
+    assertFallback(lists.linux, desktop);
+  }
+  const mobile = await render(release(asset(installer)), release(asset(apk.replace('https:', 'http:'), 'hasht.apk')), 'Android');
+  assertFallback(mobile.lists.android, android);
+  assert.equal(mobile.hero['hero-meta'].children.length, 0);
+});
+
+test('missing or malformed assets and invalid release metadata preserve the other downloads', async () => {
+  for (const fixture of [
+    { tag_name: 'v1' }, { tag_name: 'v1', assets: {} }, { tag_name: 'v1', assets: null },
+    { assets: [asset(installer)] }, { tag_name: 1, assets: [asset(installer)] },
+    { tag_name: ' ', assets: [asset(installer)] }, release(), null
+  ]) {
+    const result = await render(fixture);
+    assertDesktopFallback(result);
+    assert.equal(cardUrl(result.lists.android), apk);
+  }
+
+  const mobile = await render(release(asset(installer)), { tag_name: 'v1' }, 'Android');
+  assertFallback(mobile.lists.android, android);
+  assert.equal(mobile.hero['hero-meta'].children.length, 0);
+  assert.equal(mobile.hero['hero-btn'].href, playStore);
+  assert.equal(cardUrl(mobile.lists.linux), installer);
+});
+
+test('malformed asset entries fall back and do not hide a valid matching installer', async () => {
+  const malformed = [
+    null, {}, { size: 42, browser_download_url: installer }, { name, size: 42 },
+    { name, browser_download_url: installer }, asset(installer, name, '42'), asset(installer, name, -1)
+  ];
+  for (const entry of malformed) {
+    const result = await render(release(entry));
+    assertDesktopFallback(result);
+    assert.equal(cardUrl(result.lists.android), apk);
+  }
+  const { hero, lists } = await render(release(...malformed, asset('https://example.com/installer'), asset(installer)));
+  assert.equal(hero['hero-btn'].href, installer);
+  assert.equal(cardUrl(lists.linux), installer);
+});
+
+test('invalid JSON, HTTP errors and network failures preserve the other downloads', async () => {
+  for (const fixture of [{ invalidJson: true }, { httpError: 403 }, { httpError: 500 }, new Error('offline')]) {
+    const result = await render(fixture);
+    assertDesktopFallback(result);
+    assert.equal(cardUrl(result.lists.android), apk);
+  }
+});
+
+test('a rendering error replaces partially written lists with fallback links', async () => {
+  const result = await render(release(asset(installer)), undefined, 'Linux', true);
+  assertDesktopFallback(result);
+  assertFallback(result.lists.android, android);
+  assert.deepEqual(result.versions.map(version => version.text), ['', '']);
+});
