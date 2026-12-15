@@ -508,10 +508,33 @@
         }, function () { return arch; });
       }
 
+      function downloadUrl(repo, asset) {
+        if (!asset || typeof asset.name !== 'string' || /[\\/]/.test(asset.name) ||
+            !Number.isFinite(asset.size) || asset.size < 0 || typeof asset.browser_download_url !== 'string') return null;
+        try {
+          var url = new URL(asset.browser_download_url);
+          var prefix = '/' + repo + '/releases/download/';
+          if (url.origin !== 'https://github.com' || url.username || url.password || !url.pathname.startsWith(prefix)) return null;
+          var parts = url.pathname.slice(prefix.length).split('/');
+          return parts.length === 2 && parts[0] && decodeURIComponent(parts[1]) === asset.name ? url.href : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
       function fetchLatest(repo) {
         // /releases/latest skips drafts and prereleases.
         return fetch('https://api.github.com/repos/' + repo + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
           .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (release) {
+            if (!release || typeof release.tag_name !== 'string' || !release.tag_name.trim() || !Array.isArray(release.assets)) return null;
+            var assets = [];
+            release.assets.forEach(function (asset) {
+              var url = downloadUrl(repo, asset);
+              if (url) assets.push({ name: asset.name, size: asset.size, url: url });
+            });
+            return { tag_name: release.tag_name, assets: assets };
+          })
           .catch(function () { return null; });
       }
 
@@ -536,6 +559,7 @@
 
       function renderCard(platform, files) {
         var list = document.querySelector('[data-files="' + platform + '"]');
+        list.textContent = '';
         if (!files.length) {
           var li = document.createElement('li');
           var repo = REPOS[REPO_OF[platform]];
@@ -546,7 +570,7 @@
         files.forEach(function (f) {
           var li = document.createElement('li');
           var a = document.createElement('a');
-          a.href = f.asset.browser_download_url;
+          a.href = f.asset.url;
           a.appendChild(document.createTextNode(f.spec.label + ' '));
           var ext = document.createElement('span');
           ext.className = 'ext';
@@ -590,7 +614,7 @@
           meta.innerHTML = '';
           if (primary) {
             var apk = document.createElement('a');
-            apk.href = primary.asset.browser_download_url;
+            apk.href = primary.asset.url;
             apk.textContent = 'Or download the APK (' + release.tag_name + ')';
             meta.appendChild(apk);
           }
@@ -600,10 +624,11 @@
           if (platform && REPO_OF[platform]) {
             btn.href = 'https://github.com/' + REPOS[REPO_OF[platform]] + '/releases/latest';
             label.textContent = 'Download for ' + NAMES[platform];
+            meta.textContent = '';
           }
           return;
         }
-        btn.href = primary.asset.browser_download_url;
+        btn.href = primary.asset.url;
         label.textContent = 'Download for ' + NAMES[platform];
         meta.innerHTML = '';
         meta.appendChild(document.createTextNode(
@@ -620,16 +645,10 @@
       current.parentNode.insertBefore(current, current.parentNode.firstChild);
       document.querySelectorAll('.grid .card').forEach(function (c, i) { c.style.setProperty('--i', i); });
 
-      Promise.all([
-        fetchLatest(REPOS.desktop),
-        fetchLatest(REPOS.android),
-        refineArch(platform, guessArch(platform))
-      ]).then(function (res) {
-        var releases = { desktop: res[0], android: res[1] };
-        var arch = res[2];
+      function renderDownloads(releases, arch) {
         document.querySelectorAll('[data-version]').forEach(function (el) {
           var r = releases[el.getAttribute('data-version')];
-          if (r) el.textContent = r.tag_name;
+          el.textContent = r ? r.tag_name : '';
         });
         var matched = {};
         Object.keys(FILES).forEach(function (p) {
@@ -638,6 +657,16 @@
         });
         var rel = platform && REPO_OF[platform] ? releases[REPO_OF[platform]] : null;
         setHero(platform, platform && matched[platform] && matched[platform].length ? pickPrimary(matched[platform], arch) : null, rel);
+      }
+
+      Promise.all([
+        fetchLatest(REPOS.desktop),
+        fetchLatest(REPOS.android),
+        refineArch(platform, guessArch(platform))
+      ]).then(function (res) {
+        renderDownloads({ desktop: res[0], android: res[1] }, res[2]);
+      }).catch(function () {
+        renderDownloads({}, null);
       });
     })();
 
