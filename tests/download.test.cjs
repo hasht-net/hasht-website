@@ -12,6 +12,7 @@ const script = new Script(
 const desktop = 'https://github.com/hasht-net/hasht-desktop/releases/';
 const android = 'https://github.com/hasht-net/hasht-app/releases/';
 const playStore = 'https://play.google.com/store/apps/details?id=net.hasht.app';
+const testflight = 'https://testflight.apple.com/join/asZyftVC';
 const desktopPlatforms = ['mac', 'windows', 'linux'];
 const name = 'hasht test-x86_64.AppImage';
 const installer = desktop + 'download/v1/hasht%20test-x86_64.AppImage';
@@ -19,12 +20,17 @@ const apk = android + 'download/v1/hasht.apk';
 const asset = (url, filename = name, size = 42) => ({ name: filename, browser_download_url: url, size });
 const release = (...assets) => ({ tag_name: 'v1', assets });
 
+function anchorAttributes(markup) {
+  return Object.fromEntries([...markup.matchAll(/\b(href|target|rel)="([^"]+)"/g)].map(([, name, value]) => [name, value]));
+}
+
 function element() {
   return {
     children: [],
     href: '',
     classList: { add() {} },
     parentNode: { insertBefore() {} },
+    get textContent() { return this.text; },
     set textContent(value) { this.children = []; this.text = value; },
     set innerHTML(value) { this.children = []; this.markup = value; },
     appendChild(child) { this.children.push(child); }
@@ -34,6 +40,8 @@ function element() {
 async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')), userAgent = 'Linux', failFirstCard = false) {
   const lists = Object.fromEntries([...desktopPlatforms, 'android'].map(key => [key, element()]));
   const hero = Object.fromEntries(['btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
+  hero['hero-btn'].querySelector = () => ({ setAttribute() {} });
+  const iosInvite = anchorAttributes(html.match(/<a\b[^>]*\bid="testflight-invite"[^>]*>/)[0]);
   const versions = ['desktop', 'android'].map(key => Object.assign(element(), { getAttribute: () => key }));
   const document = {
     documentElement: element(),
@@ -50,7 +58,7 @@ async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')),
       return element();
     },
     createTextNode: text => text,
-    getElementById: id => hero[id]
+    getElementById: id => id === 'testflight-invite' ? iosInvite : hero[id]
   };
   const fixtures = new Map([
     ['https://api.github.com/repos/hasht-net/hasht-desktop/releases/latest', apiDesktop],
@@ -99,6 +107,26 @@ test('valid URLs fill the desktop and Android cards and hero links', async () =>
   const mobile = await render(release(asset(installer)), release(asset(apk, 'hasht.apk')), 'Android');
   assert.equal(mobile.hero['hero-btn'].href, playStore);
   assert.equal(mobile.hero['hero-meta'].children[0].href, apk);
+});
+
+test('the iOS card and install steps link directly to the public TestFlight invite', () => {
+  const cardInvite = html.match(/data-platform="ios"[\s\S]*?<a\b[^>]*>/)[0];
+  const stepsInvite = html.match(/<a\b[^>]*\bid="testflight-invite"[^>]*>/)[0];
+  for (const invite of [cardInvite, stepsInvite]) {
+    assert.deepEqual(anchorAttributes(invite), { href: testflight, target: '_blank', rel: 'noopener' });
+  }
+  assert.doesNotMatch(html, /mailto:[^"]*TestFlight|Request TestFlight access/i);
+});
+
+test('the iOS hero links to TestFlight even when release metadata is missing or unavailable', async () => {
+  for (const desktopRelease of [release(asset(installer)), null, new Error('offline')]) {
+    const { hero } = await render(desktopRelease, release(asset(apk, 'hasht.apk')), 'iPhone');
+    assert.equal(hero['hero-btn'].href, testflight);
+    assert.equal(hero['hero-btn'].target, '_blank');
+    assert.equal(hero['hero-btn'].rel, 'noopener');
+    assert.equal(hero['hero-label'].textContent, 'Join the TestFlight beta');
+    assert.equal(hero['hero-meta'].children[0].href, 'https://chat.hasht.net');
+  }
 });
 
 test('wrong schemes, hosts, repositories, paths or filenames fall back to GitHub', async () => {
