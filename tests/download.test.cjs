@@ -39,9 +39,7 @@ function element() {
 
 async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')), userAgent = 'Linux', failFirstCard = false) {
   const lists = Object.fromEntries([...desktopPlatforms, 'android'].map(key => [key, element()]));
-  const hero = Object.fromEntries(['btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
-  hero['hero-btn'].querySelector = () => ({ setAttribute() {} });
-  const iosStore = anchorAttributes(html.match(/<a\b[^>]*\bid="app-store-link"[^>]*>/)[0]);
+  const hero = Object.fromEntries(['actions', 'btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
   const versions = ['desktop', 'android'].map(key => Object.assign(element(), { getAttribute: () => key }));
   const document = {
     documentElement: element(),
@@ -58,7 +56,7 @@ async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')),
       return element();
     },
     createTextNode: text => text,
-    getElementById: id => id === 'app-store-link' ? iosStore : hero[id]
+    getElementById: id => hero[id]
   };
   const fixtures = new Map([
     ['https://api.github.com/repos/hasht-net/hasht-desktop/releases/latest', apiDesktop],
@@ -105,26 +103,32 @@ test('valid URLs fill the desktop and Android cards and hero links', async () =>
   assert.equal(cardUrl(lists.android), apk);
 
   const mobile = await render(release(asset(installer)), release(asset(apk, 'hasht.apk')), 'Android');
-  assert.equal(mobile.hero['hero-btn'].href, playStore);
+  assert.equal(mobile.hero['hero-actions'].hidden, true);
   assert.equal(mobile.hero['hero-meta'].children[0].href, apk);
 });
 
-test('the iOS card and install steps link directly to the live App Store listing', () => {
-  const cardLink = html.match(/data-platform="ios"[\s\S]*?<a\b[^>]*>/)[0];
-  const stepsLink = html.match(/<a\b[^>]*\bid="app-store-link"[^>]*>/)[0];
-  for (const link of [cardLink, stepsLink]) {
+test('the hero, platform cards and iOS install steps use official store badges', () => {
+  const hero = html.match(/<header class="hero">[\s\S]*?<\/header>/)[0];
+  const ios = html.match(/data-platform="ios"[\s\S]*?<a\b[^>]*>[\s\S]*?<\/a>/)[0];
+  const android = html.match(/data-platform="android"[\s\S]*?<a\b[^>]*>[\s\S]*?<\/a>/)[0];
+  const steps = html.match(/<a\b[^>]*\bid="app-store-link"[^>]*>[\s\S]*?<\/a>/)[0];
+  for (const section of [hero, ios, steps]) {
+    const link = section.match(/<a\b[^>]*store-badge--apple[^>]*>[\s\S]*?<\/a>/)[0];
     assert.deepEqual(anchorAttributes(link), { href: appStore, target: '_blank', rel: 'noopener' });
+    assert.match(link, /src="\/assets\/app-store-badge\.svg" alt="Download on the App Store"/);
+  }
+  for (const section of [hero, android]) {
+    const link = section.match(/<a\b[^>]*store-badge--google[^>]*>[\s\S]*?<\/a>/)[0];
+    assert.equal(anchorAttributes(link).href, playStore);
+    assert.match(link, /src="\/assets\/google-play-badge\.png" alt="Get it on Google Play"/);
   }
   assert.doesNotMatch(html, /TestFlight|iOS beta/i);
 });
 
-test('the iOS hero links to the App Store even when release metadata is missing or unavailable', async () => {
+test('the iOS hero defaults to its store badges even when release metadata is missing or unavailable', async () => {
   for (const desktopRelease of [release(asset(installer)), null, new Error('offline')]) {
     const { hero } = await render(desktopRelease, release(asset(apk, 'hasht.apk')), 'iPhone');
-    assert.equal(hero['hero-btn'].href, appStore);
-    assert.equal(hero['hero-btn'].target, '_blank');
-    assert.equal(hero['hero-btn'].rel, 'noopener');
-    assert.equal(hero['hero-label'].textContent, 'Get it on the App Store');
+    assert.equal(hero['hero-actions'].hidden, true);
     assert.match(hero['hero-lede'].textContent, /iPhone and iPad on the App Store/);
     assert.equal(hero['hero-meta'].children[0].href, 'https://chat.hasht.net');
   }
@@ -162,7 +166,7 @@ test('missing or malformed assets and invalid release metadata preserve the othe
   const mobile = await render(release(asset(installer)), { tag_name: 'v1' }, 'Android');
   assertFallback(mobile.lists.android, android);
   assert.equal(mobile.hero['hero-meta'].children.length, 0);
-  assert.equal(mobile.hero['hero-btn'].href, playStore);
+  assert.equal(mobile.hero['hero-actions'].hidden, true);
   assert.equal(cardUrl(mobile.lists.linux), installer);
 });
 

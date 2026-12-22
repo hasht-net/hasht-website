@@ -1,0 +1,6 @@
+.store-badges { display: flex; flex-wrap: wrap; align-items: center; }
+.store-badge { display: inline-flex; width: fit-content; border-radius: 6px; }
+.store-badge img { display: block; width: auto; height: 40px; }
+.store-badge--apple { padding: 10px; }
+.store-badge--google img { height: 60px; }
+.store-badge:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
