@@ -6,8 +6,9 @@
   <title>Download Hasht — Desktop, mobile &amp; web chat</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/store-badges.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta name="description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta name="theme-color" content="#131417" />
   <link rel="canonical" href="https://hasht.net/download/" />
   <meta property="og:type" content="website" />
@@ -15,7 +16,7 @@
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta property="og:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta property="og:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +24,7 @@
   <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta name="twitter:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta name="twitter:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
@@ -179,6 +180,9 @@
     }
     .lede { font-size: 1.1rem; color: var(--text-muted); max-width: 560px; margin: 0 auto 32px; }
     .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .hero-actions[hidden] { display: none; }
+    .hero .store-badges { justify-content: center; }
+    .hero-actions:not([hidden]) + .store-badges { margin-top: 12px; }
     .hero-meta { margin-top: 14px; color: var(--text-muted); font-size: 0.88rem; min-height: 1.4em; }
     .hero-meta a { color: var(--brand-text); text-decoration: none; font-weight: 600; }
     .hero-meta a:hover { text-decoration: underline; }
@@ -309,10 +313,18 @@
       <div class="hero-mark enter" style="--i: 0"><img src="/assets/logo-mark.png" alt="" width="112" height="98" /></div>
       <h1 class="enter" style="--i: 1">Download hasht</h1>
       <p class="lede enter" style="--i: 2" id="hero-lede">Get the app for your computer or phone, or open Hasht Cloud in your browser.</p>
-      <div class="hero-actions enter" style="--i: 3">
+      <div class="hero-actions enter" id="hero-actions" style="--i: 3">
         <a href="#platforms" class="btn btn-primary btn-lg btn-shine" id="hero-btn" data-scroll>
           <span id="hero-label">Choose your platform</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+        </a>
+      </div>
+      <div class="store-badges enter" style="--i: 3">
+        <a class="store-badge store-badge--apple" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
+          <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+        </a>
+        <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=net.hasht.app">
+          <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
         </a>
       </div>
       <p class="hero-meta enter" style="--i: 4" id="hero-meta"></p>
@@ -363,9 +375,9 @@
             <h3>Android</h3><span class="badge">Your device</span>
           </div>
           <div class="version" data-version="android"></div>
-          <ul class="files">
-            <li><a href="https://play.google.com/store/apps/details?id=net.hasht.app" target="_blank" rel="noopener">Get it on Google Play <span class="size">Recommended</span></a></li>
-          </ul>
+          <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=net.hasht.app" target="_blank" rel="noopener">
+            <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
+          </a>
           <ul class="files" data-files="android"></ul>
           <p>Google Play keeps hasht updated automatically. Prefer to sideload? Open the APK on your phone to install it. Android may ask you to allow installs from your browser first.</p>
           <a class="more" href="https://github.com/hasht-net/hasht-app/releases/latest" target="_blank" rel="noopener">Release notes on GitHub →</a>
@@ -376,10 +388,12 @@
             <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
             <h3>iPhone and iPad</h3><span class="badge">Your device</span>
           </div>
-          <div class="version">Beta on TestFlight</div>
-          <p>Join the public TestFlight beta before the App Store release, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
+          <div class="version">Available on the App Store</div>
+          <p>Get hasht for iPhone and iPad, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
+          <a class="store-badge store-badge--apple" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
+            <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+          </a>
           <ul class="files">
-            <li><a href="https://testflight.apple.com/join/asZyftVC" target="_blank" rel="noopener">Join the TestFlight beta</a></li>
             <li><a href="https://chat.hasht.net">Open in Safari</a></li>
           </ul>
         </div>
@@ -399,24 +413,23 @@
 
       <section class="beta" id="beta">
         <div class="beta-head reveal">
-          <span class="kicker">iOS beta</span>
-          <h2>Try hasht on iPhone and iPad.</h2>
-          <p>Try hasht before the App Store release with our public TestFlight invite.</p>
+          <span class="kicker">iOS</span>
+          <h2>Get hasht on iPhone and iPad.</h2>
+          <p>Hasht is available on the App Store.</p>
         </div>
         <div class="beta-grid">
           <div class="panel reveal" style="--i: 0">
             <div class="card-head">
               <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
-              <h3>TestFlight for iPhone and iPad</h3>
+              <h3>Install from the App Store</h3>
             </div>
             <ol class="steps">
-              <li><span>Install Apple’s TestFlight app on your iPhone or iPad.</span></li>
-              <li><span>Open the invite below on that device, then install hasht in TestFlight.</span></li>
+              <li><span>Open the App Store link below on your iPhone or iPad.</span></li>
+              <li><span>Tap Get, then open hasht once it’s installed.</span></li>
             </ol>
             <div class="panel-actions">
-              <a class="btn btn-primary" id="testflight-invite" href="https://testflight.apple.com/join/asZyftVC" target="_blank" rel="noopener">
-                Join the TestFlight beta
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <a class="store-badge store-badge--apple" id="app-store-link" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
+                <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
               </a>
             </div>
           </div>
@@ -596,13 +609,7 @@
         var meta = document.getElementById('hero-meta');
         var lede = document.getElementById('hero-lede');
         if (platform === 'ios') {
-          var invite = document.getElementById('testflight-invite');
-          btn.href = invite.href;
-          btn.target = invite.target;
-          btn.rel = invite.rel;
-          label.textContent = 'Join the TestFlight beta';
-          btn.querySelector('svg path').setAttribute('d', 'M5 12h14M13 6l6 6-6 6');
-          lede.textContent = 'hasht for iPhone and iPad is in beta on TestFlight while the App Store release gets ready.';
+          lede.textContent = 'Get hasht for iPhone and iPad on the App Store.';
           meta.innerHTML = '';
           var safari = document.createElement('a');
           safari.href = 'https://chat.hasht.net';
@@ -611,8 +618,6 @@
           return;
         }
         if (platform === 'android') {
-          btn.href = 'https://play.google.com/store/apps/details?id=net.hasht.app';
-          label.textContent = 'Get it on Google Play';
           lede.textContent = 'hasht is now on Google Play, with automatic updates.';
           meta.innerHTML = '';
           if (primary) {
@@ -643,6 +648,7 @@
       }
 
       var platform = detectPlatform();
+      if (platform === 'ios' || platform === 'android') document.getElementById('hero-actions').hidden = true;
       var current = document.querySelector('.card[data-platform="' + (platform || 'web') + '"]');
       current.classList.add('current');
       current.parentNode.insertBefore(current, current.parentNode.firstChild);

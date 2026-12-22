@@ -48,7 +48,18 @@ function releaseForm() {
   };
 }
 
-test('the release form can send both notification choices through native mailto', () => {
+test('the apps section and app structured data link to the live App Store listing', () => {
+  const appStore = 'https://apps.apple.com/us/app/hasht/id6824742520';
+  const apps = html.match(/<section id="apps">([\s\S]*?)<\/section>/)[1];
+  assert.ok(apps.includes('href="' + appStore + '"'));
+  assert.match(apps, /src="\/assets\/app-store-badge\.svg" alt="Download on the App Store"/);
+  assert.match(apps, /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=net\.hasht\.app">\s*<img src="\/assets\/google-play-badge\.png" alt="Get it on Google Play"/);
+  const structuredData = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const app = structuredData['@graph'].find(item => item['@type'] === 'SoftwareApplication');
+  assert.equal(app.sameAs, appStore);
+});
+
+test('the release form can send the self-hosting notification choice through native mailto', () => {
   const form = html.match(/<form\b[^>]*class="release-notify"[^>]*>([\s\S]*?)<\/form>/);
   assert.ok(form);
   const action = new URL(form[0].match(/\baction="([^"]+)"/)[1]);
@@ -58,7 +69,7 @@ test('the release form can send both notification choices through native mailto'
   assert.match(form[0], /\bmethod="post"/);
   assert.match(form[0], /\benctype="text\/plain"/);
   const choices = [...form[1].matchAll(/<input\b[^>]*type="checkbox"[^>]*value="([^"]+)"[^>]*>/g)];
-  assert.deepEqual(choices.map(choice => choice[1]), ['Self-hosting', 'iOS App Store']);
+  assert.deepEqual(choices.map(choice => choice[1]), ['Self-hosting']);
   assert.ok(choices.every(choice => /\bname="/.test(choice[0]) && !/\bchecked\b/.test(choice[0])));
 });
 
