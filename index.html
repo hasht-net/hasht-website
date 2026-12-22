@@ -59,7 +59,8 @@
           "operatingSystem": "Web, macOS, Windows, Linux, Android, iOS",
           "publisher": { "@id": "https://hasht.net/#organization" },
           "screenshot": "https://hasht.net/assets/screenshots/theme-gradient.jpg",
-          "installUrl": "https://hasht.net/download/"
+          "installUrl": "https://hasht.net/download/",
+          "sameAs": "https://apps.apple.com/us/app/hasht/id6824742520"
         }
       ]
     }
@@ -624,6 +625,7 @@
               Download the apps
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
+            <a href="https://apps.apple.com/us/app/hasht/id6824742520" class="btn btn-ghost" style="margin-top: 24px;">Get it on the App Store</a>
           </div>
           <div class="phones">
             <div class="phone"><img src="assets/screenshots/mobile-chat.jpg?v=20261210" width="390" height="760" loading="lazy" alt="Hasht on a phone showing the #general channel with custom avatars" /></div>
@@ -703,9 +705,8 @@
             <form class="release-notify" action="mailto:support@hasht.net?subject=Hasht%20release%20notifications" method="post" enctype="text/plain">
               <fieldset aria-describedby="release-notify-help">
                 <legend>Notify me about</legend>
-                <p id="release-notify-help">Choose one or both to open an email draft. If it doesn’t open, email your choices to support@hasht.net. Use the address where you want updates.</p>
+                <p id="release-notify-help">Select self-hosting to open an email draft. If it doesn’t open, email support@hasht.net. Use the address where you want updates.</p>
                 <label><input type="checkbox" name="Notify me about" value="Self-hosting" /> Self-hosting</label>
-                <label><input type="checkbox" name="Notify me about" value="iOS App Store" /> iOS App Store</label>
               </fieldset>
               <button type="submit" class="btn btn-ghost">Open email draft</button>
             </form>
@@ -756,7 +757,7 @@
       form.addEventListener('submit', function (event) {
         if (form.querySelector('input:checked')) return;
         event.preventDefault();
-        firstOption.setCustomValidity('Choose at least one release to hear about.');
+        firstOption.setCustomValidity('Select self-hosting to receive updates.');
         firstOption.reportValidity();
       });
       form.addEventListener('change', function () { firstOption.setCustomValidity(''); });

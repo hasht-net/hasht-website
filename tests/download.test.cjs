@@ -12,7 +12,7 @@ const script = new Script(
 const desktop = 'https://github.com/hasht-net/hasht-desktop/releases/';
 const android = 'https://github.com/hasht-net/hasht-app/releases/';
 const playStore = 'https://play.google.com/store/apps/details?id=net.hasht.app';
-const testflight = 'https://testflight.apple.com/join/asZyftVC';
+const appStore = 'https://apps.apple.com/us/app/hasht/id6824742520';
 const desktopPlatforms = ['mac', 'windows', 'linux'];
 const name = 'hasht test-x86_64.AppImage';
 const installer = desktop + 'download/v1/hasht%20test-x86_64.AppImage';
@@ -41,7 +41,7 @@ async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')),
   const lists = Object.fromEntries([...desktopPlatforms, 'android'].map(key => [key, element()]));
   const hero = Object.fromEntries(['btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
   hero['hero-btn'].querySelector = () => ({ setAttribute() {} });
-  const iosInvite = anchorAttributes(html.match(/<a\b[^>]*\bid="testflight-invite"[^>]*>/)[0]);
+  const iosStore = anchorAttributes(html.match(/<a\b[^>]*\bid="app-store-link"[^>]*>/)[0]);
   const versions = ['desktop', 'android'].map(key => Object.assign(element(), { getAttribute: () => key }));
   const document = {
     documentElement: element(),
@@ -58,7 +58,7 @@ async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')),
       return element();
     },
     createTextNode: text => text,
-    getElementById: id => id === 'testflight-invite' ? iosInvite : hero[id]
+    getElementById: id => id === 'app-store-link' ? iosStore : hero[id]
   };
   const fixtures = new Map([
     ['https://api.github.com/repos/hasht-net/hasht-desktop/releases/latest', apiDesktop],
@@ -109,22 +109,23 @@ test('valid URLs fill the desktop and Android cards and hero links', async () =>
   assert.equal(mobile.hero['hero-meta'].children[0].href, apk);
 });
 
-test('the iOS card and install steps link directly to the public TestFlight invite', () => {
-  const cardInvite = html.match(/data-platform="ios"[\s\S]*?<a\b[^>]*>/)[0];
-  const stepsInvite = html.match(/<a\b[^>]*\bid="testflight-invite"[^>]*>/)[0];
-  for (const invite of [cardInvite, stepsInvite]) {
-    assert.deepEqual(anchorAttributes(invite), { href: testflight, target: '_blank', rel: 'noopener' });
+test('the iOS card and install steps link directly to the live App Store listing', () => {
+  const cardLink = html.match(/data-platform="ios"[\s\S]*?<a\b[^>]*>/)[0];
+  const stepsLink = html.match(/<a\b[^>]*\bid="app-store-link"[^>]*>/)[0];
+  for (const link of [cardLink, stepsLink]) {
+    assert.deepEqual(anchorAttributes(link), { href: appStore, target: '_blank', rel: 'noopener' });
   }
-  assert.doesNotMatch(html, /mailto:[^"]*TestFlight|Request TestFlight access/i);
+  assert.doesNotMatch(html, /TestFlight|iOS beta/i);
 });
 
-test('the iOS hero links to TestFlight even when release metadata is missing or unavailable', async () => {
+test('the iOS hero links to the App Store even when release metadata is missing or unavailable', async () => {
   for (const desktopRelease of [release(asset(installer)), null, new Error('offline')]) {
     const { hero } = await render(desktopRelease, release(asset(apk, 'hasht.apk')), 'iPhone');
-    assert.equal(hero['hero-btn'].href, testflight);
+    assert.equal(hero['hero-btn'].href, appStore);
     assert.equal(hero['hero-btn'].target, '_blank');
     assert.equal(hero['hero-btn'].rel, 'noopener');
-    assert.equal(hero['hero-label'].textContent, 'Join the TestFlight beta');
+    assert.equal(hero['hero-label'].textContent, 'Get it on the App Store');
+    assert.match(hero['hero-lede'].textContent, /iPhone and iPad on the App Store/);
     assert.equal(hero['hero-meta'].children[0].href, 'https://chat.hasht.net');
   }
 });

@@ -7,7 +7,7 @@
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta name="description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta name="theme-color" content="#131417" />
   <link rel="canonical" href="https://hasht.net/download/" />
   <meta property="og:type" content="website" />
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta property="og:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta property="og:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta name="twitter:description" content="Get Hasht for macOS, Windows, Linux, and Android (now on Google Play), join the iOS TestFlight beta, or use Hasht Cloud in your browser." />
+  <meta name="twitter:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
@@ -376,10 +376,10 @@
             <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
             <h3>iPhone and iPad</h3><span class="badge">Your device</span>
           </div>
-          <div class="version">Beta on TestFlight</div>
-          <p>Join the public TestFlight beta before the App Store release, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
+          <div class="version">Available on the App Store</div>
+          <p>Get hasht for iPhone and iPad, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
           <ul class="files">
-            <li><a href="https://testflight.apple.com/join/asZyftVC" target="_blank" rel="noopener">Join the TestFlight beta</a></li>
+            <li><a href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">Get it on the App Store</a></li>
             <li><a href="https://chat.hasht.net">Open in Safari</a></li>
           </ul>
         </div>
@@ -399,23 +399,23 @@
 
       <section class="beta" id="beta">
         <div class="beta-head reveal">
-          <span class="kicker">iOS beta</span>
-          <h2>Try hasht on iPhone and iPad.</h2>
-          <p>Try hasht before the App Store release with our public TestFlight invite.</p>
+          <span class="kicker">iOS</span>
+          <h2>Get hasht on iPhone and iPad.</h2>
+          <p>Hasht is available on the App Store.</p>
         </div>
         <div class="beta-grid">
           <div class="panel reveal" style="--i: 0">
             <div class="card-head">
               <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
-              <h3>TestFlight for iPhone and iPad</h3>
+              <h3>Install from the App Store</h3>
             </div>
             <ol class="steps">
-              <li><span>Install Apple’s TestFlight app on your iPhone or iPad.</span></li>
-              <li><span>Open the invite below on that device, then install hasht in TestFlight.</span></li>
+              <li><span>Open the App Store link below on your iPhone or iPad.</span></li>
+              <li><span>Tap Get, then open hasht once it’s installed.</span></li>
             </ol>
             <div class="panel-actions">
-              <a class="btn btn-primary" id="testflight-invite" href="https://testflight.apple.com/join/asZyftVC" target="_blank" rel="noopener">
-                Join the TestFlight beta
+              <a class="btn btn-primary" id="app-store-link" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
+                Get it on the App Store
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
               </a>
             </div>
@@ -596,13 +596,13 @@
         var meta = document.getElementById('hero-meta');
         var lede = document.getElementById('hero-lede');
         if (platform === 'ios') {
-          var invite = document.getElementById('testflight-invite');
-          btn.href = invite.href;
-          btn.target = invite.target;
-          btn.rel = invite.rel;
-          label.textContent = 'Join the TestFlight beta';
+          var appStore = document.getElementById('app-store-link');
+          btn.href = appStore.href;
+          btn.target = appStore.target;
+          btn.rel = appStore.rel;
+          label.textContent = 'Get it on the App Store';
           btn.querySelector('svg path').setAttribute('d', 'M5 12h14M13 6l6 6-6 6');
-          lede.textContent = 'hasht for iPhone and iPad is in beta on TestFlight while the App Store release gets ready.';
+          lede.textContent = 'Get hasht for iPhone and iPad on the App Store.';
           meta.innerHTML = '';
           var safari = document.createElement('a');
           safari.href = 'https://chat.hasht.net';
