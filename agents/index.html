@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agents, MCP &amp; Bots for Community Chat | Hasht</title>
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/landing.css" />
+  <script src="/assets/analytics.js" defer></script>
+  <meta name="description" content="Add OpenAI, Gemini or Ollama agents to your chat, connect MCP tools, and build bots with the Hasht bot API." />
+  <meta name="theme-color" content="#131417" />
+  <link rel="canonical" href="https://hasht.net/agents/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasht.net/agents/" />
+  <meta property="og:site_name" content="Hasht" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="AI Agents, MCP &amp; Bots for Community Chat | Hasht" />
+  <meta property="og:description" content="Add OpenAI, Gemini or Ollama agents to your chat, connect MCP tools, and build bots with the Hasht bot API." />
+  <meta property="og:image" content="https://hasht.net/assets/agents-card.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hasht agents and bots: AI agents, MCP tools and a bot API." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Agents, MCP &amp; Bots for Community Chat | Hasht" />
+  <meta name="twitter:description" content="Add OpenAI, Gemini or Ollama agents to your chat, connect MCP tools, and build bots with the Hasht bot API." />
+  <meta name="twitter:image" content="https://hasht.net/assets/agents-card.jpg" />
+  <meta name="twitter:image:alt" content="Hasht agents and bots: AI agents, MCP tools and a bot API." />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://hasht.net/agents/#webpage",
+      "url": "https://hasht.net/agents/",
+      "name": "AI Agents, MCP & Bots for Community Chat | Hasht",
+      "description": "Add OpenAI, Gemini or Ollama agents to your chat, connect MCP tools, and build bots with the Hasht bot API.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://hasht.net/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Hasht",
+          "item": "https://hasht.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Agents & bots",
+          "item": "https://hasht.net/agents/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
+      <div class="nav-links">
+        <a href="/#features">Features</a>
+        <a href="/security/">Security</a>
+        <a href="/agents/" aria-current="page">Agents &amp; bots</a>
+        <a href="/download/">Download</a>
+        <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="intro">
+    <div class="wrap">
+      <span class="kicker">Agents &amp; bots</span>
+      <h1>AI agents, MCP and bots where you chat</h1>
+      <p class="lede">Bring an AI model into your server, connect it to tools, or build a bot of your own.</p>
+      <div class="actions">
+        <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY" class="btn btn-primary">Join the open beta</a>
+        <a href="https://chat.hasht.net" class="btn btn-ghost">Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section id="ai-agents" aria-labelledby="ai-agents-heading">
+        <h2 id="ai-agents-heading">AI agents in your server</h2>
+        <p class="section-intro">Add an assistant that answers where the conversation already is. People with the Manage Agents permission set it up.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Bring your model</h3>
+            <p>Connect OpenAI, Google Gemini, or an Ollama server you run at an address Hasht Cloud can reach over HTTPS. You supply the provider account and key.</p>
+          </article>
+          <article class="card">
+            <h3>Call it naturally</h3>
+            <p>Mention an agent, reply in its thread, message it directly, or set keywords that wake it in chosen channels.</p>
+          </article>
+          <article class="card">
+            <h3>Tools you switch on</h3>
+            <p>Let an agent fetch public web pages, search earlier messages in the channel it was called from, or read attachments. Tools are off until enabled.</p>
+          </article>
+          <article class="card">
+            <h3>Memory and skills</h3>
+            <p>Optionally give agents notes to remember, and attach reusable SKILL.md instructions. Skill scripts are never executed.</p>
+          </article>
+        </div>
+      </section>
+      <section id="mcp" aria-labelledby="mcp-heading">
+        <h2 id="mcp-heading">Connect tools with MCP</h2>
+        <p class="section-intro">The Model Context Protocol (MCP) lets an agent use tools from other services.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Remote MCP servers</h3>
+            <p>Add an MCP server over Streamable HTTP with HTTPS. Local stdio servers are not supported.</p>
+          </article>
+          <article class="card">
+            <h3>Chosen per agent</h3>
+            <p>Set up a server once, then decide which agents may use its tools. A tool can act in the connected service, so only connect what you trust.</p>
+          </article>
+          <article class="card">
+            <h3>Protected credentials</h3>
+            <p>Provider keys and MCP credentials are encrypted at rest and are not sent back to the app.</p>
+          </article>
+        </div>
+      </section>
+      <section id="bots" aria-labelledby="bots-heading">
+        <h2 id="bots-heading">Bots you can build</h2>
+        <p class="section-intro">Bots are separate accounts that run your own code and join servers like members.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Scoped by roles</h3>
+            <p>Each bot has its own token and follows the server’s roles and channel permissions. Bots can’t join DMs or voice.</p>
+          </article>
+          <article class="card">
+            <h3>HTTP and real-time API</h3>
+            <p>Read and send messages, work with threads, forums and reactions, and receive events over a WebSocket.</p>
+          </article>
+          <article class="card">
+            <h3>Buttons and menus</h3>
+            <p>Put buttons and select menus under a bot’s messages and respond when someone uses them.</p>
+          </article>
+          <article class="card">
+            <h3>Developer docs</h3>
+            <ul>
+              <li><a href="https://docs.hasht.net/guides/getting-started/">Getting started with bots</a></li>
+              <li><a href="https://docs.hasht.net/reference/">Bot API reference</a></li>
+              <li>Looking for our link preview crawler? See <a href="/bots/">Hashtbot</a>.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="data" aria-labelledby="data-heading">
+        <h2 id="data-heading">Where your content goes</h2>
+        <div class="note">
+          <ul>
+            <li>When an agent runs, the messages and files it uses are sent to the model provider configured for that server, under that provider’s terms. MCP tools receive what the agent passes to them.</li>
+            <li>Bots can read the channels their permissions allow, and their developers control what happens to that data.</li>
+            <li>We don’t train AI models on your messages. See <a href="/security/">security</a> and the <a href="/privacy/">privacy policy</a>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="cta">
+        <h2>Put your chat to work.</h2>
+        <p>Hasht Cloud is in open beta with limited seats. Self-hosting isn’t available yet.</p>
+        <div class="actions">
+          <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY" class="btn btn-primary">Join the open beta</a>
+          <a href="/security/" class="btn btn-ghost">Read about security</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
+      <nav aria-label="Footer">
+        <a href="https://chat.hasht.net">Log in</a>
+        <a href="/download/">Download</a>
+        <a href="/security/">Security</a>
+        <a href="/agents/">Agents &amp; bots</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/bots/">Hashtbot</a>
+      </nav>
+      <small>© 2026 Hasht LLC.</small>
+    </div>
+  </footer>
+</body>
+</html>
