@@ -37,13 +37,9 @@
       --font-ui: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
       --brand: #0a6fe0;
-      --brand-hover: #085cbd;
-      --brand-violet: #6d35e8;
       --brand-gradient: linear-gradient(110deg, #0a6fe0 0%, #6d35e8 100%);
       --brand-text: #5db4ff;
       --brand-tint: rgba(10, 111, 224, 0.16);
-      --bg-rail: #0e0f11;
-      --bg-sidebar: #191a1e;
       --bg-primary: #1c1d21;
       --bg-messages: #141518;
       --bg-input: #24262b;
@@ -116,8 +112,6 @@
     .btn svg { width: 16px; height: 16px; flex: none; }
     .btn-primary { background: var(--brand-gradient); color: #fff; }
     .btn-primary:hover { background: var(--brand-gradient); filter: brightness(1.12); }
-    .btn-ghost { background: var(--bg-input); color: var(--text-normal); border-color: var(--border-strong); }
-    .btn-ghost:hover { color: var(--text-bright); border-color: var(--brand-text); }
     .btn-lg { padding: 14px 26px; font-size: 1rem; }
     .btn:focus-visible, a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 
@@ -247,9 +241,6 @@
     .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--text-muted); text-decoration: none; }
     .card .more:hover { color: var(--text-bright); }
 
-    .card p a.inline { color: var(--brand-text); font-weight: 600; text-decoration: none; }
-    .card p a.inline:hover { text-decoration: underline; }
-
     /* Store betas */
     .beta { padding-top: 96px; scroll-margin-top: 61px; }
     .beta-head { max-width: 620px; margin: 0 auto 32px; text-align: center; }
@@ -261,7 +252,6 @@
     }
     .beta-grid { display: grid; grid-template-columns: 1fr; gap: 16px; max-width: 520px; margin: 0 auto; }
     .beta-grid > * { min-width: 0; }
-    @media (max-width: 760px) { .beta-grid { grid-template-columns: 1fr; } }
     .panel {
       display: flex; flex-direction: column;
       background: radial-gradient(90% 120% at 0% 0%, rgba(10, 111, 224, 0.12), transparent 60%), var(--bg-primary);
@@ -276,10 +266,7 @@
       display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;
       font-size: 0.78rem; font-weight: 800; color: #fff; background: var(--brand-gradient);
     }
-    .steps strong { color: var(--text-bright); }
     .panel-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
-    .panel .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--text-muted); text-decoration: none; }
-    .panel .more:hover { color: var(--text-bright); }
 
     .note { margin: 40px auto 0; max-width: 640px; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
     .note a { color: var(--brand-text); }
@@ -314,7 +301,7 @@
       <h1 class="enter" style="--i: 1">Download hasht</h1>
       <p class="lede enter" style="--i: 2" id="hero-lede">Get the app for your computer or phone, or open Hasht Cloud in your browser.</p>
       <div class="hero-actions enter" id="hero-actions" style="--i: 3">
-        <a href="#platforms" class="btn btn-primary btn-lg btn-shine" id="hero-btn" data-scroll>
+        <a href="#platforms" class="btn btn-primary btn-lg btn-shine" id="hero-btn">
           <span id="hero-label">Choose your platform</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
         </a>
@@ -329,7 +316,7 @@
       </div>
       <p class="hero-meta enter" style="--i: 4" id="hero-meta"></p>
     </div>
-    <a href="#platforms" class="scroll-cue enter" style="--i: 6" data-scroll>
+    <a href="#platforms" class="scroll-cue enter" style="--i: 6">
       More downloads
       <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
     </a>
@@ -459,7 +446,7 @@
   <script>
     (function () {
       var REPOS = { desktop: 'hasht-net/hasht-desktop', android: 'hasht-net/hasht-app' };
-      var NAMES = { mac: 'macOS', windows: 'Windows', linux: 'Linux', android: 'Android', ios: 'iPhone and iPad', web: 'the web' };
+      var NAMES = { mac: 'macOS', windows: 'Windows', linux: 'Linux' };
 
       // Asset names carry a commit hash, so match by suffix rather than a fixed URL.
       var FILES = {
@@ -554,8 +541,7 @@
       function formatSize(bytes) { return (bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0) + ' MB'; }
 
       function extOf(name) {
-        var m = name.match(/\.(tar\.gz|AppImage|dmg|exe|deb|rpm|apk)$/);
-        return m ? '.' + m[1] : '';
+        return name.match(/\.(tar\.gz|AppImage|dmg|exe|deb|rpm|apk)$/)[0];
       }
 
       function matchFiles(platform, release) {
