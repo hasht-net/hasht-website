@@ -43,8 +43,22 @@ test('security page states the limits of the product', () => {
   assert.match(html, /waits up to 30 days/);
 });
 
-test('legal pages do not offer open source or self-hosting', () => {
-  for (const page of ['privacy/index.html', 'terms/index.html']) {
-    assert.doesNotMatch(read(page), /open[- ]source|MIT License|anyone can run/i, page);
+test('legal and bot pages do not offer open source or self-hosting', () => {
+  for (const page of ['privacy/index.html', 'terms/index.html', 'bots/index.html']) {
+    assert.doesNotMatch(
+      read(page),
+      /open[- ]source|MIT License|anyone can run|independent operators can|independent self-hosted servers/i,
+      page
+    );
   }
+  assert.match(read('bots/index.html'), /Self-hosting isn't available yet/);
+});
+
+test('privacy policy sharing list discloses AI model-provider and MCP transfers', () => {
+  const html = read('privacy/index.html');
+  const shareSection = html.match(/<h2 id="share">[\s\S]*?<h2 id="retention">/)[0];
+  assert.match(shareSection, /model provider/i);
+  assert.match(shareSection, /MCP servers/i);
+  assert.ok(shareSection.includes('href="/agents/#data"'));
+  assert.ok(read('agents/index.html').includes('id="data"'));
 });
