@@ -1,844 +1,2172 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hasht: Customizable community chat with voice &amp; video</title>
-  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/fonts.css" />
-  <link rel="stylesheet" href="/assets/store-badges.css" />
-  <link rel="stylesheet" href="/assets/theme-gallery.css" />
-  <link rel="stylesheet" href="/assets/feature-extras.css" />
-  <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Chat that looks and feels like yours. Custom themes, channels, forums, threads, polls, voice and video. Join the limited Hasht Cloud open beta." />
-  <meta name="theme-color" content="#131417" />
-  <link rel="canonical" href="https://hasht.net/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hasht.net/" />
-  <meta property="og:site_name" content="Hasht" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Hasht: Customizable community chat with voice &amp; video" />
-  <meta property="og:description" content="Make chat feel like your place with custom themes, polls, voice and video. The Hasht Cloud open beta is live with limited seats." />
-  <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hasht: Customizable community chat with voice &amp; video" />
-  <meta name="twitter:description" content="Make chat feel like your place with custom themes, polls, voice and video. The Hasht Cloud open beta is live with limited seats." />
-  <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://hasht.net/#organization",
-          "name": "Hasht",
-          "legalName": "Hasht LLC",
-          "url": "https://hasht.net/",
-          "logo": "https://hasht.net/assets/icon-192.png",
-          "sameAs": ["https://github.com/hasht-net"]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://hasht.net/#website",
-          "name": "Hasht",
-          "url": "https://hasht.net/",
-          "publisher": { "@id": "https://hasht.net/#organization" },
-          "inLanguage": "en"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://hasht.net/#app",
-          "name": "Hasht",
-          "url": "https://hasht.net/",
-          "description": "Community chat with custom themes, channels, forums, threads, polls, voice and video. Hasht Cloud is in limited open beta; self-hosting is coming soon.",
-          "applicationCategory": "CommunicationApplication",
-          "operatingSystem": "Web, macOS, Windows, Linux, Android, iOS",
-          "publisher": { "@id": "https://hasht.net/#organization" },
-          "screenshot": "https://hasht.net/assets/screenshots/theme-gradient.jpg",
-          "installUrl": "https://hasht.net/download/",
-          "sameAs": "https://apps.apple.com/us/app/hasht/id6824742520"
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hasht: Customizable community chat with voice &amp; video</title>
+    <link
+      rel="preload"
+      href="/assets/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/fonts.css" />
+    <link rel="stylesheet" href="/assets/store-badges.css" />
+    <link rel="stylesheet" href="/assets/theme-gallery.css" />
+    <link rel="stylesheet" href="/assets/feature-extras.css" />
+    <script src="/assets/analytics.js" defer></script>
+    <meta
+      name="description"
+      content="Chat that looks and feels like yours. Custom themes, channels, forums, threads, polls, voice and video. Join the limited Hasht Cloud open beta."
+    />
+    <meta name="theme-color" content="#131417" />
+    <link rel="canonical" href="https://hasht.net/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hasht.net/" />
+    <meta property="og:site_name" content="Hasht" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Hasht: Customizable community chat with voice &amp; video"
+    />
+    <meta
+      property="og:description"
+      content="Make chat feel like your place with custom themes, polls, voice and video. The privacy first Hasht Cloud open beta is live with limited seats."
+    />
+    <meta
+      property="og:image"
+      content="https://hasht.net/assets/social-card.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Hasht: Customizable community chat with voice &amp; video"
+    />
+    <meta
+      name="twitter:description"
+      content="Make chat feel like your place with custom themes, polls, voice and video. The Hasht Cloud open beta is live with limited seats."
+    />
+    <meta
+      name="twitter:image"
+      content="https://hasht.net/assets/social-card.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://hasht.net/#organization",
+            "name": "Hasht",
+            "legalName": "Hasht LLC",
+            "url": "https://hasht.net/",
+            "logo": "https://hasht.net/assets/icon-192.png",
+            "sameAs": ["https://github.com/hasht-net"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://hasht.net/#website",
+            "name": "Hasht",
+            "url": "https://hasht.net/",
+            "publisher": { "@id": "https://hasht.net/#organization" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://hasht.net/#app",
+            "name": "Hasht",
+            "url": "https://hasht.net/",
+            "description": "Community chat with custom themes, channels, forums, threads, polls, voice and video. Hasht Cloud is in limited open beta; self-hosting is coming soon.",
+            "applicationCategory": "CommunicationApplication",
+            "operatingSystem": "Web, macOS, Windows, Linux, Android, iOS",
+            "publisher": { "@id": "https://hasht.net/#organization" },
+            "screenshot": "https://hasht.net/assets/screenshots/theme-gradient.jpg",
+            "installUrl": "https://hasht.net/download/",
+            "sameAs": "https://apps.apple.com/us/app/hasht/id6824742520"
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="assets/icon-192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/apple-touch-icon.png"
+    />
+    <style>
+      /* Tokens mirror chat/frontend/src/style.css (dark theme) so the site reads as the app. */
+      :root {
+        --font-ui:
+          "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --brand: #0a6fe0;
+        --brand-hover: #085cbd;
+        --brand-violet: #6d35e8;
+        --brand-gradient: linear-gradient(110deg, #0a6fe0 0%, #6d35e8 100%);
+        --brand-text: #5db4ff;
+        --brand-tint: rgba(10, 111, 224, 0.16);
+        --success: #23a55a;
+        --bg-rail: #0e0f11;
+        --bg-sidebar: #191a1e;
+        --bg-primary: #1c1d21;
+        --bg-messages: #141518;
+        --bg-input: #24262b;
+        --bg-hover: rgba(78, 80, 88, 0.42);
+        --border: rgba(255, 255, 255, 0.06);
+        --border-strong: rgba(255, 255, 255, 0.16);
+        --text-normal: #dbdee1;
+        --text-bright: #f2f3f5;
+        --text-muted: #a2a8b1;
+        --radius-sm: 6px;
+        --radius-md: 10px;
+        --radius-lg: 16px;
+        --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.45);
+        --shadow-shot:
+          0 1px 0 rgba(255, 255, 255, 0.06) inset,
+          0 30px 80px -20px rgba(0, 0, 0, 0.7);
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        --wrap: 1180px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
         }
-      ]
-    }
-  </script>
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
-  <style>
-    /* Tokens mirror chat/frontend/src/style.css (dark theme) so the site reads as the app. */
-    :root {
-      --font-ui: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --brand: #0a6fe0;
-      --brand-hover: #085cbd;
-      --brand-violet: #6d35e8;
-      --brand-gradient: linear-gradient(110deg, #0a6fe0 0%, #6d35e8 100%);
-      --brand-text: #5db4ff;
-      --brand-tint: rgba(10, 111, 224, 0.16);
-      --success: #23a55a;
-      --bg-rail: #0e0f11;
-      --bg-sidebar: #191a1e;
-      --bg-primary: #1c1d21;
-      --bg-messages: #141518;
-      --bg-input: #24262b;
-      --bg-hover: rgba(78, 80, 88, 0.42);
-      --border: rgba(255, 255, 255, 0.06);
-      --border-strong: rgba(255, 255, 255, 0.16);
-      --text-normal: #dbdee1;
-      --text-bright: #f2f3f5;
-      --text-muted: #a2a8b1;
-      --radius-sm: 6px;
-      --radius-md: 10px;
-      --radius-lg: 16px;
-      --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.45);
-      --shadow-shot: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 30px 80px -20px rgba(0, 0, 0, 0.7);
-      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-      --wrap: 1180px;
-    }
+      }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        background: var(--bg-messages);
+        isolation: isolate;
+        color: var(--text-normal);
+        font-family: var(--font-ui);
+        line-height: 1.6;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+      a {
+        color: inherit;
+      }
+      ::selection {
+        background: var(--brand);
+        color: #fff;
+      }
 
-    body {
-      background: var(--bg-messages);
-      isolation: isolate;
-      color: var(--text-normal);
-      font-family: var(--font-ui);
-      line-height: 1.6;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-    img { display: block; max-width: 100%; height: auto; }
-    a { color: inherit; }
-    ::selection { background: var(--brand); color: #fff; }
+      /* Separate the nebula, distant dust and nearby stars so they move at different depths. */
+      .space-background {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .space-background::before,
+      .space-background::after {
+        content: "";
+        position: absolute;
+        inset: -80px -60px -220px;
+      }
+      .space-background::before {
+        background:
+          radial-gradient(
+            ellipse 38% 24% at 12% 18%,
+            rgba(38, 92, 172, 0.28),
+            transparent 72%
+          ),
+          radial-gradient(
+            ellipse 31% 29% at 79% 62%,
+            rgba(133, 63, 158, 0.26),
+            transparent 76%
+          ),
+          radial-gradient(
+            ellipse 14% 23% at 87% 53%,
+            rgba(71, 80, 194, 0.21),
+            transparent 85%
+          );
+        translate: calc(var(--space-progress, 0) * 22px)
+          calc(var(--space-scroll, 0px) * 0.5);
+        animation: nebula-drift 23s ease-in-out infinite alternate;
+      }
+      .space-background::after {
+        background: url("/assets/starfield.svg") center / 100% 100% no-repeat;
+        translate: calc(var(--space-progress, 0) * -36px)
+          calc(var(--space-scroll, 0px) * 0.7);
+        animation: star-drift 28s ease-in-out infinite alternate;
+      }
+      .space-sparks {
+        position: absolute;
+        inset: -50px -84px -220px;
+        background:
+          radial-gradient(
+            circle at 9% 27%,
+            #d2eaff 0.9px,
+            #567bd776 2px,
+            transparent 7px
+          ),
+          radial-gradient(circle at 17% 14%, #b4cbff 0.7px, transparent 2px),
+          radial-gradient(circle at 26% 72%, #a9caff 0.6px, transparent 2px),
+          radial-gradient(
+            circle at 64% 17%,
+            #ffe5cd 0.8px,
+            #c8906b55 2px,
+            transparent 6px
+          ),
+          radial-gradient(
+            circle at 86% 45%,
+            #efccff 1px,
+            #a265ca77 2px,
+            transparent 8px
+          ),
+          radial-gradient(circle at 93% 29%, #cad0ff 0.6px, transparent 3px),
+          radial-gradient(
+            circle at 90% 75%,
+            #bdc4ff 0.8px,
+            #6f6fca44 2px,
+            transparent 7px
+          );
+        translate: calc(var(--space-progress, 0) * 64px)
+          var(--space-scroll, 0px);
+        transition: translate 260ms ease-out;
+        animation: spark-drift 12s ease-in-out infinite alternate;
+      }
+      .space-wake {
+        position: absolute;
+        top: 18%;
+        right: -16vw;
+        width: 72vw;
+        height: 48vh;
+        background: radial-gradient(
+          ellipse,
+          rgba(131, 106, 249, 0.24),
+          rgba(55, 113, 208, 0.13) 32%,
+          transparent 68%
+        );
+        translate: calc(var(--space-progress, 0) * -94vw)
+          calc(var(--space-progress, 0) * 39vh);
+        transform: rotate(-25deg) scaleY(0.55);
+        opacity: 0;
+        transition:
+          opacity 900ms ease-out,
+          translate 420ms ease-out;
+      }
+      .space-background.is-scrolling .space-wake {
+        opacity: 1;
+        transition-duration: 180ms, 420ms;
+      }
+      @keyframes nebula-drift {
+        to {
+          transform: translate(-38px, 26px) scale(1.08);
+        }
+      }
+      @keyframes star-drift {
+        to {
+          transform: translate(18px, -12px);
+        }
+      }
+      @keyframes spark-drift {
+        from {
+          opacity: 0.48;
+        }
+        to {
+          opacity: 0.92;
+          transform: translate(-14px, 10px);
+        }
+      }
 
-    /* Separate the nebula, distant dust and nearby stars so they move at different depths. */
-    .space-background {
-      position: fixed; inset: 0; z-index: -1;
-      pointer-events: none; overflow: hidden;
-    }
-    .space-background::before, .space-background::after {
-      content: ''; position: absolute; inset: -80px -60px -220px;
-    }
-    .space-background::before {
-      background: radial-gradient(ellipse 38% 24% at 12% 18%, rgba(38, 92, 172, 0.28), transparent 72%),
-                  radial-gradient(ellipse 31% 29% at 79% 62%, rgba(133, 63, 158, 0.26), transparent 76%),
-                  radial-gradient(ellipse 14% 23% at 87% 53%, rgba(71, 80, 194, 0.21), transparent 85%);
-      translate: calc(var(--space-progress, 0) * 22px) calc(var(--space-scroll, 0px) * 0.5);
-      animation: nebula-drift 23s ease-in-out infinite alternate;
-    }
-    .space-background::after {
-      background: url('/assets/starfield.svg') center / 100% 100% no-repeat;
-      translate: calc(var(--space-progress, 0) * -36px) calc(var(--space-scroll, 0px) * 0.7);
-      animation: star-drift 28s ease-in-out infinite alternate;
-    }
-    .space-sparks {
-      position: absolute; inset: -50px -84px -220px;
-      background:
-        radial-gradient(circle at 9% 27%, #d2eaff 0.9px, #567bd776 2px, transparent 7px),
-        radial-gradient(circle at 17% 14%, #b4cbff 0.7px, transparent 2px),
-        radial-gradient(circle at 26% 72%, #a9caff 0.6px, transparent 2px),
-        radial-gradient(circle at 64% 17%, #ffe5cd 0.8px, #c8906b55 2px, transparent 6px),
-        radial-gradient(circle at 86% 45%, #efccff 1px, #a265ca77 2px, transparent 8px),
-        radial-gradient(circle at 93% 29%, #cad0ff 0.6px, transparent 3px),
-        radial-gradient(circle at 90% 75%, #bdc4ff 0.8px, #6f6fca44 2px, transparent 7px);
-      translate: calc(var(--space-progress, 0) * 64px) var(--space-scroll, 0px);
-      transition: translate 260ms ease-out;
-      animation: spark-drift 12s ease-in-out infinite alternate;
-    }
-    .space-wake {
-      position: absolute; top: 18%; right: -16vw; width: 72vw; height: 48vh;
-      background: radial-gradient(ellipse, rgba(131, 106, 249, 0.24), rgba(55, 113, 208, 0.13) 32%, transparent 68%);
-      translate: calc(var(--space-progress, 0) * -94vw) calc(var(--space-progress, 0) * 39vh);
-      transform: rotate(-25deg) scaleY(0.55);
-      opacity: 0; transition: opacity 900ms ease-out, translate 420ms ease-out;
-    }
-    .space-background.is-scrolling .space-wake { opacity: 1; transition-duration: 180ms, 420ms; }
-    @keyframes nebula-drift { to { transform: translate(-38px, 26px) scale(1.08); } }
-    @keyframes star-drift { to { transform: translate(18px, -12px); } }
-    @keyframes spark-drift { from { opacity: 0.48; } to { opacity: 0.92; transform: translate(-14px, 10px); } }
+      .wrap {
+        max-width: var(--wrap);
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      @media (max-width: 560px) {
+        .wrap {
+          padding: 0 16px;
+        }
+      }
 
-    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
-    @media (max-width: 560px) { .wrap { padding: 0 16px; } }
+      /* Nav */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(14, 15, 17, 0.72);
+        backdrop-filter: blur(24px) saturate(180%);
+        -webkit-backdrop-filter: blur(24px) saturate(180%);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav .wrap {
+        display: flex;
+        align-items: center;
+        height: 60px;
+        gap: 24px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 800;
+        font-size: 1.3rem;
+        color: var(--text-bright);
+        text-decoration: none;
+        letter-spacing: -0.01em;
+      }
+      .brand img {
+        width: 39px;
+        height: 34px;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        margin-left: auto;
+      }
+      .nav-links a:not(.btn) {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        padding: 8px 12px;
+        border-radius: var(--radius-sm);
+        transition:
+          color 0.15s,
+          background 0.15s;
+      }
+      .nav-links a:not(.btn):hover {
+        color: var(--text-bright);
+        background: var(--bg-hover);
+      }
+      .nav-links .btn {
+        margin-left: 8px;
+      }
+      .nav-links .nav-gh {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .nav-gh svg {
+        width: 18px;
+        height: 18px;
+      }
+      @media (max-width: 1100px) {
+        .nav-links a[href^="#"] {
+          display: none;
+        }
+      }
+      @media (max-width: 760px) {
+        .nav-links a:not(.btn):not(.nav-gh) {
+          display: none;
+        }
+        .nav-gh span {
+          display: none;
+        }
+      }
 
-    /* Nav */
-    .nav {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(14, 15, 17, 0.72);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav .wrap { display: flex; align-items: center; height: 60px; gap: 24px; }
-    .brand {
-      display: inline-flex; align-items: center; gap: 10px;
-      font-weight: 800; font-size: 1.3rem; color: var(--text-bright);
-      text-decoration: none; letter-spacing: -0.01em;
-    }
-    .brand img { width: 39px; height: 34px; }
-    .nav-links { display: flex; align-items: center; gap: 4px; margin-left: auto; }
-    .nav-links a:not(.btn) {
-      color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.92rem;
-      padding: 8px 12px; border-radius: var(--radius-sm);
-      transition: color 0.15s, background 0.15s;
-    }
-    .nav-links a:not(.btn):hover { color: var(--text-bright); background: var(--bg-hover); }
-    .nav-links .btn { margin-left: 8px; }
-    .nav-links .nav-gh { display: inline-flex; align-items: center; gap: 6px; }
-    .nav-gh svg { width: 18px; height: 18px; }
-    @media (max-width: 1100px) { .nav-links a[href^="#"] { display: none; } }
-    @media (max-width: 760px) {
-      .nav-links a:not(.btn):not(.nav-gh) { display: none; }
-      .nav-gh span { display: none; }
-    }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-family: var(--font-ui);
+        font-weight: 700;
+        font-size: 0.92rem;
+        padding: 10px 18px;
+        border-radius: var(--radius-md);
+        text-decoration: none;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition:
+          background 0.15s,
+          border-color 0.15s,
+          color 0.15s,
+          transform 0.2s var(--ease-out);
+      }
+      .btn svg {
+        width: 16px;
+        height: 16px;
+        flex: none;
+      }
+      .btn-primary {
+        background: var(--brand-gradient);
+        color: #fff;
+      }
+      .btn-primary:hover {
+        background: var(--brand-gradient);
+        filter: brightness(1.12);
+      }
+      .btn-ghost {
+        background: var(--bg-input);
+        color: var(--text-normal);
+        border-color: var(--border-strong);
+      }
+      .btn-ghost:hover {
+        color: var(--text-bright);
+        border-color: var(--brand-text);
+      }
+      .btn-lg {
+        padding: 13px 22px;
+        font-size: 0.98rem;
+      }
+      .btn:focus-visible,
+      .nav-links a:focus-visible {
+        outline: 2px solid var(--brand-text);
+        outline-offset: 2px;
+      }
 
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      font-family: var(--font-ui); font-weight: 700; font-size: 0.92rem;
-      padding: 10px 18px; border-radius: var(--radius-md);
-      text-decoration: none; border: 1px solid transparent; cursor: pointer;
-      transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.2s var(--ease-out);
-    }
-    .btn svg { width: 16px; height: 16px; flex: none; }
-    .btn-primary { background: var(--brand-gradient); color: #fff; }
-    .btn-primary:hover { background: var(--brand-gradient); filter: brightness(1.12); }
-    .btn-ghost { background: var(--bg-input); color: var(--text-normal); border-color: var(--border-strong); }
-    .btn-ghost:hover { color: var(--text-bright); border-color: var(--brand-text); }
-    .btn-lg { padding: 13px 22px; font-size: 0.98rem; }
-    .btn:focus-visible, .nav-links a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
+      /* Hero */
+      .hero {
+        position: relative;
+        padding: 88px 0 0;
+        text-align: center;
+      }
+      .hero-glow {
+        position: absolute;
+        inset: -120px 0 auto;
+        height: 900px;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .hero-glow span {
+        position: absolute;
+        width: 52vmax;
+        height: 52vmax;
+        border-radius: 50%;
+        filter: blur(60px);
+        opacity: 0.18;
+      }
+      .hero-glow .g1 {
+        background: radial-gradient(circle, #0a6fe0, transparent 62%);
+        left: -10vmax;
+        top: -24vmax;
+        animation: drift1 16s ease-in-out infinite alternate;
+      }
+      .hero-glow .g2 {
+        background: radial-gradient(circle, #6d35e8, transparent 62%);
+        right: -12vmax;
+        top: -18vmax;
+        animation: drift2 19s ease-in-out infinite alternate;
+      }
+      @keyframes drift1 {
+        to {
+          transform: translate(14vmax, 8vmax) scale(1.15);
+        }
+      }
+      @keyframes drift2 {
+        to {
+          transform: translate(-12vmax, 12vmax) scale(0.9);
+        }
+      }
 
-    /* Hero */
-    .hero { position: relative; padding: 88px 0 0; text-align: center; }
-    .hero-glow { position: absolute; inset: -120px 0 auto; height: 900px; z-index: -1; pointer-events: none; overflow: hidden; }
-    .hero-glow span { position: absolute; width: 52vmax; height: 52vmax; border-radius: 50%; filter: blur(60px); opacity: 0.18; }
-    .hero-glow .g1 { background: radial-gradient(circle, #0a6fe0, transparent 62%); left: -10vmax; top: -24vmax; animation: drift1 16s ease-in-out infinite alternate; }
-    .hero-glow .g2 { background: radial-gradient(circle, #6d35e8, transparent 62%); right: -12vmax; top: -18vmax; animation: drift2 19s ease-in-out infinite alternate; }
-    @keyframes drift1 { to { transform: translate(14vmax, 8vmax) scale(1.15); } }
-    @keyframes drift2 { to { transform: translate(-12vmax, 12vmax) scale(0.9); } }
+      .enter {
+        opacity: 0;
+        transform: translateY(18px);
+        animation: enter 0.9s var(--ease-out) forwards;
+        animation-delay: calc(var(--i) * 110ms + 80ms);
+      }
+      @keyframes enter {
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
 
-    .enter { opacity: 0; transform: translateY(18px); animation: enter 0.9s var(--ease-out) forwards; animation-delay: calc(var(--i) * 110ms + 80ms); }
-    @keyframes enter { to { opacity: 1; transform: none; } }
+      .btn-shine {
+        position: relative;
+        overflow: hidden;
+      }
+      .btn-shine::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+          100deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.35) 50%,
+          transparent 70%
+        );
+        transform: translateX(-120%);
+        animation: shine 3.6s 1.4s ease-in-out infinite;
+      }
+      @keyframes shine {
+        0% {
+          transform: translateX(-120%);
+        }
+        35%,
+        100% {
+          transform: translateX(120%);
+        }
+      }
 
-    .btn-shine { position: relative; overflow: hidden; }
-    .btn-shine::after {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
-      transform: translateX(-120%); animation: shine 3.6s 1.4s ease-in-out infinite;
-    }
-    @keyframes shine { 0% { transform: translateX(-120%); } 35%, 100% { transform: translateX(120%); } }
+      .beta-note .dot {
+        animation: live 2.4s ease-out infinite;
+      }
+      @keyframes live {
+        0% {
+          box-shadow: 0 0 0 0 rgba(35, 165, 90, 0.6);
+        }
+        70%,
+        100% {
+          box-shadow: 0 0 0 8px rgba(35, 165, 90, 0);
+        }
+      }
+      h1 {
+        font-weight: 800;
+        color: var(--text-bright);
+        font-size: clamp(2.3rem, 6vw, 4rem);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+        max-width: 820px;
+        margin: 0 auto 20px;
+      }
+      h1 .accent {
+        background: linear-gradient(110deg, #3fa2ff, #9a6bff);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .lede {
+        font-size: 1.12rem;
+        color: var(--text-muted);
+        max-width: 620px;
+        margin: 0 auto 32px;
+      }
+      .beta-note {
+        color: var(--text-normal);
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin: -12px auto 24px;
+        max-width: 520px;
+      }
+      .beta-note .dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--success);
+        margin-right: 8px;
+        vertical-align: 0.08em;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .hero-actions + .beta-next {
+        color: var(--text-muted);
+        font-size: 0.9rem;
+        margin: 12px auto 0;
+      }
+      .hero-import {
+        max-width: 620px;
+        margin: 24px auto 40px;
+        padding: 14px 20px;
+        background: var(--brand-tint);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        font-size: 0.95rem;
+      }
+      .hero-import strong {
+        color: var(--brand-text);
+      }
 
-    .beta-note .dot { animation: live 2.4s ease-out infinite; }
-    @keyframes live { 0% { box-shadow: 0 0 0 0 rgba(35, 165, 90, 0.6); } 70%, 100% { box-shadow: 0 0 0 8px rgba(35, 165, 90, 0); } }
-    h1 {
-      font-weight: 800; color: var(--text-bright);
-      font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -0.035em;
-      max-width: 820px; margin: 0 auto 20px;
-    }
-    h1 .accent { background: linear-gradient(110deg, #3fa2ff, #9a6bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .lede { font-size: 1.12rem; color: var(--text-muted); max-width: 620px; margin: 0 auto 32px; }
-    .beta-note { color: var(--text-normal); font-weight: 600; font-size: 0.95rem; margin: -12px auto 24px; max-width: 520px; }
-    .beta-note .dot {
-      display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-      background: var(--success); margin-right: 8px; vertical-align: 0.08em;
-    }
-    .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .hero-actions + .beta-next { color: var(--text-muted); font-size: 0.9rem; margin: 12px auto 0; }
-    .hero-import {
-      max-width: 620px; margin: 24px auto 40px; padding: 14px 20px;
-      background: var(--brand-tint); border: 1px solid var(--border-strong); border-radius: var(--radius-md);
-      font-size: 0.95rem;
-    }
-    .hero-import strong { color: var(--brand-text); }
+      /* Screenshot frame, styled like the app's own floating surfaces */
+      .shot {
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-strong);
+        background: var(--bg-rail);
+        box-shadow: var(--shadow-shot);
+        overflow: hidden;
+      }
+      .shot img {
+        width: 100%;
+      }
+      .hero .shot {
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      /* JS flattens the tilt as the page scrolls. */
+      .hero-stage {
+        perspective: 1600px;
+      }
+      .js .hero-stage .shot {
+        transform: rotateX(var(--tilt, 14deg)) scale(var(--tilt-scale, 0.95));
+        transform-origin: 50% 0;
+        will-change: transform;
+      }
 
-    /* Screenshot frame, styled like the app's own floating surfaces */
-    .shot {
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border-strong);
-      background: var(--bg-rail);
-      box-shadow: var(--shadow-shot);
-      overflow: hidden;
-    }
-    .shot img { width: 100%; }
-    .hero .shot { max-width: 1120px; margin: 0 auto; }
-    /* JS flattens the tilt as the page scrolls. */
-    .hero-stage { perspective: 1600px; }
-    .js .hero-stage .shot { transform: rotateX(var(--tilt, 14deg)) scale(var(--tilt-scale, 0.95)); transform-origin: 50% 0; will-change: transform; }
+      /* Sections */
+      section {
+        padding: 112px 0 0;
+      }
+      .section-head {
+        max-width: 680px;
+        margin: 0 auto 56px;
+        text-align: center;
+      }
+      .kicker {
+        display: block;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--brand-text);
+        margin-bottom: 12px;
+      }
+      h2 {
+        font-weight: 800;
+        color: var(--text-bright);
+        font-size: clamp(1.8rem, 4vw, 2.6rem);
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+        margin-bottom: 14px;
+      }
+      .section-head p {
+        color: var(--text-muted);
+        font-size: 1.05rem;
+      }
 
-    /* Sections */
-    section { padding: 112px 0 0; }
-    .section-head { max-width: 680px; margin: 0 auto 56px; text-align: center; }
-    .kicker {
-      display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
-      text-transform: uppercase; color: var(--brand-text); margin-bottom: 12px;
-    }
-    h2 {
-      font-weight: 800; color: var(--text-bright);
-      font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.12; letter-spacing: -0.03em;
-      margin-bottom: 14px;
-    }
-    .section-head p { color: var(--text-muted); font-size: 1.05rem; }
+      /* Alternating feature rows */
+      .rows {
+        display: flex;
+        flex-direction: column;
+        gap: 96px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 5fr 7fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .row.flip {
+        grid-template-columns: 7fr 5fr;
+      }
+      .row.flip .row-text {
+        order: 2;
+      }
+      .row-text h3 {
+        font-size: clamp(1.75rem, 2.6vw, 2rem);
+        font-weight: 700;
+        color: var(--text-bright);
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin-bottom: 12px;
+      }
+      .row-text p {
+        color: var(--text-muted);
+        font-size: 1.125rem;
+        line-height: 1.7;
+        margin-bottom: 18px;
+      }
+      .ticks {
+        list-style: disc;
+        display: grid;
+        gap: 10px;
+        padding-left: 20px;
+      }
+      .ticks li {
+        color: var(--text-normal);
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        padding-left: 4px;
+      }
+      .ticks li::marker {
+        color: var(--text-muted);
+        font-size: 0.75em;
+      }
+      .ticks svg {
+        display: none;
+      }
+      .icon-chip {
+        display: none;
+      }
+      .icon-chip svg {
+        width: 20px;
+        height: 20px;
+      }
+      @media (max-width: 900px) {
+        .row,
+        .row.flip {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+        .row.flip .row-text {
+          order: 0;
+        }
+        .rows {
+          gap: 72px;
+        }
+      }
 
-    /* Alternating feature rows */
-    .rows { display: flex; flex-direction: column; gap: 96px; }
-    .row { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; }
-    .row.flip { grid-template-columns: 7fr 5fr; }
-    .row.flip .row-text { order: 2; }
-    .row-text h3 {
-      font-size: clamp(1.75rem, 2.6vw, 2rem); font-weight: 700; color: var(--text-bright);
-      letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 12px;
-    }
-    .row-text p { color: var(--text-muted); font-size: 1.125rem; line-height: 1.7; margin-bottom: 18px; }
-    .ticks { list-style: disc; display: grid; gap: 10px; padding-left: 20px; }
-    .ticks li { color: var(--text-normal); font-size: 1.0625rem; line-height: 1.65; padding-left: 4px; }
-    .ticks li::marker { color: var(--text-muted); font-size: 0.75em; }
-    .ticks svg { display: none; }
-    .icon-chip {
-      display: none;
-    }
-    .icon-chip svg { width: 20px; height: 20px; }
-    @media (max-width: 900px) {
-      .row, .row.flip { grid-template-columns: 1fr; gap: 28px; }
-      .row.flip .row-text { order: 0; }
-      .rows { gap: 72px; }
-    }
+      /* Mobile showcase */
+      .devices {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 56px;
+        align-items: center;
+        background: var(--bg-sidebar);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 56px;
+        overflow: hidden;
+      }
+      .phones {
+        display: flex;
+        gap: 20px;
+      }
+      .phone {
+        width: 230px;
+        border-radius: 34px;
+        padding: 8px;
+        background: #050506;
+        border: 1px solid var(--border-strong);
+        box-shadow: var(--shadow-shot);
+      }
+      .phone img {
+        border-radius: 27px;
+      }
+      .phone:nth-child(2) {
+        transform: translateY(36px);
+      }
+      .platforms {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 22px;
+      }
+      .devices .store-badges {
+        margin: 14px -10px 0;
+      }
+      .platform {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--text-normal);
+        background: var(--bg-input);
+        border: 1px solid var(--border);
+        padding: 6px 12px;
+        border-radius: 100px;
+      }
+      @media (max-width: 960px) {
+        .devices {
+          grid-template-columns: 1fr;
+          padding: 36px 24px 64px;
+        }
+        .phones {
+          justify-content: center;
+        }
+      }
+      @media (max-width: 560px) {
+        .phone {
+          width: 46%;
+          border-radius: 26px;
+          padding: 6px;
+        }
+        .phone img {
+          border-radius: 21px;
+        }
+        .phones {
+          gap: 12px;
+        }
+      }
 
-    /* Mobile showcase */
-    .devices {
-      display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center;
-      background: var(--bg-sidebar); border: 1px solid var(--border);
-      border-radius: 24px; padding: 56px; overflow: hidden;
-    }
-    .phones { display: flex; gap: 20px; }
-    .phone {
-      width: 230px; border-radius: 34px; padding: 8px;
-      background: #050506; border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow-shot);
-    }
-    .phone img { border-radius: 27px; }
-    .phone:nth-child(2) { transform: translateY(36px); }
-    .platforms { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
-    .devices .store-badges { margin: 14px -10px 0; }
-    .platform {
-      font-size: 0.85rem; font-weight: 700; color: var(--text-normal);
-      background: var(--bg-input); border: 1px solid var(--border);
-      padding: 6px 12px; border-radius: 100px;
-    }
-    @media (max-width: 960px) {
-      .devices { grid-template-columns: 1fr; padding: 36px 24px 64px; }
-      .phones { justify-content: center; }
-    }
-    @media (max-width: 560px) {
-      .phone { width: 46%; border-radius: 26px; padding: 6px; }
-      .phone img { border-radius: 21px; }
-      .phones { gap: 12px; }
-    }
+      /* Feature grid */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .card {
+        background: var(--bg-primary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 26px;
+        transition:
+          border-color 0.2s,
+          transform 0.2s var(--ease-out);
+      }
+      .card:hover {
+        border-color: var(--border-strong);
+        transform: translateY(-2px);
+      }
+      .card .icon-chip {
+        margin-bottom: 14px;
+      }
+      .card h3 {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-bright);
+        margin-bottom: 6px;
+      }
+      .card p {
+        font-size: 1rem;
+        color: var(--text-muted);
+      }
+      @media (max-width: 900px) {
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 600px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
 
-    /* Feature grid */
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .card {
-      background: var(--bg-primary); border: 1px solid var(--border);
-      border-radius: var(--radius-lg); padding: 26px;
-      transition: border-color 0.2s, transform 0.2s var(--ease-out);
-    }
-    .card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
-    .card .icon-chip { margin-bottom: 14px; }
-    .card h3 { font-size: 1.2rem; font-weight: 700; color: var(--text-bright); margin-bottom: 6px; }
-    .card p { font-size: 1rem; color: var(--text-muted); }
-    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+      /* Self-host */
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .panel {
+        background: var(--bg-primary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 36px;
+      }
+      .panel h3 {
+        font-size: 1.35rem;
+        font-weight: 800;
+        color: var(--text-bright);
+        letter-spacing: -0.02em;
+        margin-bottom: 10px;
+      }
+      .panel p {
+        color: var(--text-muted);
+        margin-bottom: 20px;
+      }
+      .release-notify fieldset {
+        border: 0;
+      }
+      .release-notify legend {
+        color: var(--text-bright);
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .release-notify fieldset p {
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+      }
+      .release-notify label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        padding: 4px 0;
+        cursor: pointer;
+      }
+      .release-notify input {
+        width: 1rem;
+        height: 1rem;
+        accent-color: var(--brand);
+      }
+      .release-notify input:focus-visible {
+        outline: 2px solid var(--brand-text);
+        outline-offset: 2px;
+      }
+      .release-notify .btn {
+        margin-top: 12px;
+      }
+      @media (max-width: 820px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+        .panel {
+          padding: 26px;
+        }
+      }
+      .split > *,
+      .row > *,
+      .devices > *,
+      .grid > * {
+        min-width: 0;
+      }
 
-    /* Self-host */
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .panel {
-      background: var(--bg-primary); border: 1px solid var(--border);
-      border-radius: var(--radius-lg); padding: 36px;
-    }
-    .panel h3 { font-size: 1.35rem; font-weight: 800; color: var(--text-bright); letter-spacing: -0.02em; margin-bottom: 10px; }
-    .panel p { color: var(--text-muted); margin-bottom: 20px; }
-    .release-notify fieldset { border: 0; }
-    .release-notify legend { color: var(--text-bright); font-weight: 700; margin-bottom: 4px; }
-    .release-notify fieldset p { font-size: 0.9rem; margin-bottom: 8px; }
-    .release-notify label { display: flex; align-items: center; gap: 8px; width: fit-content; padding: 4px 0; cursor: pointer; }
-    .release-notify input { width: 1rem; height: 1rem; accent-color: var(--brand); }
-    .release-notify input:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
-    .release-notify .btn { margin-top: 12px; }
-    @media (max-width: 820px) { .split { grid-template-columns: 1fr; } .panel { padding: 26px; } }
-    .split > *, .row > *, .devices > *, .grid > * { min-width: 0; }
+      /* CTA + footer */
+      .cta {
+        margin-top: 112px;
+        text-align: center;
+        background:
+          radial-gradient(
+            50% 120% at 35% 0%,
+            rgba(10, 111, 224, 0.24),
+            transparent 70%
+          ),
+          radial-gradient(
+            50% 120% at 68% 0%,
+            rgba(109, 53, 232, 0.2),
+            transparent 70%
+          ),
+          var(--bg-sidebar);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 72px 24px;
+      }
+      .cta p {
+        color: var(--text-muted);
+        max-width: 520px;
+        margin: 0 auto 28px;
+      }
+      footer {
+        margin-top: 80px;
+        border-top: 1px solid var(--border);
+        padding: 32px 0 40px;
+      }
+      footer .wrap {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      footer nav {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-left: auto;
+      }
+      footer nav a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      footer nav a:hover {
+        color: var(--text-bright);
+      }
+      footer small {
+        color: var(--text-muted);
+        font-size: 0.85rem;
+        width: 100%;
+      }
 
-    /* CTA + footer */
-    .cta {
-      margin-top: 112px; text-align: center;
-      background: radial-gradient(50% 120% at 35% 0%, rgba(10, 111, 224, 0.24), transparent 70%), radial-gradient(50% 120% at 68% 0%, rgba(109, 53, 232, 0.2), transparent 70%), var(--bg-sidebar);
-      border: 1px solid var(--border); border-radius: 24px; padding: 72px 24px;
-    }
-    .cta p { color: var(--text-muted); max-width: 520px; margin: 0 auto 28px; }
-    footer { margin-top: 80px; border-top: 1px solid var(--border); padding: 32px 0 40px; }
-    footer .wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-    footer nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
-    footer nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    footer nav a:hover { color: var(--text-bright); }
-    footer small { color: var(--text-muted); font-size: 0.85rem; width: 100%; }
-
-    /* Reveal on scroll; content stays visible without JS */
-    .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms); }
-    .js .reveal.in { opacity: 1; transform: none; }
-    /* Feature screenshots slide in from their own side; main clips them so the page can't scroll sideways. */
-    main { overflow-x: clip; }
-    .js .row.reveal .shot { opacity: 0; transform: translateX(48px) scale(0.97); transition: opacity 0.9s 0.15s var(--ease-out), transform 0.9s 0.15s var(--ease-out); }
-    .js .row.flip.reveal .shot { transform: translateX(-48px) scale(0.97); }
-    .js .row.reveal.in .shot { opacity: 1; transform: none; }
-    .js .reveal.in.card:hover { transform: translateY(-2px); transition-delay: 0s; }
-    .phone { animation: float 7s ease-in-out infinite; }
-    .phone:nth-child(2) { animation-delay: -3.5s; }
-    @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
-    @media (prefers-reduced-motion: reduce) {
-      .js .reveal, .js .row.reveal .shot, .enter { opacity: 1; transform: none; transition: none; animation: none; }
-      .js .hero-stage .shot { transform: none; }
-      .hero-glow span, .btn-shine::after, .beta-note .dot, .phone { animation: none; }
-      .space-background::before, .space-background::after, .space-sparks { animation: none; transition: none; translate: none; }
-      .space-wake { display: none; }
-    }
-  </style>
-  <script>document.documentElement.classList.add('js');</script>
-</head>
-<body>
-  <div class="space-background" aria-hidden="true">
-    <span class="space-wake"></span>
-    <span class="space-sparks"></span>
-  </div>
-  <nav class="nav" aria-label="Main">
-    <div class="wrap">
-      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
-      <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#themes">Themes</a>
-        <a href="#apps">Apps</a>
-        <a href="/security/">Security</a>
-        <a href="/agents/">Agents &amp; bots</a>
-        <a href="#self-host">Self-hosting</a>
-        <a href="/download/">Download</a>
-        <a href="https://github.com/hasht-net" target="_blank" rel="noopener" class="nav-gh" aria-label="hasht on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg><span>GitHub</span></a>
-        <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
-      </div>
+      /* Reveal on scroll; content stays visible without JS */
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.8s var(--ease-out),
+          transform 0.8s var(--ease-out);
+        transition-delay: calc(var(--i, 0) * 90ms);
+      }
+      .js .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+      /* Feature screenshots slide in from their own side; main clips them so the page can't scroll sideways. */
+      main {
+        overflow-x: clip;
+      }
+      .js .row.reveal .shot {
+        opacity: 0;
+        transform: translateX(48px) scale(0.97);
+        transition:
+          opacity 0.9s 0.15s var(--ease-out),
+          transform 0.9s 0.15s var(--ease-out);
+      }
+      .js .row.flip.reveal .shot {
+        transform: translateX(-48px) scale(0.97);
+      }
+      .js .row.reveal.in .shot {
+        opacity: 1;
+        transform: none;
+      }
+      .js .reveal.in.card:hover {
+        transform: translateY(-2px);
+        transition-delay: 0s;
+      }
+      .phone {
+        animation: float 7s ease-in-out infinite;
+      }
+      .phone:nth-child(2) {
+        animation-delay: -3.5s;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          translate: 0 0;
+        }
+        50% {
+          translate: 0 -10px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .js .reveal,
+        .js .row.reveal .shot,
+        .enter {
+          opacity: 1;
+          transform: none;
+          transition: none;
+          animation: none;
+        }
+        .js .hero-stage .shot {
+          transform: none;
+        }
+        .hero-glow span,
+        .btn-shine::after,
+        .beta-note .dot,
+        .phone {
+          animation: none;
+        }
+        .space-background::before,
+        .space-background::after,
+        .space-sparks {
+          animation: none;
+          transition: none;
+          translate: none;
+        }
+        .space-wake {
+          display: none;
+        }
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <div class="space-background" aria-hidden="true">
+      <span class="space-wake"></span>
+      <span class="space-sparks"></span>
     </div>
-  </nav>
-
-  <header class="hero">
-    <div class="hero-glow" aria-hidden="true"><span class="g1"></span><span class="g2"></span></div>
-    <div class="wrap">
-      <h1 class="enter" style="--i: 0">The chat server that stays <span class="accent">yours</span>.</h1>
-      <p class="lede enter" style="--i: 1">
-        Channels, forums, threads, voice and video. Now with custom themes that make it feel like your place.
-        Try it today on Hasht Cloud. Self-hosting is coming soon.
-      </p>
-      <p class="beta-note enter" style="--i: 2"><span class="dot"></span>Open beta is live. Seats are limited.</p>
-      <div class="hero-actions enter" style="--i: 3">
-        <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY" class="btn btn-primary btn-lg btn-shine" aria-describedby="hero-beta-next">
-          Join the open beta
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg">Log in</a>
-      </div>
-      <p id="hero-beta-next" class="beta-next enter" style="--i: 3">Create an account or log in, accept the invite, then start your own server.</p>
-      <p class="hero-import enter" style="--i: 4">
-        <strong>Moving from Discord?</strong> Import your server and text history. Members can link their Discord account to claim their imported messages.
-      </p>
-      <div class="hero-stage enter" style="--i: 5"><div class="shot">
-        <img src="assets/screenshots/hero.jpg?v=20261210" width="1600" height="1000"
-             alt="The Hasht app: a community's #general channel with custom avatars, reactions, thread replies, and an online member list" />
-      </div></div>
-    </div>
-  </header>
-
-  <main>
-    <section id="themes" aria-labelledby="themes-heading">
+    <nav class="nav" aria-label="Main">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Custom themes</span>
-          <h2 id="themes-heading">Your personality isn’t a premium feature.</h2>
-          <p class="theme-promise">Custom themes. Animated emoji. No upgrade required.</p>
-          <p>A color, a gradient, or your own wallpaper. Give channels and DMs a shared look, or choose a personal background just for you.</p>
-        </div>
-        <div class="theme-gallery">
-          <figure class="reveal">
-            <a class="shot" href="/assets/screenshots/theme-gradient.jpg?v=20261210" aria-label="View the purple gradient theme screenshot at full size">
-              <img src="/assets/screenshots/theme-gradient.jpg?v=20261210" width="1280" height="800" loading="lazy" alt="The real Hasht app with a blue-to-purple channel background, bubble messages, and matching tinted navigation" />
-            </a>
-            <figcaption><strong>A theme that goes beyond the chat.</strong> Extend your background colors into the sidebars and header.</figcaption>
-          </figure>
-          <figure class="reveal">
-            <a class="shot" href="/assets/screenshots/theme-two-sided.jpg?v=20261210" aria-label="View the green two-sided bubble theme screenshot at full size">
-              <img src="/assets/screenshots/theme-two-sided.jpg?v=20261210" width="1280" height="800" loading="lazy" alt="The real Hasht app with a green gradient theme and two-sided bubbles, with your own messages on the right" />
-            </a>
-            <figcaption><strong>Your messages, your layout.</strong> Choose flat messages or bubbles, with your own replies optionally on the right.</figcaption>
-          </figure>
-        </div>
-        <p class="theme-gallery-note">Real app screenshots with sample conversations. Personal backgrounds, dimming and message backing let you adjust your own view without changing everyone else's.</p>
-      </div>
-    </section>
-
-    <section id="new" aria-labelledby="new-heading">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">More to make it yours</span>
-          <h2 id="new-heading">A few more reasons to move in.</h2>
-          <p>New ways to decide together and welcome your people.</p>
-        </div>
-        <div class="split">
-          <article class="card reveal">
-            <span class="feature-tag">Decide together</span>
-            <h3>Put it to a poll</h3>
-            <p>Create a poll right in chat. Choose how long it runs and when results become visible, with final results posted back to the channel.</p>
-          </article>
-          <article class="card reveal" style="--i: 1">
-            <span class="feature-tag">A warmer welcome</span>
-            <h3>The right role, on arrival</h3>
-            <p>Link a server role to an invite so people joining through it automatically receive that role. Less setup, more conversation.</p>
-          </article>
+        <a href="/" class="brand"
+          ><img
+            src="/assets/logo-mark.png"
+            alt=""
+            width="39"
+            height="34"
+          />hasht</a
+        >
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#themes">Themes</a>
+          <a href="#apps">Apps</a>
+          <a href="/security/">Security</a>
+          <a href="/agents/">Agents &amp; bots</a>
+          <a href="#self-host">Self-hosting</a>
+          <a href="/download/">Download</a>
+          <a
+            href="https://github.com/hasht-net"
+            target="_blank"
+            rel="noopener"
+            class="nav-gh"
+            aria-label="hasht on GitHub"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"
+              /></svg
+            ><span>GitHub</span></a
+          >
+          <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
         </div>
       </div>
-    </section>
+    </nav>
 
-    <section id="features">
+    <header class="hero">
+      <div class="hero-glow" aria-hidden="true">
+        <span class="g1"></span><span class="g2"></span>
+      </div>
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Features</span>
-          <h2>Keep the conversation going.</h2>
-          <p>Organized channels, real conversations and the tools to keep them tidy. The screenshots below show the real app.</p>
+        <h1 class="enter" style="--i: 0">
+          The chat server that stays <span class="accent">yours</span>.
+        </h1>
+        <p class="lede enter" style="--i: 1">
+          Channels, forums, threads, voice and video. Custom themes that make it
+          feel like your place. Privacy and security focused. Open source and
+          self-hosting coming soon. Try chatting with your friends today on
+          Hasht Cloud.
+        </p>
+        <p class="beta-note enter" style="--i: 2">
+          <span class="dot"></span>Open beta is live. Seats are limited.
+        </p>
+        <div class="hero-actions enter" style="--i: 3">
+          <a
+            href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
+            class="btn btn-primary btn-lg btn-shine"
+            aria-describedby="hero-beta-next"
+          >
+            Join the open beta
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg"
+            >Log in</a
+          >
         </div>
-
-        <div class="rows">
-          <div class="row reveal">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"/><path d="M8 10h8M8 14h5"/></svg></span>
-              <h3>Threads keep busy channels readable</h3>
-              <p>Reply in a thread from any message and the side conversation stays out of the main channel.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Markdown and code blocks with syntax highlighting</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Reactions, pins, mentions and a recent threads menu</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Sections to group channels the way your team works</li>
-              </ul>
-            </div>
-            <div class="shot"><img src="assets/screenshots/threads.jpg?v=20261210" width="1600" height="1000" loading="lazy" alt="An #engineering channel with a code snippet and a thread panel open on the right" /></div>
-          </div>
-
-          <div class="row flip reveal" id="voice">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span>
-              <h3>Voice and video, built into every server</h3>
-              <p>Drop into a voice channel to talk, turn your camera on, or share your screen with its audio.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Calls go through a relay, so participants never see each other's IP address</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Noise suppression, speaking indicators and a full-screen stage</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Live camera resolution and frame-rate controls</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>A soundboard for the moments that need an airhorn</li>
-              </ul>
-            </div>
-            <div class="shot"><img src="assets/screenshots/voice.jpg?v=20261210" width="1600" height="1000" loading="lazy" alt="The Lounge voice channel with a shared community-night plan and four participants represented by custom avatars" /></div>
-          </div>
-
-          <div class="row reveal" id="forums">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"/><path d="M8 10h8M8 14h5"/></svg></span>
-              <h3>Not every conversation belongs in a chat stream.</h3>
-              <p>Forum channels give ideas, questions and community projects a home of their own. Browse titled posts, then open a discussion without losing your place.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Tags to organize posts and filter by topic</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Sort by recent activity or newest posts</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Open and closed discussions, with replies kept together</li>
-              </ul>
-            </div>
-            <div class="forum-examples">
-              <figure>
-                <a class="shot" href="/assets/screenshots/forum.jpg?v=20261210" aria-label="View the forum channel screenshot at full size"><img src="/assets/screenshots/forum.jpg?v=20261210" width="1440" height="900" loading="lazy" alt="A real Hasht forum channel showing titled community discussions, topic tags, reply counts, activity sorting and a New post button" /></a>
-                <figcaption>Browse the topics. Find your conversation.</figcaption>
-              </figure>
-              <figure>
-                <a class="shot" href="/assets/screenshots/forum-discussion.jpg?v=20261210" aria-label="View the forum discussion screenshot at full size"><img src="/assets/screenshots/forum-discussion.jpg?v=20261210" width="1440" height="900" loading="lazy" alt="A real Hasht forum with a selected community project discussion open in a side panel, showing the original post and member replies" /></a>
-                <figcaption>Open a post and keep the discussion together.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="row flip reveal">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
-              <h3>Find that message again</h3>
-              <p>Search messages across your server and DMs. Filter by person, channel or date, then jump back into the conversation.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><code>from:</code>, <code>in:</code>, <code>before:</code> and <code>after:</code> filters</span></li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Matches highlighted across every channel at once</li>
-              </ul>
-            </div>
-            <div class="shot"><img src="assets/screenshots/search.jpg?v=20261210" width="1600" height="1000" loading="lazy" alt="Search results for 'relay' highlighted across four channels" /></div>
-          </div>
-
-          <div class="row reveal">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></span>
-              <h3>Share files, images and links</h3>
-              <p>Drop files into the chat or paste them from your clipboard. View images and play audio or video without leaving the conversation. The server fetches link previews without sharing your IP address with the linked site.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Custom server emoji and GIF search</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Spoilers, slash commands and long-press reactions on mobile</li>
-              </ul>
-            </div>
-            <div class="shot"><img src="assets/screenshots/media.jpg?v=20261210" width="1600" height="1000" loading="lazy" alt="A #design channel with an uploaded color palette, custom member avatars, reactions and thread replies" /></div>
-          </div>
-
-          <div class="row flip reveal">
-            <div class="row-text">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></span>
-              <h3>Choose how long messages stick around</h3>
-              <p>Set how long a channel or DM keeps its history, from seconds to years. Or pick live-only mode, which keeps no chat history; DMs for someone offline wait up to 30 days for delivery.</p>
-              <ul class="ticks">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Everyone in the conversation can see when messages expire</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Group DMs with typing and online status</li>
-              </ul>
-            </div>
-            <div class="shot"><img src="assets/screenshots/dm.jpg?v=20261210" width="1600" height="1000" loading="lazy" alt="A direct message conversation set to disappear after one day" /></div>
+        <p id="hero-beta-next" class="beta-next enter" style="--i: 3">
+          Create an account or and start your own server.
+        </p>
+        <p class="hero-import enter" style="--i: 4">
+          <strong>Leaving Discord?</strong> Import your server and text history.
+          Members can link their Discord account to claim their imported
+          messages.
+        </p>
+        <div class="hero-stage enter" style="--i: 5">
+          <div class="shot">
+            <img
+              src="assets/screenshots/hero.jpg?v=20261210"
+              width="1600"
+              height="1000"
+              alt="The Hasht app: a community's #general channel with custom avatars, reactions, thread replies, and an online member list"
+            />
           </div>
         </div>
       </div>
-    </section>
+    </header>
 
-    <section id="apps">
-      <div class="wrap">
-        <div class="devices reveal">
-          <div>
-            <span class="kicker">Apps</span>
-            <h2>At your desk or on your phone.</h2>
-            <p style="color: var(--text-muted); margin-bottom: 8px;">
-              Use Hasht Cloud on your phone or desktop, or just open it in a browser.
+    <main>
+      <section id="themes" aria-labelledby="themes-heading">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">Custom themes</span>
+            <h2 id="themes-heading">
+              Your personality isn’t a premium feature.
+            </h2>
+            <p class="theme-promise">
+              Custom themes. Animated emoji. No upgrade required.
             </p>
-            <ul class="ticks" style="margin-top: 18px;">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Push notifications with quiet hours and snooze</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Share photos and files straight from your phone</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Desktop tray with unread badges</li>
-            </ul>
-            <div class="platforms">
-              <span class="platform">iOS</span><span class="platform">Android</span><span class="platform">macOS</span>
-              <span class="platform">Windows</span><span class="platform">Linux</span><span class="platform">Web</span>
-            </div>
-            <a href="/download/" class="btn btn-ghost" style="margin-top: 24px;">
-              Download the apps
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <div class="store-badges">
-              <a class="store-badge store-badge--apple" href="https://apps.apple.com/us/app/hasht/id6824742520">
-                <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+            <p>
+              Give channels and DMs a shared look, or choose a personal
+              background just for you.
+            </p>
+          </div>
+          <div class="theme-gallery">
+            <figure class="reveal">
+              <a
+                class="shot"
+                href="/assets/screenshots/theme-gradient.jpg?v=20261210"
+                aria-label="View the purple gradient theme screenshot at full size"
+              >
+                <img
+                  src="/assets/screenshots/theme-gradient.jpg?v=20261210"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  alt="The real Hasht app with a blue-to-purple channel background, bubble messages, and matching tinted navigation"
+                />
               </a>
-              <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=net.hasht.app">
-                <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
+              <figcaption>
+                Fully customizable, share control with friends or take control
+                of your own view.
+              </figcaption>
+            </figure>
+            <figure class="reveal">
+              <a
+                class="shot"
+                href="/assets/screenshots/theme-two-sided.jpg?v=20261210"
+                aria-label="View the green two-sided bubble theme screenshot at full size"
+              >
+                <img
+                  src="/assets/screenshots/theme-two-sided.jpg?v=20261210"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  alt="The real Hasht app with a green gradient theme and two-sided bubbles, with your own messages on the right"
+                />
+              </a>
+              <figcaption>Any chat layout you want, you got.</figcaption>
+            </figure>
+          </div>
+          <p class="theme-gallery-note">
+            Real app screenshots with sample conversations. Personal
+            backgrounds, dimming and message backing let you adjust your own
+            view without changing everyone else's.
+          </p>
+        </div>
+      </section>
+
+      <section id="new" aria-labelledby="new-heading">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">More to make it yours</span>
+            <h2 id="new-heading">A few more reasons to move in.</h2>
+            <p>New ways to decide together and welcome your people.</p>
+          </div>
+          <div class="split">
+            <article class="card reveal">
+              <span class="feature-tag">Decide together</span>
+              <h3>Put it to a poll</h3>
+              <p>
+                Create a poll right in chat. Results posted back to the channel.
+              </p>
+            </article>
+            <article class="card reveal" style="--i: 1">
+              <span class="feature-tag">A warmer welcome</span>
+              <h3>The right role, on arrival</h3>
+              <p>
+                Link a server role to an invite so people joining through it
+                automatically receive that role. Less onboarding, more
+                conversation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">Features</span>
+            <h2>Keep the conversation going.</h2>
+            <p>
+              Organized channels, real conversations and the tools to keep them
+              tidy.
+            </p>
+          </div>
+
+          <div class="rows">
+            <div class="row reveal">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"
+                    />
+                    <path d="M8 10h8M8 14h5" /></svg
+                ></span>
+                <h3>Threads keep busy channels readable</h3>
+                <p>
+                  Reply in a thread from any message and the side conversation
+                  stays out of the main channel.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Markdown and code blocks with syntax highlighting
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Reactions, pins, mentions and a recent threads menu
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Sections to group channels the way your team works
+                  </li>
+                </ul>
+              </div>
+              <div class="shot">
+                <img
+                  src="assets/screenshots/threads.jpg?v=20261210"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="An #engineering channel with a code snippet and a thread panel open on the right"
+                />
+              </div>
+            </div>
+
+            <div class="row flip reveal" id="voice">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="2" y="6" width="14" height="12" rx="2" />
+                    <path d="m16 10 6-3v10l-6-3" /></svg
+                ></span>
+                <h3>Voice and video, built into every server</h3>
+                <p>
+                  Drop into a voice channel to talk, turn your camera on, or
+                  share your screen with its audio.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Calls go through a relay, so participants never see each
+                    other's IP address
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Noise suppression, speaking indicators and a full-screen
+                    stage
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Live camera resolution and frame-rate controls
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >A soundboard for the moments that need an airhorn
+                  </li>
+                </ul>
+              </div>
+              <div class="shot">
+                <img
+                  src="assets/screenshots/voice.jpg?v=20261210"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="The Lounge voice channel with a shared community-night plan and four participants represented by custom avatars"
+                />
+              </div>
+            </div>
+
+            <div class="row reveal" id="forums">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"
+                    />
+                    <path d="M8 10h8M8 14h5" /></svg
+                ></span>
+                <h3>Not every conversation belongs in a chat stream.</h3>
+                <p>
+                  Forum channels give ideas, questions and community projects a
+                  home of their own. Browse titled posts, then open a discussion
+                  without losing your place.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Tags to organize posts and filter by topic
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Sort by recent activity or newest posts
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Open and closed discussions, with replies kept together
+                  </li>
+                </ul>
+              </div>
+              <div class="forum-examples">
+                <figure>
+                  <a
+                    class="shot"
+                    href="/assets/screenshots/forum.jpg?v=20261210"
+                    aria-label="View the forum channel screenshot at full size"
+                    ><img
+                      src="/assets/screenshots/forum.jpg?v=20261210"
+                      width="1440"
+                      height="900"
+                      loading="lazy"
+                      alt="A real Hasht forum channel showing titled community discussions, topic tags, reply counts, activity sorting and a New post button"
+                  /></a>
+                  <figcaption>
+                    Browse the topics. Find your conversation.
+                  </figcaption>
+                </figure>
+                <figure>
+                  <a
+                    class="shot"
+                    href="/assets/screenshots/forum-discussion.jpg?v=20261210"
+                    aria-label="View the forum discussion screenshot at full size"
+                    ><img
+                      src="/assets/screenshots/forum-discussion.jpg?v=20261210"
+                      width="1440"
+                      height="900"
+                      loading="lazy"
+                      alt="A real Hasht forum with a selected community project discussion open in a side panel, showing the original post and member replies"
+                  /></a>
+                  <figcaption>
+                    Open a post and keep the discussion together.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="row flip reveal">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m21 21-4.3-4.3" /></svg
+                ></span>
+                <h3>Find that message again</h3>
+                <p>
+                  Search messages across your server and DMs. Filter by person,
+                  channel or date, then jump back into the conversation.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    ><span
+                      ><code>from:</code>, <code>in:</code>,
+                      <code>before:</code> and <code>after:</code> filters</span
+                    >
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Matches highlighted across every channel at once
+                  </li>
+                </ul>
+              </div>
+              <div class="shot">
+                <img
+                  src="assets/screenshots/search.jpg?v=20261210"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="Search results for 'relay' highlighted across four channels"
+                />
+              </div>
+            </div>
+
+            <div class="row reveal">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="9" cy="9" r="2" />
+                    <path d="m21 15-5-5L5 21" /></svg
+                ></span>
+                <h3>Share files, images and links</h3>
+                <p>
+                  Drop files into the chat or paste them from your clipboard.
+                  View images and play audio or video without leaving the
+                  conversation. The server fetches link previews without sharing
+                  your IP address with the linked site.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Custom server emoji and GIF search
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Spoilers, slash commands and long-press reactions on mobile
+                  </li>
+                </ul>
+              </div>
+              <div class="shot">
+                <img
+                  src="assets/screenshots/media.jpg?v=20261210"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="A #design channel with an uploaded color palette, custom member avatars, reactions and thread replies"
+                />
+              </div>
+            </div>
+
+            <div class="row flip reveal">
+              <div class="row-text">
+                <span class="icon-chip"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="13" r="8" />
+                    <path d="M12 9v4l2 2M9 2h6" /></svg
+                ></span>
+                <h3>Choose how long messages stick around</h3>
+                <p>
+                  Set how long a channel or DM keeps its history, from seconds
+                  to years. Or pick live-only mode, which keeps no chat history;
+                  DMs for someone offline wait up to 30 days for delivery.
+                </p>
+                <ul class="ticks">
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Everyone in the conversation can see when messages expire
+                  </li>
+                  <li>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12 5 5L20 7" /></svg
+                    >Group DMs with typing and online status
+                  </li>
+                </ul>
+              </div>
+              <div class="shot">
+                <img
+                  src="assets/screenshots/dm.jpg?v=20261210"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="A direct message conversation set to disappear after one day"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="apps">
+        <div class="wrap">
+          <div class="devices reveal">
+            <div>
+              <span class="kicker">Apps</span>
+              <h2>At your desk or on your phone.</h2>
+              <p style="color: var(--text-muted); margin-bottom: 8px">
+                Use Hasht Cloud on your phone or desktop, or just open it in a
+                browser.
+              </p>
+              <ul class="ticks" style="margin-top: 18px">
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 12 5 5L20 7" /></svg
+                  >Push notifications with quiet hours and snooze
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 12 5 5L20 7" /></svg
+                  >Share photos and files straight from your phone
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 12 5 5L20 7" /></svg
+                  >Desktop tray with unread badges
+                </li>
+              </ul>
+              <div class="platforms">
+                <span class="platform">iOS</span
+                ><span class="platform">Android</span
+                ><span class="platform">macOS</span>
+                <span class="platform">Windows</span
+                ><span class="platform">Linux</span
+                ><span class="platform">Web</span>
+              </div>
+              <a
+                href="/download/"
+                class="btn btn-ghost"
+                style="margin-top: 24px"
+              >
+                Download the apps
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <div class="store-badges">
+                <a
+                  class="store-badge store-badge--apple"
+                  href="https://apps.apple.com/us/app/hasht/id6824742520"
+                >
+                  <img
+                    src="/assets/app-store-badge.svg"
+                    alt="Download on the App Store"
+                    width="120"
+                    height="40"
+                  />
+                </a>
+                <a
+                  class="store-badge store-badge--google"
+                  href="https://play.google.com/store/apps/details?id=net.hasht.app"
+                >
+                  <img
+                    src="/assets/google-play-badge.png"
+                    alt="Get it on Google Play"
+                    width="646"
+                    height="250"
+                  />
+                </a>
+              </div>
+            </div>
+            <div class="phones">
+              <div class="phone">
+                <img
+                  src="assets/screenshots/mobile-chat.jpg?v=20261210"
+                  width="390"
+                  height="760"
+                  loading="lazy"
+                  alt="Hasht on a phone showing the #general channel with custom avatars"
+                />
+              </div>
+              <div class="phone">
+                <img
+                  src="assets/screenshots/mobile-media.jpg?v=20261210"
+                  width="390"
+                  height="760"
+                  loading="lazy"
+                  alt="Hasht on a phone showing an image shared in #design with custom member avatars"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="everyday" aria-labelledby="everyday-heading">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">The everyday extras</span>
+            <h2 id="everyday-heading">Less busywork. More conversation.</h2>
+          </div>
+          <!-- Icons: Lucide, ISC license in assets/licenses/lucide.txt. -->
+          <div class="grid extras-grid">
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+                <path
+                  d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"
+                />
+              </svg>
+              <h3>Fewer interruptions</h3>
+              <p>
+                Per-channel alerts, quiet hours and snooze. Catch up when it
+                suits you.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6h4" />
+              </svg>
+              <h3>Write now. Send later.</h3>
+              <p>
+                Schedule messages and pick up unfinished drafts on any device.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+                <path
+                  d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11"
+                />
+              </svg>
+              <h3>One unread feed</h3>
+              <p>
+                Messages, mentions and replies from every server and DM,
+                together at a glance to easily catch back up.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 8V4H8" />
+                <rect width="16" height="12" x="4" y="8" rx="2" />
+                <path d="M2 14h2M20 14h2M15 13v2M9 13v2" />
+              </svg>
+              <h3>AI agents</h3>
+              <p>
+                OpenAI, Google, and Ollama providers supported. Model context protocols and skills supported natively.
+                Hosted models coming soon.
+                Don't trust AI providers? No problem, easily BYO (Bring Your Own) AI model to keep your agents private.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"
+                />
+                <path
+                  d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"
+                />
+                <path
+                  d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"
+                />
+              </svg>
+              <h3>Webhooks &amp; API</h3>
+              <p>
+                Connect apps, post alerts, connect GitHub and build integrations with API
+                tokens easily.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+                />
+                <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+              </svg>
+              <h3>Passkey sign-in</h3>
+              <p>Skip the password. One less thing to remember.</p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"
+                />
+                <circle cx="9" cy="7" r="4" />
+              </svg>
+              <h3>Roles &amp; permissions</h3>
+              <p>
+                Set channel access, role colors and server-specific display
+                names.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              <h3>Clear moderation</h3>
+              <p>
+                Mute, kick or ban members, with an audit log of every action.
+              </p>
+            </article>
+            <article class="extra">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2ZM13 5v2M13 17v2M13 11v2"
+                />
+              </svg>
+              <h3>Flexible invites</h3>
+              <p>Share links with expiry dates, roles and use limits.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="trust" aria-labelledby="trust-heading">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">Security and automation</span>
+            <h2 id="trust-heading">Guard the conversation. Put it to work.</h2>
+          </div>
+          <div class="split">
+            <article class="card reveal">
+              <h3>Security standards that should be more industry standard</h3>
+              <p>
+                Passkeys, disappearing messages, relayed calls and session
+                control.
+              </p>
+              <a
+                href="/security/"
+                class="btn btn-ghost"
+                style="margin-top: 18px"
+                >Explore security</a
+              >
+            </article>
+            <article class="card reveal" style="--i: 1">
+              <h3>AI agents, MCP and bots</h3>
+              <p>
+                Bring an AI model into your server, connect tools with MCP, or
+                build a bot with the bot API.
+              </p>
+              <a href="/agents/" class="btn btn-ghost" style="margin-top: 18px"
+                >Explore agents and bots</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="self-host">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="kicker">Your data</span>
+            <h2>More control over your chat.</h2>
+          </div>
+          <div class="split">
+            <div class="panel reveal" style="--i: 0">
+              <h3>Self-hosting is coming soon</h3>
+              <p>
+                You'll be able to run Hasht on your own server and choose where
+                your team's data lives. Until then, try it today on Hasht Cloud.
+              </p>
+              <form
+                class="release-notify"
+                action="mailto:support@hasht.net?subject=Hasht%20release%20notifications"
+                method="post"
+                enctype="text/plain"
+              >
+                <fieldset aria-describedby="release-notify-help">
+                  <legend>Notify me about</legend>
+                  <p id="release-notify-help">
+                    Select self-hosting to open an email draft. If it doesn’t
+                    open, email support@hasht.net. Use the address where you
+                    want updates.
+                  </p>
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="Notify me about"
+                      value="Self-hosting"
+                    />
+                    Self-hosting</label
+                  >
+                </fieldset>
+                <button type="submit" class="btn btn-ghost">
+                  Open email draft
+                </button>
+              </form>
+            </div>
+            <div class="panel reveal" style="--i: 1">
+              <h3>Privacy shapes how we build Hasht</h3>
+              <p>
+                We don't sell your chat data, share it, or train AI models on
+                your messages. We never will. Hasht is an independent non
+                investor owned LLC with a commitment to user privacy.
+              </p>
+              <a href="/privacy/" class="btn btn-ghost">
+                Read the privacy policy
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
               </a>
             </div>
           </div>
-          <div class="phones">
-            <div class="phone"><img src="assets/screenshots/mobile-chat.jpg?v=20261210" width="390" height="760" loading="lazy" alt="Hasht on a phone showing the #general channel with custom avatars" /></div>
-            <div class="phone"><img src="assets/screenshots/mobile-media.jpg?v=20261210" width="390" height="760" loading="lazy" alt="Hasht on a phone showing an image shared in #design with custom member avatars" /></div>
+
+          <div class="cta reveal">
+            <h2>Bring your crew to Hasht.</h2>
+            <p>Try Hasht Cloud while open beta seats are available.</p>
+            <div class="hero-actions">
+              <a
+                href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
+                class="btn btn-primary btn-lg"
+                aria-describedby="bottom-beta-next"
+                >Join the open beta</a
+              >
+              <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg"
+                >Log in</a
+              >
+            </div>
+            <p id="bottom-beta-next" class="beta-next">
+              Create an account or log in, accept the invite, then start your
+              own server.
+            </p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <section id="everyday" aria-labelledby="everyday-heading">
+    <footer>
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">The everyday extras</span>
-          <h2 id="everyday-heading">Less busywork. More conversation.</h2>
-        </div>
-        <!-- Icons: Lucide, ISC license in assets/licenses/lucide.txt. -->
-        <div class="grid extras-grid">
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>
-            <h3>Fewer interruptions</h3>
-            <p>Per-channel alerts, quiet hours and snooze. Catch up when it suits you.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></svg>
-            <h3>Write now. Send later.</h3>
-            <p>Schedule messages and pick up unfinished drafts on any device.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11"/></svg>
-            <h3>One unread feed</h3>
-            <p>Messages, mentions and replies from every server and DM, together.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
-            <h3>AI agents</h3>
-            <p>Bring OpenAI or a self-hosted model into chat. Connect tools with MCP.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/></svg>
-            <h3>Webhooks &amp; API</h3>
-            <p>Post alerts, connect GitHub and build integrations with API tokens.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
-            <h3>Passkey sign-in</h3>
-            <p>Skip the password. One less thing to remember.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
-            <h3>Roles &amp; permissions</h3>
-            <p>Set channel access, role colors and server-specific display names.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-            <h3>Clear moderation</h3>
-            <p>Mute, kick or ban members, with an audit log of every action.</p>
-          </article>
-          <article class="extra">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2ZM13 5v2M13 17v2M13 11v2"/></svg>
-            <h3>Flexible invites</h3>
-            <p>Share links with expiry dates and use limits.</p>
-          </article>
-        </div>
+        <a href="/" class="brand"
+          ><img
+            src="/assets/logo-mark.png"
+            alt=""
+            width="39"
+            height="34"
+          />hasht</a
+        >
+        <nav aria-label="Footer">
+          <a href="https://chat.hasht.net">Log in</a>
+          <a href="/download/">Download</a>
+          <a href="/security/">Security</a>
+          <a href="/agents/">Agents &amp; bots</a>
+          <a href="/support/">Support</a>
+          <a href="https://github.com/hasht-net" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/bots/">Hashtbot</a>
+        </nav>
+        <small>© 2026 Hasht LLC. Screenshots show staged sample data.</small>
       </div>
-    </section>
+    </footer>
 
-    <section id="trust" aria-labelledby="trust-heading">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Security and automation</span>
-          <h2 id="trust-heading">Guard the conversation. Put it to work.</h2>
-        </div>
-        <div class="split">
-          <article class="card reveal">
-            <h3>Security you can read about</h3>
-            <p>Passkeys, disappearing messages, relayed calls and session control, with the limits spelled out.</p>
-            <a href="/security/" class="btn btn-ghost" style="margin-top: 18px;">Explore security</a>
-          </article>
-          <article class="card reveal" style="--i: 1">
-            <h3>AI agents, MCP and bots</h3>
-            <p>Bring an AI model into your server, connect tools with MCP, or build a bot with the bot API.</p>
-            <a href="/agents/" class="btn btn-ghost" style="margin-top: 18px;">Explore agents and bots</a>
-          </article>
-        </div>
-      </div>
-    </section>
+    <script>
+      (function () {
+        var form = document.querySelector(".release-notify");
+        var firstOption = form.querySelector("input");
+        form.addEventListener("submit", function (event) {
+          if (form.querySelector("input:checked")) return;
+          event.preventDefault();
+          firstOption.setCustomValidity(
+            "Select self-hosting to receive updates.",
+          );
+          firstOption.reportValidity();
+        });
+        form.addEventListener("change", function () {
+          firstOption.setCustomValidity("");
+        });
+      })();
 
-    <section id="self-host">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Your data</span>
-          <h2>More control over your chat.</h2>
-        </div>
-        <div class="split">
-          <div class="panel reveal" style="--i: 0">
-            <h3>Self-hosting is coming soon</h3>
-            <p>You'll be able to run Hasht on your own server and choose where your team's data lives. In the meantime, try it on Hasht Cloud.</p>
-            <form class="release-notify" action="mailto:support@hasht.net?subject=Hasht%20release%20notifications" method="post" enctype="text/plain">
-              <fieldset aria-describedby="release-notify-help">
-                <legend>Notify me about</legend>
-                <p id="release-notify-help">Select self-hosting to open an email draft. If it doesn’t open, email support@hasht.net. Use the address where you want updates.</p>
-                <label><input type="checkbox" name="Notify me about" value="Self-hosting" /> Self-hosting</label>
-              </fieldset>
-              <button type="submit" class="btn btn-ghost">Open email draft</button>
-            </form>
-          </div>
-          <div class="panel reveal" style="--i: 1">
-            <h3>Privacy shapes how we build Hasht</h3>
-            <p>We don't sell your data, share it for advertising, or train AI models on your messages.</p>
-            <a href="/privacy/" class="btn btn-ghost">
-              Read the privacy policy
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </div>
+      (function () {
+        var els = document.querySelectorAll(".reveal");
+        if (!("IntersectionObserver" in window)) {
+          els.forEach(function (el) {
+            el.classList.add("in");
+          });
+          return;
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px" },
+        );
+        els.forEach(function (el) {
+          io.observe(el);
+        });
+      })();
 
-        <div class="cta reveal">
-          <h2>Bring your crew to Hasht.</h2>
-          <p>Try Hasht Cloud while open beta seats are available.</p>
-          <div class="hero-actions">
-            <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY" class="btn btn-primary btn-lg" aria-describedby="bottom-beta-next">Join the open beta</a>
-            <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg">Log in</a>
-          </div>
-          <p id="bottom-beta-next" class="beta-next">Create an account or log in, accept the invite, then start your own server.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
-      <nav aria-label="Footer">
-        <a href="https://chat.hasht.net">Log in</a>
-        <a href="/download/">Download</a>
-        <a href="/security/">Security</a>
-        <a href="/agents/">Agents &amp; bots</a>
-        <a href="/support/">Support</a>
-        <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-        <a href="/bots/">Hashtbot</a>
-      </nav>
-      <small>© 2026 Hasht LLC. Screenshots show staged sample data.</small>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      var form = document.querySelector('.release-notify');
-      var firstOption = form.querySelector('input');
-      form.addEventListener('submit', function (event) {
-        if (form.querySelector('input:checked')) return;
-        event.preventDefault();
-        firstOption.setCustomValidity('Select self-hosting to receive updates.');
-        firstOption.reportValidity();
-      });
-      form.addEventListener('change', function () { firstOption.setCustomValidity(''); });
-    })();
-
-    (function () {
-      var els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { rootMargin: '0px 0px -8% 0px' });
-      els.forEach(function (el) { io.observe(el); });
-    })();
-
-    (function () {
-      var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-      var shot = document.querySelector('.hero-stage .shot');
-      var space = document.querySelector('.space-background');
-      var ticking = false;
-      var wakeTimer;
-      function update() {
-        ticking = false;
-        if (motion.matches) return;
-        var scroll = Math.max(window.scrollY, 0);
-        var scrollRange = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
-        var p = Math.min(scroll / (window.innerHeight * 0.55), 1);
-        var progress = Math.min(scroll / scrollRange, 1);
-        shot.style.setProperty('--tilt', (14 * (1 - p)).toFixed(2) + 'deg');
-        shot.style.setProperty('--tilt-scale', (0.95 + 0.05 * p).toFixed(3));
-        space.style.setProperty('--space-scroll', (-170 * progress).toFixed(2) + 'px');
-        space.style.setProperty('--space-progress', progress.toFixed(4));
-      }
-      function scheduleUpdate() {
-        if (!motion.matches && !ticking) { ticking = true; requestAnimationFrame(update); }
-      }
-      window.addEventListener('scroll', function () {
-        if (motion.matches) return;
-        space.classList.add('is-scrolling');
-        clearTimeout(wakeTimer);
-        wakeTimer = setTimeout(function () { space.classList.remove('is-scrolling'); }, 220);
-        scheduleUpdate();
-      }, { passive: true });
-      window.addEventListener('resize', scheduleUpdate);
-      motion.addEventListener('change', scheduleUpdate);
-      update();
-    })();
-  </script>
-</body>
+      (function () {
+        var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        var shot = document.querySelector(".hero-stage .shot");
+        var space = document.querySelector(".space-background");
+        var ticking = false;
+        var wakeTimer;
+        function update() {
+          ticking = false;
+          if (motion.matches) return;
+          var scroll = Math.max(window.scrollY, 0);
+          var scrollRange = Math.max(
+            document.documentElement.scrollHeight - window.innerHeight,
+            1,
+          );
+          var p = Math.min(scroll / (window.innerHeight * 0.55), 1);
+          var progress = Math.min(scroll / scrollRange, 1);
+          shot.style.setProperty("--tilt", (14 * (1 - p)).toFixed(2) + "deg");
+          shot.style.setProperty("--tilt-scale", (0.95 + 0.05 * p).toFixed(3));
+          space.style.setProperty(
+            "--space-scroll",
+            (-170 * progress).toFixed(2) + "px",
+          );
+          space.style.setProperty("--space-progress", progress.toFixed(4));
+        }
+        function scheduleUpdate() {
+          if (!motion.matches && !ticking) {
+            ticking = true;
+            requestAnimationFrame(update);
+          }
+        }
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (motion.matches) return;
+            space.classList.add("is-scrolling");
+            clearTimeout(wakeTimer);
+            wakeTimer = setTimeout(function () {
+              space.classList.remove("is-scrolling");
+            }, 220);
+            scheduleUpdate();
+          },
+          { passive: true },
+        );
+        window.addEventListener("resize", scheduleUpdate);
+        motion.addEventListener("change", scheduleUpdate);
+        update();
+      })();
+    </script>
+  </body>
 </html>
