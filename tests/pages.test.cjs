@@ -36,11 +36,11 @@ for (const slug of ['security', 'agents']) {
   });
 }
 
-test('security page states the limits of the product', () => {
+test('security page covers disappearing messages and relayed calls', () => {
   const html = read('security/index.html');
-  assert.match(html, /not end-to-end encrypted/);
-  assert.match(html, /no screenshot alerts and no view-once/);
   assert.match(html, /waits up to 30 days/);
+  assert.match(html, /view-once messages/);
+  assert.match(html, /encrypted in transit with DTLS-SRTP/);
 });
 
 test('legal and bot pages do not offer open source or self-hosting', () => {
