@@ -32,7 +32,7 @@
     />
     <meta
       property="og:description"
-      content="Make chat feel like your place with custom themes, polls, voice and video. The privacy first Hasht Cloud open beta is live with limited seats."
+      content="Make chat feel like your place with custom themes, polls, voice and video. The privacy-first Hasht Cloud open beta is live with limited seats."
     />
     <meta
       property="og:image"
@@ -118,8 +118,6 @@
         --font-ui:
           "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         --brand: #0a6fe0;
-        --brand-hover: #085cbd;
-        --brand-violet: #6d35e8;
         --brand-gradient: linear-gradient(110deg, #0a6fe0 0%, #6d35e8 100%);
         --brand-text: #5db4ff;
         --brand-tint: rgba(10, 111, 224, 0.16);
@@ -138,7 +136,6 @@
         --radius-sm: 6px;
         --radius-md: 10px;
         --radius-lg: 16px;
-        --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.45);
         --shadow-shot:
           0 1px 0 rgba(255, 255, 255, 0.06) inset,
           0 30px 80px -20px rgba(0, 0, 0, 0.7);
@@ -705,16 +702,6 @@
         color: var(--text-muted);
         font-size: 0.75em;
       }
-      .ticks svg {
-        display: none;
-      }
-      .icon-chip {
-        display: none;
-      }
-      .icon-chip svg {
-        width: 20px;
-        height: 20px;
-      }
       @media (max-width: 900px) {
         .row,
         .row.flip {
@@ -818,9 +805,6 @@
       .card:hover {
         border-color: var(--border-strong);
         transform: translateY(-2px);
-      }
-      .card .icon-chip {
-        margin-bottom: 14px;
       }
       .card h3 {
         font-size: 1.2rem;
@@ -1134,7 +1118,7 @@
           >
         </div>
         <p id="hero-beta-next" class="beta-next enter" style="--i: 3">
-          Create an account or and start your own server.
+          Create an account and start your own server.
         </p>
         <p class="hero-import enter" style="--i: 4">
           <strong>Leaving Discord?</strong> Import your server and text history.
@@ -1257,20 +1241,6 @@
           <div class="rows">
             <div class="row reveal">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"
-                    />
-                    <path d="M8 10h8M8 14h5" /></svg
-                ></span>
                 <h3>Threads keep busy channels readable</h3>
                 <p>
                   Reply in a thread from any message and the side conversation
@@ -1278,40 +1248,13 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Markdown and code blocks with syntax highlighting
+                    Markdown and code blocks with syntax highlighting
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Reactions, pins, mentions and a recent threads menu
+                    Reactions, pins, mentions and a recent threads menu
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Sections to group channels the way your team works
+                    Sections to group channels the way your team works
                   </li>
                 </ul>
               </div>
@@ -1328,18 +1271,6 @@
 
             <div class="row flip reveal" id="voice">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="2" y="6" width="14" height="12" rx="2" />
-                    <path d="m16 10 6-3v10l-6-3" /></svg
-                ></span>
                 <h3>Voice and video, built into every server</h3>
                 <p>
                   Drop into a voice channel to talk, turn your camera on, or
@@ -1347,54 +1278,18 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Calls go through a relay, so participants never see each
+                    Calls go through a relay, so participants never see each
                     other's IP address
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Noise suppression, speaking indicators and a full-screen
+                    Noise suppression, speaking indicators and a full-screen
                     stage
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Live camera resolution and frame-rate controls
+                    Live camera resolution and frame-rate controls
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >A soundboard for the moments that need an airhorn
+                    A soundboard for the moments that need an airhorn
                   </li>
                 </ul>
               </div>
@@ -1411,20 +1306,6 @@
 
             <div class="row reveal" id="forums">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M21 11.5a8.4 8.4 0 0 1-9 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"
-                    />
-                    <path d="M8 10h8M8 14h5" /></svg
-                ></span>
                 <h3>Not every conversation belongs in a chat stream.</h3>
                 <p>
                   Forum channels give ideas, questions and community projects a
@@ -1433,40 +1314,13 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Tags to organize posts and filter by topic
+                    Tags to organize posts and filter by topic
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Sort by recent activity or newest posts
+                    Sort by recent activity or newest posts
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Open and closed discussions, with replies kept together
+                    Open and closed discussions, with replies kept together
                   </li>
                 </ul>
               </div>
@@ -1508,18 +1362,6 @@
 
             <div class="row flip reveal">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="11" cy="11" r="7" />
-                    <path d="m21 21-4.3-4.3" /></svg
-                ></span>
                 <h3>Find that message again</h3>
                 <p>
                   Search messages across your server and DMs. Filter by person,
@@ -1527,31 +1369,11 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    ><span
-                      ><code>from:</code>, <code>in:</code>,
-                      <code>before:</code> and <code>after:</code> filters</span
-                    >
+                    <span><code>from:</code>, <code>in:</code>,
+                      <code>before:</code> and <code>after:</code> filters</span>
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Matches highlighted across every channel at once
+                    Matches highlighted across every channel at once
                   </li>
                 </ul>
               </div>
@@ -1568,19 +1390,6 @@
 
             <div class="row reveal">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="3" y="3" width="18" height="18" rx="2" />
-                    <circle cx="9" cy="9" r="2" />
-                    <path d="m21 15-5-5L5 21" /></svg
-                ></span>
                 <h3>Share files, images and links</h3>
                 <p>
                   Drop files into the chat or paste them from your clipboard.
@@ -1590,28 +1399,10 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Custom server emoji and GIF search
+                    Custom server emoji and GIF search
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Spoilers, slash commands and long-press reactions on mobile
+                    Spoilers, slash commands and long-press reactions on mobile
                   </li>
                 </ul>
               </div>
@@ -1628,18 +1419,6 @@
 
             <div class="row flip reveal">
               <div class="row-text">
-                <span class="icon-chip"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="12" cy="13" r="8" />
-                    <path d="M12 9v4l2 2M9 2h6" /></svg
-                ></span>
                 <h3>Choose how long messages stick around</h3>
                 <p>
                   Set how long a channel or DM keeps its history, from seconds
@@ -1648,28 +1427,10 @@
                 </p>
                 <ul class="ticks">
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Everyone in the conversation can see when messages expire
+                    Everyone in the conversation can see when messages expire
                   </li>
                   <li>
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m5 12 5 5L20 7" /></svg
-                    >Group DMs with typing and online status
+                    Group DMs with typing and online status
                   </li>
                 </ul>
               </div>
@@ -1699,40 +1460,13 @@
               </p>
               <ul class="ticks" style="margin-top: 18px">
                 <li>
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="m5 12 5 5L20 7" /></svg
-                  >Push notifications with quiet hours and snooze
+                  Push notifications with quiet hours and snooze
                 </li>
                 <li>
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="m5 12 5 5L20 7" /></svg
-                  >Share photos and files straight from your phone
+                  Share photos and files straight from your phone
                 </li>
                 <li>
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="m5 12 5 5L20 7" /></svg
-                  >Desktop tray with unread badges
+                  Desktop tray with unread badges
                 </li>
               </ul>
               <div class="platforms">
@@ -1766,19 +1500,15 @@
                   href="https://apps.apple.com/us/app/hasht/id6824742520"
                 >
                   <img
-                    src="/assets/app-store-badge.svg"
-                    alt="Download on the App Store"
+                    src="/assets/app-store-badge.svg" alt="Download on the App Store"
                     width="120"
                     height="40"
                   />
                 </a>
                 <a
                   class="store-badge store-badge--google"
-                  href="https://play.google.com/store/apps/details?id=net.hasht.app"
-                >
-                  <img
-                    src="/assets/google-play-badge.png"
-                    alt="Get it on Google Play"
+                  href="https://play.google.com/store/apps/details?id=net.hasht.app">
+                  <img src="/assets/google-play-badge.png" alt="Get it on Google Play"
                     width="646"
                     height="250"
                   />
@@ -2010,8 +1740,8 @@
               <h3>Privacy shapes how we build Hasht</h3>
               <p>
                 We don't sell your chat data, share it, or train AI models on
-                your messages. We never will. Hasht is an independent non
-                investor owned LLC with a commitment to user privacy.
+                your messages. We never will. Hasht is an independent
+                non-investor-owned LLC with a commitment to user privacy.
               </p>
               <a href="/privacy/" class="btn btn-ghost">
                 Read the privacy policy
