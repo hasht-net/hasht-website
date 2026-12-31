@@ -1,6 +1,5 @@
 /* Shared by /security/ and /agents/. Tokens mirror the homepage. */
 :root {
-  --brand: #0a6fe0;
   --brand-gradient: linear-gradient(110deg, #0a6fe0 0%, #6d35e8 100%);
   --brand-text: #5db4ff;
   --bg-primary: #1c1d21;
@@ -53,9 +52,8 @@ h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.15; letter-spacing:
 .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
 .card p, .card li { color: var(--text-muted); }
 .card ul { padding-left: 20px; display: grid; gap: 8px; }
-.card a, .section-intro a, .note a { color: var(--brand-text); text-underline-offset: 3px; }
+.card a, .note a { color: var(--brand-text); text-underline-offset: 3px; }
 .note { background: var(--bg-primary); border: 1px solid var(--border-strong); border-radius: 16px; padding: 26px; }
-.note h3 { margin-bottom: 10px; }
 .note ul { padding-left: 20px; display: grid; gap: 8px; }
 
 .cta { margin-top: 88px; text-align: center; background: var(--bg-primary); border: 1px solid var(--border); border-radius: 24px; padding: 56px 24px; }
