@@ -131,6 +131,11 @@
   .site-header .nav .lang-switcher select { font-size: .8125rem; }
 }
 
+@media (max-height: 520px) {
+  :root { scroll-padding-block-start: 0; }
+  .site-header, .nav { position: static; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;

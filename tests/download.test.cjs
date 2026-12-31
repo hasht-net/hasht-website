@@ -37,7 +37,7 @@ function element() {
   };
 }
 
-async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')), userAgent = 'Linux', failFirstCard = false) {
+async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')), userAgent = 'Linux', failFirstCard = false, navigation) {
   const lists = Object.fromEntries([...desktopPlatforms, 'android'].map(key => [key, element()]));
   const hero = Object.fromEntries(['actions', 'btn', 'label', 'meta', 'lede'].map(key => ['hero-' + key, element()]));
   const versions = ['desktop', 'android'].map(key => Object.assign(element(), { getAttribute: () => key }));
@@ -76,7 +76,9 @@ async function render(apiDesktop, apiAndroid = release(asset(apk, 'hasht.apk')),
     });
   }
   const window = { matchMedia: () => ({ matches: true }) };
-  script.runInNewContext({ document, window, navigator: { userAgent }, fetch, URL });
+  const context = { document, window, navigator: { userAgent }, fetch, URL };
+  if (navigation) navigation(context);
+  script.runInNewContext(context);
   await new Promise(setImmediate);
   return { lists, hero, versions };
 }
@@ -123,6 +125,51 @@ test('the hero, platform cards and iOS install steps use official store badges',
     assert.match(link, /src="\/assets\/google-play-badge\.png" alt="Get it on Google Play"/);
   }
   assert.doesNotMatch(html, /TestFlight|iOS beta/i);
+});
+
+test('gliding to all platforms offsets a sticky header by its measured height only', async () => {
+  for (const [position, expected] of [['sticky', 524], ['static', 620], [null, 620]]) {
+    const frames = [];
+    const listeners = {};
+    let destination;
+    let focused;
+    let hash;
+    const target = { getBoundingClientRect: () => ({ top: 600 }), focus: options => { focused = options.preventScroll; } };
+    const header = position && { getBoundingClientRect: () => ({ height: 96 }) };
+    await render(null, null, 'Linux', false, context => {
+      const querySelector = context.document.querySelector;
+      const getElementById = context.document.getElementById;
+      Object.assign(context.document, {
+        querySelector: selector => selector === '.site-header, .nav' ? header : querySelector(selector),
+        getElementById: id => id === 'platforms' ? target : getElementById(id),
+        addEventListener: (event, listener) => { listeners[event] = listener; }
+      });
+      Object.assign(context.window, {
+        matchMedia: () => ({ matches: false }),
+        scrollY: 20,
+        scrollTo: (_, y) => { destination = y; },
+        addEventListener() {},
+        removeEventListener() {}
+      });
+      Object.assign(context, {
+        getComputedStyle(node) { assert.equal(node, header); return { position }; },
+        requestAnimationFrame: callback => { frames.push(callback); },
+        history: { replaceState: (_, __, value) => { hash = value; } }
+      });
+    });
+    let prevented = false;
+    listeners.click({
+      detail: 1,
+      target: { closest: () => ({ getAttribute: () => '#platforms', classList: { contains: () => false } }) },
+      preventDefault: () => { prevented = true; }
+    });
+    assert.equal(prevented, true);
+    frames.shift()(0);
+    frames.shift()(1400);
+    assert.equal(destination, expected, position);
+    assert.equal(hash, '#platforms');
+    assert.equal(focused, true);
+  }
 });
 
 test('the iOS hero defaults to its store badges even when release metadata is missing or unavailable', async () => {

@@ -749,7 +749,9 @@
 
       function glideTo(el, hash) {
         var start = window.scrollY;
-        var end = el.getBoundingClientRect().top + start - 61;
+        var header = document.querySelector('.site-header, .nav');
+        var navH = header && getComputedStyle(header).position === 'sticky' ? header.getBoundingClientRect().height : 0;
+        var end = el.getBoundingClientRect().top + start - navH;
         var dist = end - start;
         var duration = Math.min(1400, 700 + Math.abs(dist) * 0.5);
         var t0 = null;
