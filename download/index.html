@@ -1,32 +1,32 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="download" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Download Hasht — Desktop, mobile &amp; web chat</title>
+  <title data-i18n="download.meta.title">Download Hasht — Desktop, mobile &amp; web chat</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <link rel="stylesheet" href="/assets/store-badges.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
+  <meta name="description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." data-i18n-attr="content:download.meta.description" />
   <meta name="theme-color" content="#131417" />
   <link rel="canonical" href="https://hasht.net/download/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hasht.net/download/" />
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta property="og:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
+  <meta property="og:title" content="Download Hasht — Desktop, mobile &amp; web chat" data-i18n-attr="content:download.meta.ogTitle" />
+  <meta property="og:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." data-i18n-attr="content:download.meta.ogDescription" />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:download.meta.ogImageAlt" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Download Hasht — Desktop, mobile &amp; web chat" />
-  <meta name="twitter:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." />
+  <meta name="twitter:title" content="Download Hasht — Desktop, mobile &amp; web chat" data-i18n-attr="content:download.meta.ogTitle" />
+  <meta name="twitter:description" content="Get Hasht for iPhone and iPad on the App Store, Android on Google Play, or macOS, Windows, and Linux. You can also use Hasht Cloud in your browser." data-i18n-attr="content:download.meta.ogDescription" />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:download.meta.ogImageAlt" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
@@ -87,17 +87,17 @@
       text-decoration: none; letter-spacing: -0.01em;
     }
     .brand img { width: 39px; height: 34px; }
-    .nav-links { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+    .nav-links { display: flex; align-items: center; gap: 4px; margin-inline-start: auto; }
     .nav-links a:not(.btn) {
       color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.92rem;
       padding: 8px 12px; border-radius: var(--radius-sm);
       transition: color 0.15s, background 0.15s;
     }
     .nav-links a:not(.btn):hover { color: var(--text-bright); background: var(--bg-hover); }
-    .nav-links .btn { margin-left: 8px; }
+    .nav-links .btn { margin-inline-start: 8px; }
     .nav-links .nav-gh { display: inline-flex; align-items: center; gap: 6px; }
     .nav-gh svg { width: 18px; height: 18px; }
-    @media (max-width: 1100px) { .nav-links a[href^="/#"] { display: none; } }
+    @media (max-width: 1100px) { .nav-links a[href*="#"] { display: none; } }
     @media (max-width: 760px) {
       .nav-links a:not(.btn):not(.nav-gh) { display: none; }
       .nav-gh span { display: none; }
@@ -112,7 +112,7 @@
     }
     .btn svg { width: 16px; height: 16px; flex: none; }
     .btn-primary { background: var(--brand-gradient); color: #fff; }
-    .btn-primary:hover { background: var(--brand-gradient); filter: brightness(1.12); }
+    .btn-primary:hover { background: var(--brand-gradient); filter: brightness(1.04); }
     .btn-lg { padding: 14px 26px; font-size: 1rem; }
     .btn:focus-visible, a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 
@@ -220,7 +220,7 @@
     .icon-chip svg { width: 20px; height: 20px; }
     .card h3 { font-size: 1.1rem; font-weight: 800; color: var(--text-bright); }
     .badge {
-      display: none; margin-left: auto;
+      display: none; margin-inline-start: auto;
       font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
       color: var(--brand-text); background: var(--brand-tint); padding: 3px 9px; border-radius: 100px;
     }
@@ -238,7 +238,7 @@
     }
     .files a:hover { border-color: var(--brand-text); color: var(--text-bright); }
     .files .ext { font-family: var(--font-mono); font-size: 0.78rem; color: var(--brand-text); font-weight: 500; }
-    .files .size { margin-left: auto; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
+    .files .size { margin-inline-start: auto; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
     .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--text-muted); text-decoration: none; }
     .card .more:hover { color: var(--text-bright); }
 
@@ -274,152 +274,175 @@
 
     footer { margin-top: 96px; border-top: 1px solid var(--border); padding: 32px 0 40px; }
     footer .wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-    footer nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
+    footer nav { display: flex; gap: 20px; flex-wrap: wrap; margin-inline-start: auto; }
     footer nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
     footer nav a:hover { color: var(--text-bright); }
     footer small { color: var(--text-muted); font-size: 0.85rem; width: 100%; }
   </style>
   <script>document.documentElement.classList.add('js');</script>
+  <link rel="alternate" hreflang="x-default" href="https://hasht.net/download/" />
+  <link rel="alternate" hreflang="en" href="https://hasht.net/download/?lang=en" />
+  <link rel="alternate" hreflang="de" href="https://hasht.net/download/?lang=de" />
+  <link rel="alternate" hreflang="es" href="https://hasht.net/download/?lang=es" />
+  <link rel="alternate" hreflang="fr" href="https://hasht.net/download/?lang=fr" />
+  <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/download/?lang=pt-BR" />
+  <link rel="alternate" hreflang="ja" href="https://hasht.net/download/?lang=ja" />
+  <link rel="stylesheet" href="/assets/i18n.css" />
+  <script src="/assets/i18n.js" defer></script>
 </head>
 <body>
-  <nav class="nav" aria-label="Main">
-    <div class="wrap">
-      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
-      <div class="nav-links">
-        <a href="/#features">Features</a>
-        <a href="/#apps">Apps</a>
-        <a href="/#self-host">Self-hosting</a>
-        <a href="/security/">Security</a>
-        <a href="/agents/">Agents &amp; bots</a>
-        <a href="https://github.com/hasht-net" target="_blank" rel="noopener" class="nav-gh" aria-label="hasht on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg><span>GitHub</span></a>
-        <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main" data-i18n-attr="aria-label:common.mainNav">
+      <div class="wrap">
+        <a href="/" class="brand" data-i18n-html="download.copy.hasht"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
+        <div class="nav-links">
+          <a href="/#features" data-i18n="common.features">Features</a>
+          <a href="/#apps" data-i18n="common.apps">Apps</a>
+          <a href="/#self-host" data-i18n="common.selfHosting">Self-hosting</a>
+          <a href="/security/" data-i18n="common.security">Security</a>
+          <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+          <a href="https://github.com/hasht-net" target="_blank" rel="noopener" class="nav-gh" aria-label="hasht on GitHub" data-i18n-attr="aria-label:common.githubLabel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg><span data-i18n="common.github">GitHub</span></a>
+          <a href="https://chat.hasht.net" class="btn btn-primary" data-i18n="common.logIn">Log in</a>
+        </div>
+        <div class="lang-switcher" hidden>
+          <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+          <select id="site-language"></select>
+        </div>
+        <p id="language-status" class="sr-only" aria-live="polite"></p>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
+  <div class="i18n-beta-banner" hidden>
+    <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+    <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+  </div>
+
+  <main id="main-content" tabindex="-1">
 
   <header class="hero">
     <div class="hero-glow" aria-hidden="true"><span class="g1"></span><span class="g2"></span></div>
     <div class="wrap hero-inner">
       <div class="hero-mark enter" style="--i: 0"><img src="/assets/logo-mark.png" alt="" width="112" height="98" /></div>
-      <h1 class="enter" style="--i: 1">Download hasht</h1>
-      <p class="lede enter" style="--i: 2" id="hero-lede">Get the app for your computer or phone, or open Hasht Cloud in your browser.</p>
+      <h1 class="enter" style="--i: 1" data-i18n="download.copy.downloadHasht">Download hasht</h1>
+      <p class="lede enter" style="--i: 2" id="hero-lede" data-i18n="download.copy.getTheAppForYourComputer">Get the app for your computer or phone, or open Hasht Cloud in your browser.</p>
       <div class="hero-actions enter" id="hero-actions" style="--i: 3">
         <a href="#platforms" class="btn btn-primary btn-lg btn-shine" id="hero-btn">
-          <span id="hero-label">Choose your platform</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+          <span id="hero-label" data-i18n="download.copy.chooseYourPlatform">Choose your platform</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
         </a>
       </div>
       <div class="store-badges enter" style="--i: 3">
         <a class="store-badge store-badge--apple" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
-          <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+          <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" data-i18n-attr="alt:common.appStoreBadge" />
         </a>
         <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=net.hasht.app">
-          <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
+          <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" data-i18n-attr="alt:common.playStoreBadge" />
         </a>
       </div>
-      <p class="hero-meta enter" style="--i: 4" id="hero-meta"></p>
+      <p class="hero-meta enter" style="--i: 4" id="hero-meta" aria-live="polite"></p>
     </div>
-    <a href="#platforms" class="scroll-cue enter" style="--i: 6">
+    <a href="#platforms" class="scroll-cue enter" style="--i: 6" data-i18n-html="download.copy.moreDownloads">
       More downloads
-      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      <span class="chev"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
     </a>
   </header>
 
-  <main class="platforms" id="platforms">
+  <div class="platforms" id="platforms" tabindex="-1">
     <div class="wrap">
-      <h2 class="reveal">All platforms</h2>
+      <h2 class="reveal" data-i18n="download.copy.allPlatforms">All platforms</h2>
       <div class="grid">
         <div class="card reveal" style="--i: 0" data-platform="mac">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
-            <h3>macOS</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <h3 data-i18n="download.copy.macos">macOS</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
           <div class="version" data-version="desktop"></div>
           <ul class="files" data-files="mac"></ul>
-          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener">All desktop downloads on GitHub →</a>
+          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener" data-i18n="download.copy.allDesktopDownloadsOnGithub">All desktop downloads on GitHub →</a>
         </div>
 
         <div class="card reveal" style="--i: 1" data-platform="windows">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
-            <h3>Windows</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
+            <h3 data-i18n="download.copy.windows">Windows</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
           <div class="version" data-version="desktop"></div>
           <ul class="files" data-files="windows"></ul>
-          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener">All desktop downloads on GitHub →</a>
+          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener" data-i18n="download.copy.allDesktopDownloadsOnGithub">All desktop downloads on GitHub →</a>
         </div>
 
         <div class="card reveal" style="--i: 2" data-platform="linux">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-5-6-5M12 19h8"/></svg></span>
-            <h3>Linux</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-5-6-5M12 19h8"/></svg></span>
+            <h3 data-i18n="download.copy.linux">Linux</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
           <div class="version" data-version="desktop"></div>
           <ul class="files" data-files="linux"></ul>
-          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener">All desktop downloads on GitHub →</a>
+          <a class="more" href="https://github.com/hasht-net/hasht-desktop/releases/latest" target="_blank" rel="noopener" data-i18n="download.copy.allDesktopDownloadsOnGithub">All desktop downloads on GitHub →</a>
         </div>
 
         <div class="card reveal" style="--i: 3" data-platform="android">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
-            <h3>Android</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
+            <h3 data-i18n="download.copy.android">Android</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
           <div class="version" data-version="android"></div>
           <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=net.hasht.app" target="_blank" rel="noopener">
-            <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
+            <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" data-i18n-attr="alt:common.playStoreBadge" />
           </a>
           <ul class="files" data-files="android"></ul>
-          <p>Google Play keeps hasht updated automatically. Prefer to sideload? Open the APK on your phone to install it. Android may ask you to allow installs from your browser first.</p>
-          <a class="more" href="https://github.com/hasht-net/hasht-app/releases/latest" target="_blank" rel="noopener">Release notes on GitHub →</a>
+          <p data-i18n="download.copy.googlePlayKeepsHashtUpdatedAutomatically">Google Play keeps hasht updated automatically. Prefer to sideload? Open the APK on your phone to install it. Android may ask you to allow installs from your browser first.</p>
+          <a class="more" href="https://github.com/hasht-net/hasht-app/releases/latest" target="_blank" rel="noopener" data-i18n="download.copy.releaseNotesOnGithub">Release notes on GitHub →</a>
         </div>
 
         <div class="card reveal" style="--i: 4" data-platform="ios">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
-            <h3>iPhone and iPad</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
+            <h3 data-i18n="download.copy.iphoneAndIpad">iPhone and iPad</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
-          <div class="version">Available on the App Store</div>
-          <p>Get hasht for iPhone and iPad, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
+          <div class="version" data-i18n="download.copy.availableOnTheAppStore">Available on the App Store</div>
+          <p data-i18n="download.copy.getHashtForIphoneAndIpad">Get hasht for iPhone and iPad, or open hasht in Safari and choose Share, then Add to Home Screen.</p>
           <a class="store-badge store-badge--apple" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
-            <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+            <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" data-i18n-attr="alt:common.appStoreBadge" />
           </a>
           <ul class="files">
-            <li><a href="https://chat.hasht.net">Open in Safari</a></li>
+            <li><a href="https://chat.hasht.net" data-i18n="download.copy.openInSafari">Open in Safari</a></li>
           </ul>
         </div>
 
         <div class="card reveal" style="--i: 5" data-platform="web">
           <div class="card-head">
-            <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-            <h3>Web</h3><span class="badge">Your device</span>
+            <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+            <h3 data-i18n="download.copy.web">Web</h3><span class="badge" data-i18n="download.copy.yourDevice">Your device</span>
           </div>
-          <div class="version">Nothing to install</div>
-          <p>Use Hasht Cloud in any modern browser without installing an app.</p>
+          <div class="version" data-i18n="download.copy.nothingToInstall">Nothing to install</div>
+          <p data-i18n="download.copy.useHashtCloudInAnyModern">Use Hasht Cloud in any modern browser without installing an app.</p>
           <ul class="files">
-            <li><a href="https://chat.hasht.net">Open Hasht Cloud</a></li>
+            <li><a href="https://chat.hasht.net" data-i18n="download.copy.openHashtCloud">Open Hasht Cloud</a></li>
           </ul>
         </div>
       </div>
 
       <section class="beta" id="beta">
         <div class="beta-head reveal">
-          <span class="kicker">iOS</span>
-          <h2>Get hasht on iPhone and iPad.</h2>
-          <p>Hasht is available on the App Store.</p>
+          <span class="kicker" data-i18n="download.copy.ios">iOS</span>
+          <h2 data-i18n="download.copy.getHashtOnIphoneAndIpad">Get hasht on iPhone and iPad.</h2>
+          <p data-i18n="download.copy.hashtIsAvailableOnTheApp">Hasht is available on the App Store.</p>
         </div>
         <div class="beta-grid">
           <div class="panel reveal" style="--i: 0">
             <div class="card-head">
-              <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
-              <h3>Install from the App Store</h3>
+              <span class="icon-chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></span>
+              <h3 data-i18n="download.copy.installFromTheAppStore">Install from the App Store</h3>
             </div>
             <ol class="steps">
-              <li><span>Open the App Store link below on your iPhone or iPad.</span></li>
-              <li><span>Tap Get, then open hasht once it’s installed.</span></li>
+              <li><span data-i18n="download.copy.openTheAppStoreLinkBelow">Open the App Store link below on your iPhone or iPad.</span></li>
+              <li><span data-i18n="download.copy.tapGetThenOpenHashtOnce">Tap Get, then open hasht once it’s installed.</span></li>
             </ol>
             <div class="panel-actions">
               <a class="store-badge store-badge--apple" id="app-store-link" href="https://apps.apple.com/us/app/hasht/id6824742520" target="_blank" rel="noopener">
-                <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />
+                <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" data-i18n-attr="alt:common.appStoreBadge" />
               </a>
             </div>
           </div>
@@ -427,24 +450,25 @@
         </div>
       </section>
 
-      <p class="note">The apps are free. New to Hasht Cloud? <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY">Join the open beta</a> while seats are available. <a href="/#self-host">Self-hosting</a> is coming soon. Older versions are on <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>.</p>
+      <p class="note" data-i18n-html="download.copy.theAppsAreFreeNewTo">The apps are free. New to Hasht Cloud? <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY">Join the open beta</a> while seats are available. <a href="/#self-host">Self-hosting</a> is coming soon. Older versions are on <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>.</p>
     </div>
+  </div>
   </main>
 
   <footer>
     <div class="wrap">
-      <a href="/" class="brand"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
-      <nav aria-label="Footer">
-        <a href="https://chat.hasht.net">Log in</a>
-        <a href="/download/">Download</a>
-        <a href="/security/">Security</a>
-        <a href="/agents/">Agents &amp; bots</a>
-        <a href="/support/">Support</a>
-        <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
+      <a href="/" class="brand" data-i18n-html="download.copy.hasht"><img src="/assets/logo-mark.png" alt="" width="39" height="34" />hasht</a>
+      <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav">
+        <a href="https://chat.hasht.net" data-i18n="common.logIn">Log in</a>
+        <a href="/download/" aria-current="page" data-i18n="common.download">Download</a>
+        <a href="/security/" data-i18n="common.security">Security</a>
+        <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+        <a href="/support/" data-i18n="common.support">Support</a>
+        <a href="https://github.com/hasht-net" target="_blank" rel="noopener" data-i18n="common.github">GitHub</a>
+        <a href="/privacy/" data-i18n="common.privacy">Privacy</a>
+        <a href="/terms/" data-i18n="common.terms">Terms</a>
       </nav>
-      <small>© 2026 Hasht LLC.</small>
+      <small data-i18n="common.copyright">© 2026 Hasht LLC.</small>
     </div>
   </footer>
 
@@ -456,13 +480,13 @@
       // Asset names carry a commit hash, so match by suffix rather than a fixed URL.
       var FILES = {
         mac: [
-          { re: /-arm64\.dmg$/, label: 'Apple Silicon', arch: 'arm' },
-          { re: /-x64\.dmg$/, label: 'Intel', arch: 'x86' }
+          { re: /-arm64\.dmg$/, label: 'Apple Silicon', messageKey: 'appleSilicon', arch: 'arm' },
+          { re: /-x64\.dmg$/, label: 'Intel', messageKey: 'intel', arch: 'x86' }
         ],
         windows: [
-          { re: /-win\.exe$/, label: 'Installer', arch: 'any' },
-          { re: /-win-x64\.exe$/, label: 'x64 only', arch: 'x86' },
-          { re: /-win-arm64\.exe$/, label: 'ARM64 only', arch: 'arm' }
+          { re: /-win\.exe$/, label: 'Installer', messageKey: 'installer', arch: 'any' },
+          { re: /-win-x64\.exe$/, label: 'x64 only', messageKey: 'x64Only', arch: 'x86' },
+          { re: /-win-arm64\.exe$/, label: 'ARM64 only', messageKey: 'arm64Only', arch: 'arm' }
         ],
         linux: [
           { re: /-x86_64\.AppImage$/, label: 'x86_64', arch: 'x86' },
@@ -543,7 +567,20 @@
           .catch(function () { return null; });
       }
 
-      function formatSize(bytes) { return (bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0) + ' MB'; }
+      function formatSize(bytes) {
+        var digits = bytes < 10485760 ? 1 : 0;
+        return new Intl.NumberFormat(document.documentElement.lang || 'en', {
+          style: 'unit', unit: 'megabyte', minimumFractionDigits: digits, maximumFractionDigits: digits
+        }).format(bytes / 1048576);
+      }
+
+      function t(key, fallback, variables) {
+        return window.hashtSiteMessage?.('download.release.' + key, variables) ?? fallback;
+      }
+
+      function fileLabel(spec) {
+        return spec.messageKey ? t(spec.messageKey, spec.label) : spec.label;
+      }
 
       function extOf(name) {
         return name.match(/\.(tar\.gz|AppImage|dmg|exe|deb|rpm|apk)$/)[0];
@@ -568,6 +605,7 @@
           var li = document.createElement('li');
           var repo = REPOS[REPO_OF[platform]];
           li.innerHTML = '<a href="https://github.com/' + repo + '/releases/latest" target="_blank" rel="noopener">Download from GitHub</a>';
+          if (li.firstElementChild) li.firstElementChild.textContent = t('githubFallback', 'Download from GitHub');
           list.appendChild(li);
           return;
         }
@@ -575,7 +613,7 @@
           var li = document.createElement('li');
           var a = document.createElement('a');
           a.href = f.asset.url;
-          a.appendChild(document.createTextNode(f.spec.label + ' '));
+          a.appendChild(document.createTextNode(fileLabel(f.spec) + ' '));
           var ext = document.createElement('span');
           ext.className = 'ext';
           ext.textContent = extOf(f.asset.name);
@@ -600,21 +638,21 @@
         var meta = document.getElementById('hero-meta');
         var lede = document.getElementById('hero-lede');
         if (platform === 'ios') {
-          lede.textContent = 'Get hasht for iPhone and iPad on the App Store.';
+          lede.textContent = t('iosLede', 'Get hasht for iPhone and iPad on the App Store.');
           meta.innerHTML = '';
           var safari = document.createElement('a');
           safari.href = 'https://chat.hasht.net';
-          safari.textContent = 'Or open hasht in Safari';
+          safari.textContent = t('iosWeb', 'Or open hasht in Safari');
           meta.appendChild(safari);
           return;
         }
         if (platform === 'android') {
-          lede.textContent = 'hasht is now on Google Play, with automatic updates.';
+          lede.textContent = t('androidLede', 'hasht is now on Google Play, with automatic updates.');
           meta.innerHTML = '';
           if (primary) {
             var apk = document.createElement('a');
             apk.href = primary.asset.url;
-            apk.textContent = 'Or download the APK (' + release.tag_name + ')';
+            apk.textContent = t('androidApk', 'Or download the APK (' + release.tag_name + ')', { version: release.tag_name });
             meta.appendChild(apk);
           }
           return;
@@ -622,19 +660,19 @@
         if (!primary) {
           if (platform && REPO_OF[platform]) {
             btn.href = 'https://github.com/' + REPOS[REPO_OF[platform]] + '/releases/latest';
-            label.textContent = 'Download for ' + NAMES[platform];
+            label.textContent = t('platformDownload', 'Download for ' + NAMES[platform], { platform: NAMES[platform] });
             meta.textContent = '';
           }
           return;
         }
         btn.href = primary.asset.url;
-        label.textContent = 'Download for ' + NAMES[platform];
+        label.textContent = t('platformDownload', 'Download for ' + NAMES[platform], { platform: NAMES[platform] });
         meta.innerHTML = '';
         meta.appendChild(document.createTextNode(
-          release.tag_name + ' · ' + primary.spec.label + ' ' + extOf(primary.asset.name) + ' · ' + formatSize(primary.asset.size) + ' · '));
+          release.tag_name + ' · ' + fileLabel(primary.spec) + ' ' + extOf(primary.asset.name) + ' · ' + formatSize(primary.asset.size) + ' · '));
         var other = document.createElement('a');
         other.href = '#platforms';
-        other.textContent = 'Other platforms';
+        other.textContent = t('otherPlatforms', 'Other platforms');
         meta.appendChild(other);
       }
 
@@ -645,6 +683,7 @@
       current.parentNode.insertBefore(current, current.parentNode.firstChild);
       document.querySelectorAll('.grid .card').forEach(function (c, i) { c.style.setProperty('--i', i); });
 
+      var rendered = null;
       function renderDownloads(releases, arch) {
         document.querySelectorAll('[data-version]').forEach(function (el) {
           var r = releases[el.getAttribute('data-version')];
@@ -657,7 +696,12 @@
         });
         var rel = platform && REPO_OF[platform] ? releases[REPO_OF[platform]] : null;
         setHero(platform, platform && matched[platform] && matched[platform].length ? pickPrimary(matched[platform], arch) : null, rel);
+        rendered = { releases: releases, arch: arch };
       }
+
+      document.addEventListener?.('hasht:localechange', function () {
+        if (rendered) renderDownloads(rendered.releases, rendered.arch);
+      });
 
       Promise.all([
         fetchLatest(REPOS.desktop),
@@ -671,7 +715,7 @@
     })();
 
     (function () {
-      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
       var heroInner = document.querySelector('.hero-inner');
       var cue = document.querySelector('.scroll-cue');
 
@@ -684,12 +728,12 @@
         els.forEach(function (el) { io.observe(el); });
       }
 
-      if (reduced) return;
+      if (motion.matches) return;
 
       // The hero drifts up and fades as the page scrolls toward the builds.
       var ticking = false;
       function onScroll() {
-        if (ticking) return;
+        if (motion.matches || ticking) return;
         ticking = true;
         requestAnimationFrame(function () {
           var p = Math.min(window.scrollY / (window.innerHeight * 0.8), 1);
@@ -715,7 +759,7 @@
         window.addEventListener('wheel', cancel, { passive: true, once: true });
         window.addEventListener('touchstart', cancel, { passive: true, once: true });
         function step(ts) {
-          if (cancelled) return;
+          if (cancelled || motion.matches) return;
           if (t0 === null) t0 = ts;
           var t = Math.min((ts - t0) / duration, 1);
           window.scrollTo(0, start + dist * easeInOutQuint(t));
@@ -724,13 +768,16 @@
             window.removeEventListener('wheel', cancel);
             window.removeEventListener('touchstart', cancel);
             history.replaceState(null, '', hash);
+            el.focus({ preventScroll: true });
           }
         }
         requestAnimationFrame(step);
       }
 
       document.addEventListener('click', function (e) {
+        if (motion.matches || e.detail === 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         var a = e.target.closest('a[href^="#"]');
+        if (a && a.classList.contains('skip-link')) return;
         var el = a && document.getElementById(a.getAttribute('href').slice(1));
         if (!el) return;
         e.preventDefault();

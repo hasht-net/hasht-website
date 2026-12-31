@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="home" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hasht: Customizable community chat with voice &amp; video</title>
+    <title data-i18n="home.meta.title">Hasht: Customizable community chat with voice &amp; video</title>
     <link
       rel="preload"
       href="/assets/fonts/manrope-latin.woff2"
@@ -19,6 +19,7 @@
     <meta
       name="description"
       content="Chat that looks and feels like yours. Custom themes, channels, forums, threads, polls, voice and video. Join the limited Hasht Cloud open beta."
+      data-i18n-attr="content:home.meta.description"
     />
     <meta name="theme-color" content="#131417" />
     <link rel="canonical" href="https://hasht.net/" />
@@ -29,10 +30,12 @@
     <meta
       property="og:title"
       content="Hasht: Customizable community chat with voice &amp; video"
+      data-i18n-attr="content:home.meta.ogTitle"
     />
     <meta
       property="og:description"
       content="Make chat feel like your place with custom themes, polls, voice and video. The privacy-first Hasht Cloud open beta is live with limited seats."
+      data-i18n-attr="content:home.meta.ogDescription"
     />
     <meta
       property="og:image"
@@ -44,15 +47,18 @@
     <meta
       property="og:image:alt"
       content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles."
+      data-i18n-attr="content:home.meta.ogImageAlt"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="Hasht: Customizable community chat with voice &amp; video"
+      data-i18n-attr="content:home.meta.ogTitle"
     />
     <meta
       name="twitter:description"
       content="Make chat feel like your place with custom themes, polls, voice and video. The Hasht Cloud open beta is live with limited seats."
+      data-i18n-attr="content:home.meta.twitterDescription"
     />
     <meta
       name="twitter:image"
@@ -61,6 +67,7 @@
     <meta
       name="twitter:image:alt"
       content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles."
+      data-i18n-attr="content:home.meta.ogImageAlt"
     />
     <script type="application/ld+json">
       {
@@ -345,7 +352,7 @@
         display: flex;
         align-items: center;
         gap: 4px;
-        margin-left: auto;
+        margin-inline-start: auto;
       }
       .nav-links a:not(.btn) {
         color: var(--text-muted);
@@ -363,7 +370,7 @@
         background: var(--bg-hover);
       }
       .nav-links .btn {
-        margin-left: 8px;
+        margin-inline-start: 8px;
       }
       .nav-links .nav-gh {
         display: inline-flex;
@@ -418,7 +425,7 @@
       }
       .btn-primary:hover {
         background: var(--brand-gradient);
-        filter: brightness(1.12);
+        filter: brightness(1.04);
       }
       .btn-ghost {
         background: var(--bg-input);
@@ -571,7 +578,7 @@
         height: 8px;
         border-radius: 50%;
         background: var(--success);
-        margin-right: 8px;
+        margin-inline-end: 8px;
         vertical-align: 0.08em;
       }
       .hero-actions {
@@ -690,13 +697,13 @@
         list-style: disc;
         display: grid;
         gap: 10px;
-        padding-left: 20px;
+        padding-inline-start: 20px;
       }
       .ticks li {
         color: var(--text-normal);
         font-size: 1.0625rem;
         line-height: 1.65;
-        padding-left: 4px;
+        padding-inline-start: 4px;
       }
       .ticks li::marker {
         color: var(--text-muted);
@@ -937,7 +944,7 @@
         display: flex;
         gap: 20px;
         flex-wrap: wrap;
-        margin-left: auto;
+        margin-inline-start: auto;
       }
       footer nav a {
         color: var(--text-muted);
@@ -1037,62 +1044,85 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
+    <link rel="alternate" hreflang="x-default" href="https://hasht.net/" />
+    <link rel="alternate" hreflang="en" href="https://hasht.net/?lang=en" />
+    <link rel="alternate" hreflang="de" href="https://hasht.net/?lang=de" />
+    <link rel="alternate" hreflang="es" href="https://hasht.net/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://hasht.net/?lang=fr" />
+    <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/?lang=pt-BR" />
+    <link rel="alternate" hreflang="ja" href="https://hasht.net/?lang=ja" />
+    <link rel="stylesheet" href="/assets/i18n.css" />
+    <script src="/assets/i18n.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
     <div class="space-background" aria-hidden="true">
       <span class="space-wake"></span>
       <span class="space-sparks"></span>
     </div>
-    <nav class="nav" aria-label="Main">
-      <div class="wrap">
-        <a href="/" class="brand"
-          ><img
-            src="/assets/logo-mark.png"
-            alt=""
-            width="39"
-            height="34"
-          />hasht</a
-        >
-        <div class="nav-links">
-          <a href="#features">Features</a>
-          <a href="#themes">Themes</a>
-          <a href="#apps">Apps</a>
-          <a href="/security/">Security</a>
-          <a href="/agents/">Agents &amp; bots</a>
-          <a href="#self-host">Self-hosting</a>
-          <a href="/download/">Download</a>
-          <a
-            href="https://github.com/hasht-net"
-            target="_blank"
-            rel="noopener"
-            class="nav-gh"
-            aria-label="hasht on GitHub"
-            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"
-              /></svg
-            ><span>GitHub</span></a
+    <header class="site-header">
+      <nav class="nav" aria-label="Main" data-i18n-attr="aria-label:common.mainNav">
+        <div class="wrap">
+          <a href="/" aria-current="page" class="brand"
+            data-i18n-html="home.copy.hasht" ><img
+              src="/assets/logo-mark.png"
+              alt=""
+              width="39"
+              height="34"
+            />hasht</a
           >
-          <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
+          <div class="nav-links">
+            <a href="#features" data-i18n="common.features">Features</a>
+            <a href="#themes" data-i18n="common.themes">Themes</a>
+            <a href="#apps" data-i18n="common.apps">Apps</a>
+            <a href="/security/" data-i18n="common.security">Security</a>
+            <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+            <a href="#self-host" data-i18n="common.selfHosting">Self-hosting</a>
+            <a href="/download/" data-i18n="common.download">Download</a>
+            <a
+              href="https://github.com/hasht-net"
+              target="_blank"
+              rel="noopener"
+              class="nav-gh"
+              aria-label="hasht on GitHub"
+              data-i18n-attr="aria-label:common.githubLabel" ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"
+                /></svg
+              ><span data-i18n="common.github">GitHub</span></a
+            >
+            <a href="https://chat.hasht.net" class="btn btn-primary" data-i18n="common.logIn">Log in</a>
+          </div>
+          <div class="lang-switcher" hidden>
+            <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+            <select id="site-language"></select>
+          </div>
+          <p id="language-status" class="sr-only" aria-live="polite"></p>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </header>
+    <div class="i18n-beta-banner" hidden>
+      <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+      <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+    </div>
+
+    <main id="main-content" tabindex="-1">
 
     <header class="hero">
       <div class="hero-glow" aria-hidden="true">
         <span class="g1"></span><span class="g2"></span>
       </div>
       <div class="wrap">
-        <h1 class="enter" style="--i: 0">
+        <h1 class="enter" style="--i: 0" data-i18n-html="home.copy.theChatServerThatStaysYours">
           The chat server that stays <span class="accent">yours</span>.
         </h1>
-        <p class="lede enter" style="--i: 1">
+        <p class="lede enter" style="--i: 1" data-i18n="home.copy.channelsForumsThreadsVoiceAndVideo">
           Channels, forums, threads, voice and video. Custom themes that make it
           feel like your place. Privacy and security focused. Open source and
           self-hosting coming soon. Try chatting with your friends today on
           Hasht Cloud.
         </p>
-        <p class="beta-note enter" style="--i: 2">
+        <p class="beta-note enter" style="--i: 2" data-i18n-html="home.copy.openBetaIsLiveSeatsAre">
           <span class="dot"></span>Open beta is live. Seats are limited.
         </p>
         <div class="hero-actions enter" style="--i: 3">
@@ -1100,27 +1130,28 @@
             href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
             class="btn btn-primary btn-lg btn-shine"
             aria-describedby="hero-beta-next"
-          >
+          data-i18n-html="home.copy.joinTheOpenBeta" >
             Join the open beta
-            <svg
+            <svg aria-hidden="true"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
               stroke-width="2.2"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="directional-icon"
             >
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>
           <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg"
-            >Log in</a
+            data-i18n="common.logIn" >Log in</a
           >
         </div>
-        <p id="hero-beta-next" class="beta-next enter" style="--i: 3">
+        <p id="hero-beta-next" class="beta-next enter" style="--i: 3" data-i18n="home.copy.createAnAccountAndStartYour">
           Create an account and start your own server.
         </p>
-        <p class="hero-import enter" style="--i: 4">
+        <p class="hero-import enter" style="--i: 4" data-i18n-html="home.copy.leavingDiscordImportYourServerAnd">
           <strong>Leaving Discord?</strong> Import your server and text history.
           Members can link their Discord account to claim their imported
           messages.
@@ -1132,24 +1163,24 @@
               width="1600"
               height="1000"
               alt="The Hasht app: a community's #general channel with custom avatars, reactions, thread replies, and an online member list"
+              data-i18n-attr="alt:home.copy.theHashtAppACommunityS"
             />
           </div>
         </div>
       </div>
     </header>
 
-    <main>
       <section id="themes" aria-labelledby="themes-heading">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">Custom themes</span>
-            <h2 id="themes-heading">
+            <span class="kicker" data-i18n="home.copy.customThemes">Custom themes</span>
+            <h2 id="themes-heading" data-i18n="home.copy.yourPersonalityIsnTAPremium">
               Your personality isn’t a premium feature.
             </h2>
-            <p class="theme-promise">
+            <p class="theme-promise" data-i18n="home.copy.customThemesAnimatedEmojiNoUpgrade">
               Custom themes. Animated emoji. No upgrade required.
             </p>
-            <p>
+            <p data-i18n="home.copy.giveChannelsAndDmsAShared">
               Give channels and DMs a shared look, or choose a personal
               background just for you.
             </p>
@@ -1160,6 +1191,7 @@
                 class="shot"
                 href="/assets/screenshots/theme-gradient.jpg?v=20261210"
                 aria-label="View the purple gradient theme screenshot at full size"
+                data-i18n-attr="aria-label:home.copy.viewThePurpleGradientThemeScreenshot"
               >
                 <img
                   src="/assets/screenshots/theme-gradient.jpg?v=20261210"
@@ -1167,9 +1199,10 @@
                   height="800"
                   loading="lazy"
                   alt="The real Hasht app with a blue-to-purple channel background, bubble messages, and matching tinted navigation"
+                  data-i18n-attr="alt:home.copy.theRealHashtAppWithA"
                 />
               </a>
-              <figcaption>
+              <figcaption data-i18n="home.copy.fullyCustomizableShareControlWithFriends">
                 Fully customizable, share control with friends or take control
                 of your own view.
               </figcaption>
@@ -1179,6 +1212,7 @@
                 class="shot"
                 href="/assets/screenshots/theme-two-sided.jpg?v=20261210"
                 aria-label="View the green two-sided bubble theme screenshot at full size"
+                data-i18n-attr="aria-label:home.copy.viewTheGreenTwoSidedBubble"
               >
                 <img
                   src="/assets/screenshots/theme-two-sided.jpg?v=20261210"
@@ -1186,12 +1220,13 @@
                   height="800"
                   loading="lazy"
                   alt="The real Hasht app with a green gradient theme and two-sided bubbles, with your own messages on the right"
+                  data-i18n-attr="alt:home.copy.theRealHashtAppWithA2"
                 />
               </a>
-              <figcaption>Any chat layout you want, you got.</figcaption>
+              <figcaption data-i18n="home.copy.anyChatLayoutYouWantYou">Any chat layout you want, you got.</figcaption>
             </figure>
           </div>
-          <p class="theme-gallery-note">
+          <p class="theme-gallery-note" data-i18n="home.copy.realAppScreenshotsWithSampleConversations">
             Real app screenshots with sample conversations. Personal
             backgrounds, dimming and message backing let you adjust your own
             view without changing everyone else's.
@@ -1202,22 +1237,22 @@
       <section id="new" aria-labelledby="new-heading">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">More to make it yours</span>
-            <h2 id="new-heading">A few more reasons to move in.</h2>
-            <p>New ways to decide together and welcome your people.</p>
+            <span class="kicker" data-i18n="home.copy.moreToMakeItYours">More to make it yours</span>
+            <h2 id="new-heading" data-i18n="home.copy.aFewMoreReasonsToMove">A few more reasons to move in.</h2>
+            <p data-i18n="home.copy.newWaysToDecideTogetherAnd">New ways to decide together and welcome your people.</p>
           </div>
           <div class="split">
             <article class="card reveal">
-              <span class="feature-tag">Decide together</span>
-              <h3>Put it to a poll</h3>
-              <p>
+              <span class="feature-tag" data-i18n="home.copy.decideTogether">Decide together</span>
+              <h3 data-i18n="home.copy.putItToAPoll">Put it to a poll</h3>
+              <p data-i18n="home.copy.createAPollRightInChat">
                 Create a poll right in chat. Results posted back to the channel.
               </p>
             </article>
             <article class="card reveal" style="--i: 1">
-              <span class="feature-tag">A warmer welcome</span>
-              <h3>The right role, on arrival</h3>
-              <p>
+              <span class="feature-tag" data-i18n="home.copy.aWarmerWelcome">A warmer welcome</span>
+              <h3 data-i18n="home.copy.theRightRoleOnArrival">The right role, on arrival</h3>
+              <p data-i18n="home.copy.linkAServerRoleToAn">
                 Link a server role to an invite so people joining through it
                 automatically receive that role. Less onboarding, more
                 conversation.
@@ -1230,9 +1265,9 @@
       <section id="features">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">Features</span>
-            <h2>Keep the conversation going.</h2>
-            <p>
+            <span class="kicker" data-i18n="common.features">Features</span>
+            <h2 data-i18n="home.copy.keepTheConversationGoing">Keep the conversation going.</h2>
+            <p data-i18n="home.copy.organizedChannelsRealConversationsAndThe">
               Organized channels, real conversations and the tools to keep them
               tidy.
             </p>
@@ -1241,19 +1276,19 @@
           <div class="rows">
             <div class="row reveal">
               <div class="row-text">
-                <h3>Threads keep busy channels readable</h3>
-                <p>
+                <h3 data-i18n="home.copy.threadsKeepBusyChannelsReadable">Threads keep busy channels readable</h3>
+                <p data-i18n="home.copy.replyInAThreadFromAny">
                   Reply in a thread from any message and the side conversation
                   stays out of the main channel.
                 </p>
                 <ul class="ticks">
-                  <li>
+                  <li data-i18n="home.copy.markdownAndCodeBlocksWithSyntax">
                     Markdown and code blocks with syntax highlighting
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.reactionsPinsMentionsAndARecent">
                     Reactions, pins, mentions and a recent threads menu
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.sectionsToGroupChannelsTheWay">
                     Sections to group channels the way your team works
                   </li>
                 </ul>
@@ -1265,30 +1300,31 @@
                   height="1000"
                   loading="lazy"
                   alt="An #engineering channel with a code snippet and a thread panel open on the right"
+                  data-i18n-attr="alt:home.copy.anEngineeringChannelWithACode"
                 />
               </div>
             </div>
 
             <div class="row flip reveal" id="voice">
               <div class="row-text">
-                <h3>Voice and video, built into every server</h3>
-                <p>
+                <h3 data-i18n="home.copy.voiceAndVideoBuiltIntoEvery">Voice and video, built into every server</h3>
+                <p data-i18n="home.copy.dropIntoAVoiceChannelTo">
                   Drop into a voice channel to talk, turn your camera on, or
                   share your screen with its audio.
                 </p>
                 <ul class="ticks">
-                  <li>
+                  <li data-i18n="home.copy.callsGoThroughARelaySo">
                     Calls go through a relay, so participants never see each
                     other's IP address
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.noiseSuppressionSpeakingIndicatorsAndA">
                     Noise suppression, speaking indicators and a full-screen
                     stage
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.liveCameraResolutionAndFrameRate">
                     Live camera resolution and frame-rate controls
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.aSoundboardForTheMomentsThat">
                     A soundboard for the moments that need an airhorn
                   </li>
                 </ul>
@@ -1300,26 +1336,27 @@
                   height="1000"
                   loading="lazy"
                   alt="The Lounge voice channel with a shared community-night plan and four participants represented by custom avatars"
+                  data-i18n-attr="alt:home.copy.theLoungeVoiceChannelWithA"
                 />
               </div>
             </div>
 
             <div class="row reveal" id="forums">
               <div class="row-text">
-                <h3>Not every conversation belongs in a chat stream.</h3>
-                <p>
+                <h3 data-i18n="home.copy.notEveryConversationBelongsInA">Not every conversation belongs in a chat stream.</h3>
+                <p data-i18n="home.copy.forumChannelsGiveIdeasQuestionsAnd">
                   Forum channels give ideas, questions and community projects a
                   home of their own. Browse titled posts, then open a discussion
                   without losing your place.
                 </p>
                 <ul class="ticks">
-                  <li>
+                  <li data-i18n="home.copy.tagsToOrganizePostsAndFilter">
                     Tags to organize posts and filter by topic
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.sortByRecentActivityOrNewest">
                     Sort by recent activity or newest posts
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.openAndClosedDiscussionsWithReplies">
                     Open and closed discussions, with replies kept together
                   </li>
                 </ul>
@@ -1330,14 +1367,14 @@
                     class="shot"
                     href="/assets/screenshots/forum.jpg?v=20261210"
                     aria-label="View the forum channel screenshot at full size"
-                    ><img
+                    data-i18n-attr="aria-label:home.copy.viewTheForumChannelScreenshotAt" ><img
                       src="/assets/screenshots/forum.jpg?v=20261210"
                       width="1440"
                       height="900"
                       loading="lazy"
                       alt="A real Hasht forum channel showing titled community discussions, topic tags, reply counts, activity sorting and a New post button"
-                  /></a>
-                  <figcaption>
+                  data-i18n-attr="alt:home.copy.aRealHashtForumChannelShowing" /></a>
+                  <figcaption data-i18n="home.copy.browseTheTopicsFindYourConversation">
                     Browse the topics. Find your conversation.
                   </figcaption>
                 </figure>
@@ -1346,14 +1383,14 @@
                     class="shot"
                     href="/assets/screenshots/forum-discussion.jpg?v=20261210"
                     aria-label="View the forum discussion screenshot at full size"
-                    ><img
+                    data-i18n-attr="aria-label:home.copy.viewTheForumDiscussionScreenshotAt" ><img
                       src="/assets/screenshots/forum-discussion.jpg?v=20261210"
                       width="1440"
                       height="900"
                       loading="lazy"
                       alt="A real Hasht forum with a selected community project discussion open in a side panel, showing the original post and member replies"
-                  /></a>
-                  <figcaption>
+                  data-i18n-attr="alt:home.copy.aRealHashtForumWithA" /></a>
+                  <figcaption data-i18n="home.copy.openAPostAndKeepThe">
                     Open a post and keep the discussion together.
                   </figcaption>
                 </figure>
@@ -1362,17 +1399,17 @@
 
             <div class="row flip reveal">
               <div class="row-text">
-                <h3>Find that message again</h3>
-                <p>
+                <h3 data-i18n="home.copy.findThatMessageAgain">Find that message again</h3>
+                <p data-i18n="home.copy.searchMessagesAcrossYourServerAnd">
                   Search messages across your server and DMs. Filter by person,
                   channel or date, then jump back into the conversation.
                 </p>
                 <ul class="ticks">
                   <li>
-                    <span><code>from:</code>, <code>in:</code>,
+                    <span data-i18n-html="home.copy.fromInBeforeAndAfterFilters"><code>from:</code>, <code>in:</code>,
                       <code>before:</code> and <code>after:</code> filters</span>
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.matchesHighlightedAcrossEveryChannelAt">
                     Matches highlighted across every channel at once
                   </li>
                 </ul>
@@ -1384,24 +1421,25 @@
                   height="1000"
                   loading="lazy"
                   alt="Search results for 'relay' highlighted across four channels"
+                  data-i18n-attr="alt:home.copy.searchResultsForRelayHighlightedAcross"
                 />
               </div>
             </div>
 
             <div class="row reveal">
               <div class="row-text">
-                <h3>Share files, images and links</h3>
-                <p>
+                <h3 data-i18n="home.copy.shareFilesImagesAndLinks">Share files, images and links</h3>
+                <p data-i18n="home.copy.dropFilesIntoTheChatOr">
                   Drop files into the chat or paste them from your clipboard.
                   View images and play audio or video without leaving the
                   conversation. The server fetches link previews without sharing
                   your IP address with the linked site.
                 </p>
                 <ul class="ticks">
-                  <li>
+                  <li data-i18n="home.copy.customServerEmojiAndGifSearch">
                     Custom server emoji and GIF search
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.spoilersSlashCommandsAndLongPress">
                     Spoilers, slash commands and long-press reactions on mobile
                   </li>
                 </ul>
@@ -1413,23 +1451,24 @@
                   height="1000"
                   loading="lazy"
                   alt="A #design channel with an uploaded color palette, custom member avatars, reactions and thread replies"
+                  data-i18n-attr="alt:home.copy.aDesignChannelWithAnUploaded"
                 />
               </div>
             </div>
 
             <div class="row flip reveal">
               <div class="row-text">
-                <h3>Choose how long messages stick around</h3>
-                <p>
+                <h3 data-i18n="home.copy.chooseHowLongMessagesStickAround">Choose how long messages stick around</h3>
+                <p data-i18n="home.copy.setHowLongAChannelOr">
                   Set how long a channel or DM keeps its history, from seconds
                   to years. Or pick live-only mode, which keeps no chat history;
                   DMs for someone offline wait up to 30 days for delivery.
                 </p>
                 <ul class="ticks">
-                  <li>
+                  <li data-i18n="home.copy.everyoneInTheConversationCanSee">
                     Everyone in the conversation can see when messages expire
                   </li>
-                  <li>
+                  <li data-i18n="home.copy.groupDmsWithTypingAndOnline">
                     Group DMs with typing and online status
                   </li>
                 </ul>
@@ -1441,6 +1480,7 @@
                   height="1000"
                   loading="lazy"
                   alt="A direct message conversation set to disappear after one day"
+                  data-i18n-attr="alt:home.copy.aDirectMessageConversationSetTo"
                 />
               </div>
             </div>
@@ -1452,44 +1492,45 @@
         <div class="wrap">
           <div class="devices reveal">
             <div>
-              <span class="kicker">Apps</span>
-              <h2>At your desk or on your phone.</h2>
-              <p style="color: var(--text-muted); margin-bottom: 8px">
+              <span class="kicker" data-i18n="common.apps">Apps</span>
+              <h2 data-i18n="home.copy.atYourDeskOrOnYour">At your desk or on your phone.</h2>
+              <p style="color: var(--text-muted); margin-bottom: 8px" data-i18n="home.copy.useHashtCloudOnYourPhone">
                 Use Hasht Cloud on your phone or desktop, or just open it in a
                 browser.
               </p>
               <ul class="ticks" style="margin-top: 18px">
-                <li>
+                <li data-i18n="home.copy.pushNotificationsWithQuietHoursAnd">
                   Push notifications with quiet hours and snooze
                 </li>
-                <li>
+                <li data-i18n="home.copy.sharePhotosAndFilesStraightFrom">
                   Share photos and files straight from your phone
                 </li>
-                <li>
+                <li data-i18n="home.copy.desktopTrayWithUnreadBadges">
                   Desktop tray with unread badges
                 </li>
               </ul>
               <div class="platforms">
-                <span class="platform">iOS</span
-                ><span class="platform">Android</span
-                ><span class="platform">macOS</span>
-                <span class="platform">Windows</span
-                ><span class="platform">Linux</span
-                ><span class="platform">Web</span>
+                <span class="platform" data-i18n="home.copy.ios">iOS</span
+                ><span class="platform" data-i18n="home.copy.android">Android</span
+                ><span class="platform" data-i18n="home.copy.macos">macOS</span>
+                <span class="platform" data-i18n="home.copy.windows">Windows</span
+                ><span class="platform" data-i18n="home.copy.linux">Linux</span
+                ><span class="platform" data-i18n="home.copy.web">Web</span>
               </div>
               <a
                 href="/download/"
                 class="btn btn-ghost"
                 style="margin-top: 24px"
-              >
+              data-i18n-html="home.copy.downloadTheApps" >
                 Download the apps
-                <svg
+                <svg aria-hidden="true"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2.2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
+                  class="directional-icon"
                 >
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg>
@@ -1503,6 +1544,7 @@
                     src="/assets/app-store-badge.svg" alt="Download on the App Store"
                     width="120"
                     height="40"
+                    data-i18n-attr="alt:common.appStoreBadge"
                   />
                 </a>
                 <a
@@ -1511,6 +1553,7 @@
                   <img src="/assets/google-play-badge.png" alt="Get it on Google Play"
                     width="646"
                     height="250"
+                    data-i18n-attr="alt:common.playStoreBadge"
                   />
                 </a>
               </div>
@@ -1523,6 +1566,7 @@
                   height="760"
                   loading="lazy"
                   alt="Hasht on a phone showing the #general channel with custom avatars"
+                  data-i18n-attr="alt:home.copy.hashtOnAPhoneShowingThe"
                 />
               </div>
               <div class="phone">
@@ -1532,6 +1576,7 @@
                   height="760"
                   loading="lazy"
                   alt="Hasht on a phone showing an image shared in #design with custom member avatars"
+                  data-i18n-attr="alt:home.copy.hashtOnAPhoneShowingAn"
                 />
               </div>
             </div>
@@ -1542,8 +1587,8 @@
       <section id="everyday" aria-labelledby="everyday-heading">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">The everyday extras</span>
-            <h2 id="everyday-heading">Less busywork. More conversation.</h2>
+            <span class="kicker" data-i18n="home.copy.theEverydayExtras">The everyday extras</span>
+            <h2 id="everyday-heading" data-i18n="home.copy.lessBusyworkMoreConversation">Less busywork. More conversation.</h2>
           </div>
           <!-- Icons: Lucide, ISC license in assets/licenses/lucide.txt. -->
           <div class="grid extras-grid">
@@ -1554,8 +1599,8 @@
                   d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"
                 />
               </svg>
-              <h3>Fewer interruptions</h3>
-              <p>
+              <h3 data-i18n="home.copy.fewerInterruptions">Fewer interruptions</h3>
+              <p data-i18n="home.copy.perChannelAlertsQuietHoursAnd">
                 Per-channel alerts, quiet hours and snooze. Catch up when it
                 suits you.
               </p>
@@ -1565,8 +1610,8 @@
                 <circle cx="12" cy="12" r="10" />
                 <path d="M12 6v6h4" />
               </svg>
-              <h3>Write now. Send later.</h3>
-              <p>
+              <h3 data-i18n="home.copy.writeNowSendLater">Write now. Send later.</h3>
+              <p data-i18n="home.copy.scheduleMessagesAndPickUpUnfinished">
                 Schedule messages and pick up unfinished drafts on any device.
               </p>
             </article>
@@ -1577,8 +1622,8 @@
                   d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11"
                 />
               </svg>
-              <h3>One unread feed</h3>
-              <p>
+              <h3 data-i18n="home.copy.oneUnreadFeed">One unread feed</h3>
+              <p data-i18n="home.copy.messagesMentionsAndRepliesFromEvery">
                 Messages, mentions and replies from every server and DM,
                 together at a glance to easily catch back up.
               </p>
@@ -1589,8 +1634,8 @@
                 <rect width="16" height="12" x="4" y="8" rx="2" />
                 <path d="M2 14h2M20 14h2M15 13v2M9 13v2" />
               </svg>
-              <h3>AI agents</h3>
-              <p>
+              <h3 data-i18n="home.copy.aiAgents">AI agents</h3>
+              <p data-i18n="home.copy.openaiGoogleAndOllamaProvidersSupported">
                 OpenAI, Google, and Ollama providers supported. Model context protocols and skills supported natively.
                 Hosted models coming soon.
                 Don't trust AI providers? No problem, easily BYO (Bring Your Own) AI model to keep your agents private.
@@ -1608,8 +1653,8 @@
                   d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"
                 />
               </svg>
-              <h3>Webhooks &amp; API</h3>
-              <p>
+              <h3 data-i18n="home.copy.webhooksApi">Webhooks &amp; API</h3>
+              <p data-i18n="home.copy.connectAppsPostAlertsConnectGithub">
                 Connect apps, post alerts, connect GitHub and build integrations with API
                 tokens easily.
               </p>
@@ -1621,8 +1666,8 @@
                 />
                 <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
               </svg>
-              <h3>Passkey sign-in</h3>
-              <p>Skip the password. One less thing to remember.</p>
+              <h3 data-i18n="home.copy.passkeySignIn">Passkey sign-in</h3>
+              <p data-i18n="home.copy.skipThePasswordOneLessThing">Skip the password. One less thing to remember.</p>
             </article>
             <article class="extra">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -1631,8 +1676,8 @@
                 />
                 <circle cx="9" cy="7" r="4" />
               </svg>
-              <h3>Roles &amp; permissions</h3>
-              <p>
+              <h3 data-i18n="home.copy.rolesPermissions">Roles &amp; permissions</h3>
+              <p data-i18n="home.copy.setChannelAccessRoleColorsAnd">
                 Set channel access, role colors and server-specific display
                 names.
               </p>
@@ -1644,8 +1689,8 @@
                 />
                 <path d="m9 12 2 2 4-4" />
               </svg>
-              <h3>Clear moderation</h3>
-              <p>
+              <h3 data-i18n="home.copy.clearModeration">Clear moderation</h3>
+              <p data-i18n="home.copy.muteKickOrBanMembersWith">
                 Mute, kick or ban members, with an audit log of every action.
               </p>
             </article>
@@ -1655,8 +1700,8 @@
                   d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2ZM13 5v2M13 17v2M13 11v2"
                 />
               </svg>
-              <h3>Flexible invites</h3>
-              <p>Share links with expiry dates, roles and use limits.</p>
+              <h3 data-i18n="home.copy.flexibleInvites">Flexible invites</h3>
+              <p data-i18n="home.copy.shareLinksWithExpiryDatesRoles">Share links with expiry dates, roles and use limits.</p>
             </article>
           </div>
         </div>
@@ -1665,13 +1710,13 @@
       <section id="trust" aria-labelledby="trust-heading">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">Security and automation</span>
-            <h2 id="trust-heading">Guard the conversation. Put it to work.</h2>
+            <span class="kicker" data-i18n="home.copy.securityAndAutomation">Security and automation</span>
+            <h2 id="trust-heading" data-i18n="home.copy.guardTheConversationPutItTo">Guard the conversation. Put it to work.</h2>
           </div>
           <div class="split">
             <article class="card reveal">
-              <h3>Security standards that should be more industry standard</h3>
-              <p>
+              <h3 data-i18n="home.copy.securityStandardsThatShouldBeMore">Security standards that should be more industry standard</h3>
+              <p data-i18n="home.copy.passkeysDisappearingMessagesRelayedCallsAnd">
                 Passkeys, disappearing messages, relayed calls and session
                 control.
               </p>
@@ -1679,17 +1724,17 @@
                 href="/security/"
                 class="btn btn-ghost"
                 style="margin-top: 18px"
-                >Explore security</a
+                data-i18n="home.copy.exploreSecurity" >Explore security</a
               >
             </article>
             <article class="card reveal" style="--i: 1">
-              <h3>AI agents, MCP and bots</h3>
-              <p>
+              <h3 data-i18n="home.copy.aiAgentsMcpAndBots">AI agents, MCP and bots</h3>
+              <p data-i18n="home.copy.bringAnAiModelIntoYour">
                 Bring an AI model into your server, connect tools with MCP, or
                 build a bot with the bot API.
               </p>
               <a href="/agents/" class="btn btn-ghost" style="margin-top: 18px"
-                >Explore agents and bots</a
+                data-i18n="home.copy.exploreAgentsAndBots" >Explore agents and bots</a
               >
             </article>
           </div>
@@ -1699,13 +1744,13 @@
       <section id="self-host">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="kicker">Your data</span>
-            <h2>More control over your chat.</h2>
+            <span class="kicker" data-i18n="home.copy.yourData">Your data</span>
+            <h2 data-i18n="home.copy.moreControlOverYourChat">More control over your chat.</h2>
           </div>
           <div class="split">
             <div class="panel reveal" style="--i: 0">
-              <h3>Self-hosting is coming soon</h3>
-              <p>
+              <h3 data-i18n="home.copy.selfHostingIsComingSoon">Self-hosting is coming soon</h3>
+              <p data-i18n="home.copy.youLlBeAbleToRun">
                 You'll be able to run Hasht on your own server and choose where
                 your team's data lives. Until then, try it today on Hasht Cloud.
               </p>
@@ -1716,14 +1761,14 @@
                 enctype="text/plain"
               >
                 <fieldset aria-describedby="release-notify-help">
-                  <legend>Notify me about</legend>
-                  <p id="release-notify-help">
+                  <legend data-i18n="home.copy.notifyMeAbout">Notify me about</legend>
+                  <p id="release-notify-help" data-i18n="home.copy.selectSelfHostingToOpenAn">
                     Select self-hosting to open an email draft. If it doesn’t
                     open, email support@hasht.net. Use the address where you
                     want updates.
                   </p>
                   <label
-                    ><input
+                    data-i18n-html="home.copy.selfHosting" ><input
                       type="checkbox"
                       name="Notify me about"
                       value="Self-hosting"
@@ -1731,27 +1776,29 @@
                     Self-hosting</label
                   >
                 </fieldset>
-                <button type="submit" class="btn btn-ghost">
+                <button type="submit" class="btn btn-ghost" data-i18n="home.copy.openEmailDraft">
                   Open email draft
                 </button>
+                <p id="release-notify-status" class="sr-only" aria-live="polite"></p>
               </form>
             </div>
             <div class="panel reveal" style="--i: 1">
-              <h3>Privacy shapes how we build Hasht</h3>
-              <p>
+              <h3 data-i18n="home.copy.privacyShapesHowWeBuildHasht">Privacy shapes how we build Hasht</h3>
+              <p data-i18n="home.copy.weDonTSellYourChat">
                 We don't sell your chat data, share it, or train AI models on
                 your messages. We never will. Hasht is an independent
                 non-investor-owned LLC with a commitment to user privacy.
               </p>
-              <a href="/privacy/" class="btn btn-ghost">
+              <a href="/privacy/" class="btn btn-ghost" data-i18n-html="home.copy.readThePrivacyPolicy">
                 Read the privacy policy
-                <svg
+                <svg aria-hidden="true"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2.2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
+                  class="directional-icon"
                 >
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg>
@@ -1760,20 +1807,20 @@
           </div>
 
           <div class="cta reveal">
-            <h2>Bring your crew to Hasht.</h2>
-            <p>Try Hasht Cloud while open beta seats are available.</p>
+            <h2 data-i18n="home.copy.bringYourCrewToHasht">Bring your crew to Hasht.</h2>
+            <p data-i18n="home.copy.tryHashtCloudWhileOpenBeta">Try Hasht Cloud while open beta seats are available.</p>
             <div class="hero-actions">
               <a
                 href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
                 class="btn btn-primary btn-lg"
                 aria-describedby="bottom-beta-next"
-                >Join the open beta</a
+                data-i18n="common.joinBeta" >Join the open beta</a
               >
               <a href="https://chat.hasht.net" class="btn btn-ghost btn-lg"
-                >Log in</a
+                data-i18n="common.logIn" >Log in</a
               >
             </div>
-            <p id="bottom-beta-next" class="beta-next">
+            <p id="bottom-beta-next" class="beta-next" data-i18n="home.copy.createAnAccountOrLogIn">
               Create an account or log in, accept the invite, then start your
               own server.
             </p>
@@ -1784,28 +1831,28 @@
 
     <footer>
       <div class="wrap">
-        <a href="/" class="brand"
-          ><img
+        <a href="/" aria-current="page" class="brand"
+          data-i18n-html="home.copy.hasht" ><img
             src="/assets/logo-mark.png"
             alt=""
             width="39"
             height="34"
           />hasht</a
         >
-        <nav aria-label="Footer">
-          <a href="https://chat.hasht.net">Log in</a>
-          <a href="/download/">Download</a>
-          <a href="/security/">Security</a>
-          <a href="/agents/">Agents &amp; bots</a>
-          <a href="/support/">Support</a>
+        <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav">
+          <a href="https://chat.hasht.net" data-i18n="common.logIn">Log in</a>
+          <a href="/download/" data-i18n="common.download">Download</a>
+          <a href="/security/" data-i18n="common.security">Security</a>
+          <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+          <a href="/support/" data-i18n="common.support">Support</a>
           <a href="https://github.com/hasht-net" target="_blank" rel="noopener"
-            >GitHub</a
+            data-i18n="common.github" >GitHub</a
           >
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="/bots/">Hashtbot</a>
+          <a href="/privacy/" data-i18n="common.privacy">Privacy</a>
+          <a href="/terms/" data-i18n="common.terms">Terms</a>
+          <a href="/bots/" data-i18n="common.hashtbot">Hashtbot</a>
         </nav>
-        <small>© 2026 Hasht LLC. Screenshots show staged sample data.</small>
+        <small data-i18n="home.copy.2026HashtLlcScreenshotsShowStaged">© 2026 Hasht LLC. Screenshots show staged sample data.</small>
       </div>
     </footer>
 
@@ -1813,15 +1860,18 @@
       (function () {
         var form = document.querySelector(".release-notify");
         var firstOption = form.querySelector("input");
+        var status = document.querySelector("#release-notify-status");
         form.addEventListener("submit", function (event) {
           if (form.querySelector("input:checked")) return;
           event.preventDefault();
-          firstOption.setCustomValidity(
-            "Select self-hosting to receive updates.",
-          );
+          var error = window.hashtSiteMessage?.("home.releaseNotifyRequired") ||
+            "Select self-hosting to receive updates.";
+          if (status) status.textContent = error;
+          firstOption.setCustomValidity(error);
           firstOption.reportValidity();
         });
         form.addEventListener("change", function () {
+          if (status) status.textContent = "";
           firstOption.setCustomValidity("");
         });
       })();

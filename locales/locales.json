@@ -1,0 +1,8 @@
+[
+  { "tag": "en", "name": "English", "dir": "ltr", "beta": false, "ogLocale": "en_US" },
+  { "tag": "de", "name": "Deutsch", "dir": "ltr", "beta": true, "ogLocale": "de_DE" },
+  { "tag": "es", "name": "Español", "dir": "ltr", "beta": true, "ogLocale": "es_ES" },
+  { "tag": "fr", "name": "Français", "dir": "ltr", "beta": true, "ogLocale": "fr_FR" },
+  { "tag": "pt-BR", "name": "Português (Brasil)", "dir": "ltr", "beta": true, "ogLocale": "pt_BR" },
+  { "tag": "ja", "name": "日本語", "dir": "ltr", "beta": true, "ogLocale": "ja_JP" }
+]
