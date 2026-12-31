@@ -97,6 +97,7 @@
     .nav-links .btn { margin-left: 8px; }
     .nav-links .nav-gh { display: inline-flex; align-items: center; gap: 6px; }
     .nav-gh svg { width: 18px; height: 18px; }
+    @media (max-width: 1100px) { .nav-links a[href^="/#"] { display: none; } }
     @media (max-width: 760px) {
       .nav-links a:not(.btn):not(.nav-gh) { display: none; }
       .nav-gh span { display: none; }
@@ -288,6 +289,8 @@
         <a href="/#features">Features</a>
         <a href="/#apps">Apps</a>
         <a href="/#self-host">Self-hosting</a>
+        <a href="/security/">Security</a>
+        <a href="/agents/">Agents &amp; bots</a>
         <a href="https://github.com/hasht-net" target="_blank" rel="noopener" class="nav-gh" aria-label="hasht on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg><span>GitHub</span></a>
         <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
       </div>
@@ -424,7 +427,7 @@
         </div>
       </section>
 
-      <p class="note">The apps are free. New to Hasht Cloud? <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY">Join the open beta</a> while seats are available. <a href="/#self-host">Self-hosting</a> is coming soon. Source and older versions are on <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>.</p>
+      <p class="note">The apps are free. New to Hasht Cloud? <a href="https://chat.hasht.net/invite/SMVUGVNEAQPY">Join the open beta</a> while seats are available. <a href="/#self-host">Self-hosting</a> is coming soon. Older versions are on <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>.</p>
     </div>
   </main>
 
@@ -434,6 +437,8 @@
       <nav aria-label="Footer">
         <a href="https://chat.hasht.net">Log in</a>
         <a href="/download/">Download</a>
+        <a href="/security/">Security</a>
+        <a href="/agents/">Agents &amp; bots</a>
         <a href="/support/">Support</a>
         <a href="https://github.com/hasht-net" target="_blank" rel="noopener">GitHub</a>
         <a href="/privacy/">Privacy</a>

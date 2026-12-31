@@ -120,7 +120,7 @@
     </a>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 12, 2026</p>
+    <p class="updated">Effective December 30, 2026</p>
 
     <div class="summary">
       <h2>The short version</h2>
@@ -129,7 +129,6 @@
         <li>Hasht Cloud stores the <a href="#messages-and-files">messages and files you send</a> so we can deliver them and you can see your chat history.</li>
         <li>We <a href="#calls">don't record voice or video calls</a>. We keep a record of who joined and when the call started and ended.</li>
         <li>The hasht apps contain no ads, ad SDKs or third-party analytics.</li>
-        <li>If you connect an app to a <strong>self-hosted</strong> server, that server's operator controls your data there, not us.</li>
         <li>We ask for your birthday to check you're old enough to use hasht. It stays hidden from other people unless you choose to show it.</li>
         <li>You can export or delete your data, and delete your account, at any time.</li>
       </ul>
@@ -138,7 +137,7 @@
     <h2 id="contents">Contents</h2>
     <ol class="toc">
       <li><a href="#scope">Who we are and what this covers</a></li>
-      <li><a href="#self-hosted">Self-hosted servers</a></li>
+      <li><a href="#self-hosted">Self-hosting</a></li>
       <li><a href="#collect">Information we collect</a></li>
       <li><a href="#calls">Voice and video calls</a></li>
       <li><a href="#permissions">Device permissions</a></li>
@@ -156,7 +155,7 @@
 
     <h2 id="scope">1. Who we are and what this covers</h2>
     <p>
-      Hasht LLC, a Texas limited liability company ("Hasht LLC", "we", "us"), builds the hasht open-source chat software with messaging, file sharing,
+      Hasht LLC, a Texas limited liability company ("Hasht LLC", "we", "us"), builds the hasht chat software with messaging, file sharing,
       voice calls and video calls. This policy explains how we handle personal information when you use:
     </p>
     <ul>
@@ -172,26 +171,16 @@
       policies; we process the workspace's content on its behalf.
     </p>
 
-    <h2 id="self-hosted">2. Self-hosted servers</h2>
+    <h2 id="self-hosted">2. Self-hosting</h2>
     <p>
-      hasht is open source, and anyone can run their own server. Our mobile and desktop apps are
-      clients that connect to whichever server you choose — Hasht Cloud or a self-hosted one.
+      You can’t self-host hasht yet. We’ll update this policy to explain who handles your data when
+      self-hosting becomes available.
     </p>
     <p>
-      <strong>When you connect to a server someone else runs, your account, messages, files and
-      call signaling are stored and handled by that server's operator, not by us.</strong> We have no
-      access to that data, and this policy does not cover it. Ask the server's operator for their
-      privacy policy.
+      The apps store your list of servers and your preferences on your device. The desktop app checks
+      our public GitHub releases for new versions. This request goes to GitHub and includes your IP
+      address and app version; it contains no account information.
     </p>
-    <p>
-      The apps themselves store only the list of servers you've added and your preferences on your
-      device. Sign-in sessions are kept in the app's local storage for each server and are never sent
-      to us. The only services operated by Hasht LLC that an app may contact while you use a self-hosted server are:
-    </p>
-    <ul>
-      <li><strong>Push notifications (mobile)</strong> — see <a href="#push">Push notifications</a> below.</li>
-      <li><strong>Update checks (desktop)</strong> — the desktop app checks our public GitHub releases for new versions. This request goes to GitHub and includes your IP address and app version; it contains no account information.</li>
-    </ul>
 
     <h2 id="collect">3. Information we collect</h2>
 
@@ -255,12 +244,6 @@
       Google (Firebase Cloud Messaging). We use that token to send alerts about new messages and calls
       to your device. We store the token with your account, and Apple or Google delivers the
       notification contents. When you sign out or turn notifications off, we unregister the token.
-    </p>
-    <p>
-      If you use a self-hosted server, that server may deliver its notifications through a hasht relay,
-      because mobile push can only be sent through the app publisher's credentials. The relay receives
-      your device's push token and the notification in transit, forwards it to Apple or Google, and
-      does not keep the notification after delivery.
     </p>
 
     <h3 id="website">Website</h3>
@@ -342,6 +325,7 @@
         </ul>
       </li>
       <li><strong>With your organization.</strong> If you use a workspace run by an organization, its administrators may be able to access, export or delete content in that workspace.</li>
+      <li><strong>With AI model providers, MCP servers and bots configured on a server.</strong> When an AI agent runs, the messages and files it uses are sent to the model provider configured for that server (such as OpenAI, Google Gemini or a configured Ollama server), under that provider's terms. Connected MCP servers receive what the agent passes to their tools. Bots added to a server can read the channels their permissions allow, and their developers control what happens to that data. See <a href="/agents/#data">Agents &amp; bots</a> for details.</li>
       <li><strong>For legal reasons.</strong> When we believe in good faith that the law requires it, or to protect the safety, rights or property of our users, the public or Hasht LLC. Where permitted, we will notify you before disclosing your data.</li>
       <li><strong>In a business transfer.</strong> If Hasht LLC is involved in a merger, acquisition or sale of assets, personal information may transfer as part of it, subject to this policy. We will notify you before that happens.</li>
     </ul>
@@ -362,8 +346,7 @@
     <p>
       All traffic between the apps and Hasht Cloud is encrypted in transit with TLS, and call media is
       encrypted with DTLS-SRTP. Passwords are stored as salted hashes. Access to production systems is
-      restricted to the people who need it to run the service. Because hasht is open source, anyone can
-      inspect the code that handles their data.
+      restricted to the people who need it to run the service.
     </p>
     <p>
       No system is perfectly secure. If we learn of a breach affecting your personal information, we
@@ -408,8 +391,7 @@
       prevent abuse (for example, of banned accounts).
     </p>
     <p>
-      Uninstalling an app does not delete your account. For an account on a self-hosted server, contact
-      that server's operator.
+      Uninstalling an app does not delete your account.
     </p>
 
     <h2 id="children">12. Children and age checks</h2>
@@ -431,9 +413,6 @@
     <p>
       If you believe a child has given us personal information, contact
       <a href="mailto:privacy@hasht.net">privacy@hasht.net</a> and we will delete it.
-    </p>
-    <p>
-      Servers that someone else runs set their own age requirements; ask that server's operator.
     </p>
 
     <h2 id="transfers">13. International transfers</h2>
