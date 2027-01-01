@@ -762,6 +762,21 @@
       .devices .store-badges {
         margin: 14px -10px 0;
       }
+      .tray-callout {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 18px;
+        padding: 12px 14px;
+        border: 1px solid var(--border-strong);
+        border-radius: 12px;
+        background: var(--bg-input);
+        color: var(--text-normal);
+        font-size: 0.9375rem;
+      }
+      .tray-callout img {
+        flex: none;
+      }
       .platform {
         font-size: 0.85rem;
         font-weight: 700;
@@ -1159,7 +1174,7 @@
         <div class="hero-stage enter" style="--i: 5">
           <div class="shot">
             <img
-              src="assets/screenshots/hero.jpg?v=20261210"
+              src="assets/screenshots/hero.jpg?v=20270101"
               width="1600"
               height="1000"
               alt="The Hasht app: a community's #general channel with custom avatars, reactions, thread replies, and an online member list"
@@ -1189,12 +1204,12 @@
             <figure class="reveal">
               <a
                 class="shot"
-                href="/assets/screenshots/theme-gradient.jpg?v=20261210"
+                href="/assets/screenshots/theme-gradient.jpg?v=20270101"
                 aria-label="View the purple gradient theme screenshot at full size"
                 data-i18n-attr="aria-label:home.copy.viewThePurpleGradientThemeScreenshot"
               >
                 <img
-                  src="/assets/screenshots/theme-gradient.jpg?v=20261210"
+                  src="/assets/screenshots/theme-gradient.jpg?v=20270101"
                   width="1280"
                   height="800"
                   loading="lazy"
@@ -1210,12 +1225,12 @@
             <figure class="reveal">
               <a
                 class="shot"
-                href="/assets/screenshots/theme-two-sided.jpg?v=20261210"
+                href="/assets/screenshots/theme-two-sided.jpg?v=20270101"
                 aria-label="View the green two-sided bubble theme screenshot at full size"
                 data-i18n-attr="aria-label:home.copy.viewTheGreenTwoSidedBubble"
               >
                 <img
-                  src="/assets/screenshots/theme-two-sided.jpg?v=20261210"
+                  src="/assets/screenshots/theme-two-sided.jpg?v=20270101"
                   width="1280"
                   height="800"
                   loading="lazy"
@@ -1295,7 +1310,7 @@
               </div>
               <div class="shot">
                 <img
-                  src="assets/screenshots/threads.jpg?v=20261210"
+                  src="assets/screenshots/threads.jpg?v=20270101"
                   width="1600"
                   height="1000"
                   loading="lazy"
@@ -1331,7 +1346,7 @@
               </div>
               <div class="shot">
                 <img
-                  src="assets/screenshots/voice.jpg?v=20261210"
+                  src="assets/screenshots/voice.jpg?v=20270101"
                   width="1600"
                   height="1000"
                   loading="lazy"
@@ -1365,10 +1380,10 @@
                 <figure>
                   <a
                     class="shot"
-                    href="/assets/screenshots/forum.jpg?v=20261210"
+                    href="/assets/screenshots/forum.jpg?v=20270101"
                     aria-label="View the forum channel screenshot at full size"
                     data-i18n-attr="aria-label:home.copy.viewTheForumChannelScreenshotAt" ><img
-                      src="/assets/screenshots/forum.jpg?v=20261210"
+                      src="/assets/screenshots/forum.jpg?v=20270101"
                       width="1440"
                       height="900"
                       loading="lazy"
@@ -1381,10 +1396,10 @@
                 <figure>
                   <a
                     class="shot"
-                    href="/assets/screenshots/forum-discussion.jpg?v=20261210"
+                    href="/assets/screenshots/forum-discussion.jpg?v=20270101"
                     aria-label="View the forum discussion screenshot at full size"
                     data-i18n-attr="aria-label:home.copy.viewTheForumDiscussionScreenshotAt" ><img
-                      src="/assets/screenshots/forum-discussion.jpg?v=20261210"
+                      src="/assets/screenshots/forum-discussion.jpg?v=20270101"
                       width="1440"
                       height="900"
                       loading="lazy"
@@ -1416,7 +1431,7 @@
               </div>
               <div class="shot">
                 <img
-                  src="assets/screenshots/search.jpg?v=20261210"
+                  src="assets/screenshots/search.jpg?v=20270101"
                   width="1600"
                   height="1000"
                   loading="lazy"
@@ -1446,7 +1461,7 @@
               </div>
               <div class="shot">
                 <img
-                  src="assets/screenshots/media.jpg?v=20261210"
+                  src="assets/screenshots/media.jpg?v=20270101"
                   width="1600"
                   height="1000"
                   loading="lazy"
@@ -1475,7 +1490,7 @@
               </div>
               <div class="shot">
                 <img
-                  src="assets/screenshots/dm.jpg?v=20261210"
+                  src="assets/screenshots/dm.jpg?v=20270101"
                   width="1600"
                   height="1000"
                   loading="lazy"
@@ -1505,10 +1520,19 @@
                 <li data-i18n="home.copy.sharePhotosAndFilesStraightFrom">
                   Share photos and files straight from your phone
                 </li>
-                <li data-i18n="home.copy.desktopTrayWithUnreadBadges">
-                  Desktop tray with unread badges
-                </li>
               </ul>
+              <div class="tray-callout">
+                <img
+                  src="/assets/tray-icon-unread.png"
+                  width="32"
+                  height="32"
+                  alt="Hasht tray icon with a red unread badge"
+                  data-i18n-attr="alt:home.copy.trayUnreadIconAlt"
+                />
+                <p data-i18n="home.copy.desktopTrayWithUnreadBadges">
+                  The taskbar or system tray icon shows unread badges on every desktop platform: macOS, Windows, and Linux.
+                </p>
+              </div>
               <div class="platforms">
                 <span class="platform" data-i18n="home.copy.ios">iOS</span
                 ><span class="platform" data-i18n="home.copy.android">Android</span
@@ -1561,7 +1585,7 @@
             <div class="phones">
               <div class="phone">
                 <img
-                  src="assets/screenshots/mobile-chat.jpg?v=20261210"
+                  src="assets/screenshots/mobile-chat.jpg?v=20270101"
                   width="390"
                   height="760"
                   loading="lazy"
@@ -1571,7 +1595,7 @@
               </div>
               <div class="phone">
                 <img
-                  src="assets/screenshots/mobile-media.jpg?v=20261210"
+                  src="assets/screenshots/mobile-media.jpg?v=20270101"
                   width="390"
                   height="760"
                   loading="lazy"
