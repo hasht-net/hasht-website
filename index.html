@@ -762,6 +762,21 @@
       .devices .store-badges {
         margin: 14px -10px 0;
       }
+      .tray-callout {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 18px;
+        padding: 12px 14px;
+        border: 1px solid var(--border-strong);
+        border-radius: 12px;
+        background: var(--bg-input);
+        color: var(--text-normal);
+        font-size: 0.9375rem;
+      }
+      .tray-callout img {
+        flex: none;
+      }
       .platform {
         font-size: 0.85rem;
         font-weight: 700;
@@ -1505,10 +1520,19 @@
                 <li data-i18n="home.copy.sharePhotosAndFilesStraightFrom">
                   Share photos and files straight from your phone
                 </li>
-                <li data-i18n="home.copy.desktopTrayWithUnreadBadges">
-                  Desktop tray with unread badges
-                </li>
               </ul>
+              <div class="tray-callout">
+                <img
+                  src="/assets/tray-icon-unread.png"
+                  width="32"
+                  height="32"
+                  alt="Hasht tray icon with a red unread badge"
+                  data-i18n-attr="alt:home.copy.trayUnreadIconAlt"
+                />
+                <p data-i18n="home.copy.desktopTrayWithUnreadBadges">
+                  The taskbar or system tray icon shows unread badges on every desktop platform: macOS, Windows, and Linux.
+                </p>
+              </div>
               <div class="platforms">
                 <span class="platform" data-i18n="home.copy.ios">iOS</span
                 ><span class="platform" data-i18n="home.copy.android">Android</span
