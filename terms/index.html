@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="terms" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — hasht</title>
+  <title data-i18n="terms.meta.title">Terms of Service — hasht</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." />
+  <meta name="description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." data-i18n-attr="content:terms.meta.description" />
   <link rel="canonical" href="https://hasht.net/terms/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hasht.net/terms/" />
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Terms of Service — hasht" />
-  <meta property="og:description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." />
+  <meta property="og:title" content="Terms of Service — hasht" data-i18n-attr="content:terms.meta.ogTitle" />
+  <meta property="og:description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." data-i18n-attr="content:terms.meta.ogDescription" />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:terms.meta.ogImageAlt" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Terms of Service — hasht" />
-  <meta name="twitter:description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." />
+  <meta name="twitter:title" content="Terms of Service — hasht" data-i18n-attr="content:terms.meta.ogTitle" />
+  <meta name="twitter:description" content="The terms for using Hasht Cloud, the hasht mobile and desktop apps, and hasht-operated services." data-i18n-attr="content:terms.meta.ogDescription" />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:terms.meta.ogImageAlt" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
@@ -61,7 +61,7 @@
       background: radial-gradient(circle at 30% 30%, var(--brand-blue), transparent 70%);
     }
 
-    main { max-width: 720px; margin: 0 auto; }
+    main { max-inline-size: 720px; margin-inline: auto; }
 
     .brand {
       display: inline-flex; align-items: center; gap: 10px; margin-bottom: 40px;
@@ -84,7 +84,7 @@
     }
     h3 { color: var(--text-bright); font-size: 1rem; font-weight: 700; margin: 24px 0 6px; }
     p, ul { margin-bottom: 14px; }
-    ul { padding-left: 22px; }
+    ul { padding-inline-start: 22px; }
     li { margin-bottom: 6px; }
     strong { color: var(--text-bright); font-weight: 700; }
     a { color: var(--brand-bright); text-underline-offset: 3px; }
@@ -97,82 +97,103 @@
     .summary h2 { margin-top: 0; font-size: 1.15rem; }
     .summary ul { margin-bottom: 0; }
 
-    .toc { columns: 2; column-gap: 32px; padding-left: 20px; font-size: 0.95rem; }
+    .toc { columns: 2; column-gap: 32px; padding-inline-start: 20px; font-size: 0.95rem; }
     @media (max-width: 560px) { .toc { columns: 1; } }
 
     footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; }
 
     ::selection { background: var(--brand-blue); color: #fff; }
   </style>
+  <link rel="alternate" hreflang="x-default" href="https://hasht.net/terms/" />
+  <link rel="alternate" hreflang="en" href="https://hasht.net/terms/?lang=en" />
+  <link rel="alternate" hreflang="de" href="https://hasht.net/terms/?lang=de" />
+  <link rel="alternate" hreflang="es" href="https://hasht.net/terms/?lang=es" />
+  <link rel="alternate" hreflang="fr" href="https://hasht.net/terms/?lang=fr" />
+  <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/terms/?lang=pt-BR" />
+  <link rel="alternate" hreflang="ja" href="https://hasht.net/terms/?lang=ja" />
+  <link rel="stylesheet" href="/assets/i18n.css" />
+  <script src="/assets/i18n.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
   <div class="mesh" aria-hidden="true"><span></span></div>
 
-  <main>
-    <a href="/" class="brand">
+  <header class="legal-header">
+    <a href="/" class="brand" data-i18n-html="terms.copy.hasht">
       <img src="/assets/logo-mark.png" alt="" width="39" height="34" />
       hasht
     </a>
+    <div class="lang-switcher" hidden>
+      <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+      <select id="site-language"></select>
+    </div>
+    <p id="language-status" class="sr-only" aria-live="polite"></p>
+  </header>
+  <div class="i18n-beta-banner" hidden>
+    <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+    <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+  </div>
+  <main id="main-content" tabindex="-1">
 
-    <h1>Terms of Service</h1>
-    <p class="updated">Effective December 30, 2026</p>
+    <h1 data-i18n="terms.copy.termsOfService">Terms of Service</h1>
+    <p class="updated" data-i18n="terms.copy.effectiveDecember302026">Effective December 30, 2026</p>
 
     <div class="summary">
-      <h2>The short version</h2>
+      <h2 data-i18n="terms.copy.theShortVersion">The short version</h2>
       <ul>
-        <li>These terms cover <strong>Hasht Cloud</strong>, the hasht apps, and the services we run.</li>
-        <li>You own what you post. You give us only the permission we need to run the service for you.</li>
-        <li>Don't use hasht to break the law, harm people, or abuse the service. We may remove content or suspend accounts that do.</li>
-        <li>Self-hosting isn’t available yet.</li>
-        <li>The service is provided as is. You can stop using it and delete your account at any time.</li>
+        <li data-i18n-html="terms.copy.theseTermsCoverHashtCloudThe">These terms cover <strong>Hasht Cloud</strong>, the hasht apps, and the services we run.</li>
+        <li data-i18n="terms.copy.youOwnWhatYouPostYou">You own what you post. You give us only the permission we need to run the service for you.</li>
+        <li data-i18n="terms.copy.donTUseHashtToBreak">Don't use hasht to break the law, harm people, or abuse the service. We may remove content or suspend accounts that do.</li>
+        <li data-i18n="terms.copy.selfHostingIsnTAvailableYet">Self-hosting isn’t available yet.</li>
+        <li data-i18n="terms.copy.theServiceIsProvidedAsIs">The service is provided as is. You can stop using it and delete your account at any time.</li>
       </ul>
     </div>
 
-    <h2 id="contents">Contents</h2>
+    <h2 id="contents" data-i18n="terms.copy.contents">Contents</h2>
     <ol class="toc">
-      <li><a href="#scope">Who we are and what this covers</a></li>
-      <li><a href="#accounts">Your account</a></li>
-      <li><a href="#acceptable-use">Acceptable use</a></li>
-      <li><a href="#content">Your content</a></li>
-      <li><a href="#admins">Servers, channels and admins</a></li>
-      <li><a href="#reporting">Reporting abuse</a></li>
-      <li><a href="#copyright">Copyright complaints</a></li>
-      <li><a href="#suspension">Suspension and termination</a></li>
-      <li><a href="#service">Service availability and changes</a></li>
-      <li><a href="#self-hosted">Software and self-hosting</a></li>
-      <li><a href="#trademarks">The hasht name and logo</a></li>
-      <li><a href="#disclaimers">Disclaimers</a></li>
-      <li><a href="#liability">Limitation of liability</a></li>
-      <li><a href="#indemnity">Indemnity</a></li>
-      <li><a href="#law">Governing law and disputes</a></li>
-      <li><a href="#changes">Changes to these terms</a></li>
-      <li><a href="#contact">Contact us</a></li>
+      <li><a href="#scope" data-i18n="terms.copy.whoWeAreAndWhatThis">Who we are and what this covers</a></li>
+      <li><a href="#accounts" data-i18n="terms.copy.yourAccount">Your account</a></li>
+      <li><a href="#acceptable-use" data-i18n="terms.copy.acceptableUse">Acceptable use</a></li>
+      <li><a href="#content" data-i18n="terms.copy.yourContent">Your content</a></li>
+      <li><a href="#admins" data-i18n="terms.copy.serversChannelsAndAdmins">Servers, channels and admins</a></li>
+      <li><a href="#reporting" data-i18n="terms.copy.reportingAbuse">Reporting abuse</a></li>
+      <li><a href="#copyright" data-i18n="terms.copy.copyrightComplaints">Copyright complaints</a></li>
+      <li><a href="#suspension" data-i18n="terms.copy.suspensionAndTermination">Suspension and termination</a></li>
+      <li><a href="#service" data-i18n="terms.copy.serviceAvailabilityAndChanges">Service availability and changes</a></li>
+      <li><a href="#self-hosted" data-i18n="terms.copy.softwareAndSelfHosting">Software and self-hosting</a></li>
+      <li><a href="#trademarks" data-i18n="terms.copy.theHashtNameAndLogo">The hasht name and logo</a></li>
+      <li><a href="#disclaimers" data-i18n="terms.copy.disclaimers">Disclaimers</a></li>
+      <li><a href="#liability" data-i18n="terms.copy.limitationOfLiability">Limitation of liability</a></li>
+      <li><a href="#indemnity" data-i18n="terms.copy.indemnity">Indemnity</a></li>
+      <li><a href="#law" data-i18n="terms.copy.governingLawAndDisputes">Governing law and disputes</a></li>
+      <li><a href="#changes" data-i18n="terms.copy.changesToTheseTerms">Changes to these terms</a></li>
+      <li><a href="#contact" data-i18n="terms.copy.contactUs">Contact us</a></li>
     </ol>
 
-    <h2 id="scope">1. Who we are and what this covers</h2>
-    <p>
+    <h2 id="scope" data-i18n="terms.copy.1WhoWeAreAndWhat">1. Who we are and what this covers</h2>
+    <p data-i18n="terms.copy.hashtLlcATexasLimitedLiability">
       Hasht LLC, a Texas limited liability company ("Hasht LLC", "we", "us"), builds the hasht chat software with messaging, file sharing,
       voice calls and video calls. These Terms of Service ("terms") are an agreement between you and
       Hasht LLC, and they apply when you use:
     </p>
     <ul>
-      <li><strong>Hasht Cloud</strong> — our hosted chat service at <a href="https://chat.hasht.net">chat.hasht.net</a>;</li>
-      <li><strong>hasht for iOS and Android</strong> (the "hasht-app" mobile apps) and <strong>hasht for macOS, Windows and Linux</strong> (the "hasht-desktop" apps), together the "apps";</li>
-      <li>services we operate for the apps, such as mobile push notifications and desktop update checks; and</li>
-      <li>our website at <a href="https://hasht.net">hasht.net</a>.</li>
+      <li data-i18n-html="terms.copy.hashtCloudOurHostedChatService"><strong>Hasht Cloud</strong> — our hosted chat service at <a href="https://chat.hasht.net">chat.hasht.net</a>;</li>
+      <li data-i18n-html="terms.copy.hashtForIosAndAndroidThe"><strong>hasht for iOS and Android</strong> (the "hasht-app" mobile apps) and <strong>hasht for macOS, Windows and Linux</strong> (the "hasht-desktop" apps), together the "apps";</li>
+      <li data-i18n="terms.copy.servicesWeOperateForTheApps">services we operate for the apps, such as mobile push notifications and desktop update checks; and</li>
+      <li data-i18n-html="terms.copy.ourWebsiteAtHashtNet">our website at <a href="https://hasht.net">hasht.net</a>.</li>
     </ul>
-    <p>
+    <p data-i18n-html="terms.copy.weCallAllOfTheseThe">
       We call all of these the "services". By using them you agree to these terms. Our
       <a href="/privacy/">Privacy Policy</a> explains how we handle personal information and is part of
       how we provide the services, so please read it too.
     </p>
-    <p>
+    <p data-i18n="terms.copy.ifWeOfferPaidFeaturesIn">
       If we offer paid features in the future, any additional terms will be presented to you before you buy.
     </p>
 
-    <h2 id="accounts">2. Your account</h2>
-    <h3>Eligibility</h3>
-    <p>
+    <h2 id="accounts" data-i18n="terms.copy.2YourAccount">2. Your account</h2>
+    <h3 data-i18n="terms.copy.eligibility">Eligibility</h3>
+    <p data-i18n-html="terms.copy.youMustBeAtLeast13">
       You must be at least 13 years old (or the minimum age of digital consent in your country, if
       higher) to create a Hasht Cloud account, consistent with the <a href="/privacy/#children">Children and age checks</a>
       section of our Privacy Policy. You must give your real date of birth, and we may lock an account
@@ -180,55 +201,55 @@
       that a parent or guardian has agreed to these terms. You may not use Hasht Cloud if we have
       previously banned you, or if the law prohibits you from using it.
     </p>
-    <h3>Keeping your account safe</h3>
-    <p>
+    <h3 data-i18n="terms.copy.keepingYourAccountSafe">Keeping your account safe</h3>
+    <p data-i18n-html="terms.copy.giveUsAccurateSignUpInformation">
       Give us accurate sign-up information, keep your password private, and tell us promptly at
       <a href="mailto:privacy@hasht.net">privacy@hasht.net</a> if you think someone else has accessed
       your account. You are responsible for activity on your account. Don't sell, share or transfer your
       account, and don't create accounts by automated means or to get around a ban.
     </p>
-    <h3>If you use hasht for an organization</h3>
-    <p>
+    <h3 data-i18n="terms.copy.ifYouUseHashtForAn">If you use hasht for an organization</h3>
+    <p data-i18n="terms.copy.ifYouCreateAnAccountOr">
       If you create an account or a server on behalf of a company, club or other organization, you
       confirm that you are authorized to accept these terms for it, and "you" includes that organization.
     </p>
 
-    <h2 id="acceptable-use">3. Acceptable use</h2>
-    <p>
+    <h2 id="acceptable-use" data-i18n="terms.copy.3AcceptableUse">3. Acceptable use</h2>
+    <p data-i18n="terms.copy.weWantHashtToBeA">
       We want hasht to be a good place to talk. When you use Hasht Cloud or any hasht-operated service,
       you agree not to post, share or do any of the following:
     </p>
-    <h3>Prohibited content</h3>
+    <h3 data-i18n="terms.copy.prohibitedContent">Prohibited content</h3>
     <ul>
-      <li>Child sexual abuse material, or any content that sexualizes minors. We report this to the relevant authorities, such as NCMEC, as the law requires.</li>
-      <li>Threats of violence, incitement to violence, or content that promotes terrorism or violent extremism.</li>
-      <li>Harassment, bullying, or content that attacks people based on race, ethnicity, national origin, religion, gender, gender identity, sexual orientation, disability or similar characteristics.</li>
-      <li>Intimate images of someone shared without their consent, or someone's private information shared to harm or intimidate them ("doxxing").</li>
-      <li>Content that encourages self-harm or suicide.</li>
-      <li>Content that infringes someone else's copyright, trademark, privacy or other rights.</li>
-      <li>Malware, phishing links, or anything designed to damage devices or steal information.</li>
+      <li data-i18n="terms.copy.childSexualAbuseMaterialOrAny">Child sexual abuse material, or any content that sexualizes minors. We report this to the relevant authorities, such as NCMEC, as the law requires.</li>
+      <li data-i18n="terms.copy.threatsOfViolenceIncitementToViolence">Threats of violence, incitement to violence, or content that promotes terrorism or violent extremism.</li>
+      <li data-i18n="terms.copy.harassmentBullyingOrContentThatAttacks">Harassment, bullying, or content that attacks people based on race, ethnicity, national origin, religion, gender, gender identity, sexual orientation, disability or similar characteristics.</li>
+      <li data-i18n="terms.copy.intimateImagesOfSomeoneSharedWithout">Intimate images of someone shared without their consent, or someone's private information shared to harm or intimidate them ("doxxing").</li>
+      <li data-i18n="terms.copy.contentThatEncouragesSelfHarmOr">Content that encourages self-harm or suicide.</li>
+      <li data-i18n="terms.copy.contentThatInfringesSomeoneElseS">Content that infringes someone else's copyright, trademark, privacy or other rights.</li>
+      <li data-i18n="terms.copy.malwarePhishingLinksOrAnythingDesigned">Malware, phishing links, or anything designed to damage devices or steal information.</li>
     </ul>
-    <h3>Prohibited conduct</h3>
+    <h3 data-i18n="terms.copy.prohibitedConduct">Prohibited conduct</h3>
     <ul>
-      <li>Breaking the law, or helping others to, including selling illegal goods or services or engaging in fraud or scams.</li>
-      <li>Spam, including unsolicited bulk messages, invite spam, or artificially inflating activity.</li>
-      <li>Impersonating another person or organization, or misrepresenting your connection to them.</li>
-      <li>Accessing accounts, servers or data you aren't authorized to, or probing, scanning or testing our systems for vulnerabilities outside responsible disclosure to <a href="mailto:privacy@hasht.net">privacy@hasht.net</a>.</li>
-      <li>Disrupting or overloading the services, for example through denial-of-service attacks, excessive automated requests, or abusing our call relays or storage.</li>
-      <li>Scraping or harvesting other users' information without their consent.</li>
-      <li>Getting around our limits, bans, or the moderation decisions of server admins.</li>
+      <li data-i18n="terms.copy.breakingTheLawOrHelpingOthers">Breaking the law, or helping others to, including selling illegal goods or services or engaging in fraud or scams.</li>
+      <li data-i18n="terms.copy.spamIncludingUnsolicitedBulkMessagesInvite">Spam, including unsolicited bulk messages, invite spam, or artificially inflating activity.</li>
+      <li data-i18n="terms.copy.impersonatingAnotherPersonOrOrganizationOr">Impersonating another person or organization, or misrepresenting your connection to them.</li>
+      <li data-i18n-html="terms.copy.accessingAccountsServersOrDataYou">Accessing accounts, servers or data you aren't authorized to, or probing, scanning or testing our systems for vulnerabilities outside responsible disclosure to <a href="mailto:privacy@hasht.net">privacy@hasht.net</a>.</li>
+      <li data-i18n="terms.copy.disruptingOrOverloadingTheServicesFor">Disrupting or overloading the services, for example through denial-of-service attacks, excessive automated requests, or abusing our call relays or storage.</li>
+      <li data-i18n="terms.copy.scrapingOrHarvestingOtherUsersInformation">Scraping or harvesting other users' information without their consent.</li>
+      <li data-i18n="terms.copy.gettingAroundOurLimitsBansOr">Getting around our limits, bans, or the moderation decisions of server admins.</li>
     </ul>
-    <p>
+    <p data-i18n="terms.copy.serverAdminsMaySetStricterRules">
       Server admins may set stricter rules for their own servers. These terms set the minimum that
       applies everywhere on Hasht Cloud.
     </p>
 
-    <h2 id="content">4. Your content</h2>
-    <p>
+    <h2 id="content" data-i18n="terms.copy.4YourContent">4. Your content</h2>
+    <p data-i18n-html="terms.copy.youOwnTheMessagesFilesVoice">
       <strong>You own the messages, files, voice messages and other content you post.</strong> We don't
       claim ownership of any of it.
     </p>
-    <p>
+    <p data-i18n-html="terms.copy.toRunTheServicesYouGive">
       To run the services, you give Hasht LLC a worldwide, non-exclusive, royalty-free license to host,
       store, copy, transmit, process and display your content, <strong>only as needed to operate,
       secure and improve the services for you and the people you share it with</strong> (for example,
@@ -237,33 +258,33 @@
       <a href="/privacy/#retention">Privacy Policy</a>, except for copies others have saved or that we
       must keep by law.
     </p>
-    <p>
+    <p data-i18n-html="terms.copy.weDoNotUseYourContent">
       We do not use your content for advertising, sell it, or use it to train AI models, as our
       <a href="/privacy/#use">Privacy Policy</a> explains.
     </p>
-    <p>
+    <p data-i18n="terms.copy.youAreResponsibleForWhatYou">
       You are responsible for what you post, and you confirm you have the rights needed to share it.
       Content you post in a server or channel is visible to its members, who may copy or forward it,
       so think before you share.
     </p>
 
-    <h2 id="admins">5. Servers, channels and admins</h2>
-    <p>
+    <h2 id="admins" data-i18n="terms.copy.5ServersChannelsAndAdmins">5. Servers, channels and admins</h2>
+    <p data-i18n="terms.copy.onHashtCloudAnyoneCanCreate">
       On Hasht Cloud, anyone can create a server and invite people to it. If you create or administer
       a server, you are responsible for it:
     </p>
     <ul>
-      <li><strong>Moderation powers</strong> — server and channel admins can set rules, manage roles and permissions, delete messages and files, remove or ban members, and set how long messages are kept.</li>
-      <li><strong>Your responsibilities</strong> — you must run your server in line with these terms, act on serious problems you're aware of, and not use your admin powers to harass members or collect their information for purposes they haven't agreed to.</li>
-      <li><strong>Your own rules</strong> — you may add community rules for your server, as long as they don't conflict with these terms.</li>
+      <li data-i18n-html="terms.copy.moderationPowersServerAndChannelAdmins"><strong>Moderation powers</strong> — server and channel admins can set rules, manage roles and permissions, delete messages and files, remove or ban members, and set how long messages are kept.</li>
+      <li data-i18n-html="terms.copy.yourResponsibilitiesYouMustRunYour"><strong>Your responsibilities</strong> — you must run your server in line with these terms, act on serious problems you're aware of, and not use your admin powers to harass members or collect their information for purposes they haven't agreed to.</li>
+      <li data-i18n-html="terms.copy.yourOwnRulesYouMayAdd"><strong>Your own rules</strong> — you may add community rules for your server, as long as they don't conflict with these terms.</li>
     </ul>
-    <p>
+    <p data-i18n="terms.copy.adminModerationDoesNotReplaceOurs">
       Admin moderation does not replace ours. We may still act on content or accounts in any server
       that break these terms, and we may remove a server that is set up or run mainly to break them.
     </p>
 
-    <h2 id="reporting">6. Reporting abuse</h2>
-    <p>
+    <h2 id="reporting" data-i18n="terms.copy.6ReportingAbuse">6. Reporting abuse</h2>
+    <p data-i18n-html="terms.copy.ifYouSeeContentOrBehavior">
       If you see content or behavior on Hasht Cloud that breaks these terms, you can tell the server's
       admins, and you can always report it to us at <a href="mailto:abuse@hasht.net">abuse@hasht.net</a>.
       Please include links to or screenshots of the content, the server and channel it's in, and the
@@ -271,8 +292,8 @@
       else is in immediate danger, contact your local emergency services first.
     </p>
 
-    <h2 id="copyright">7. Copyright complaints</h2>
-    <p>
+    <h2 id="copyright" data-i18n="terms.copy.7CopyrightComplaints">7. Copyright complaints</h2>
+    <p data-i18n-html="terms.copy.weRespectIntellectualPropertyRightsAnd">
       We respect intellectual property rights and respond to notices of alleged copyright infringement
       under the U.S. Digital Millennium Copyright Act (DMCA) and similar laws. If you believe content on
       Hasht Cloud infringes your copyright, send a notice to
@@ -280,23 +301,23 @@
       Hasht LLC, Attn: Copyright Agent, 5900 Balcones Drive, Suite 100, Austin, TX 78731, that includes:
     </p>
     <ul>
-      <li>your physical or electronic signature;</li>
-      <li>a description of the copyrighted work you believe has been infringed;</li>
-      <li>where the infringing material is located on Hasht Cloud, specific enough for us to find it;</li>
-      <li>your name, address, telephone number and email address;</li>
-      <li>a statement that you have a good-faith belief that the use is not authorized by the copyright owner, its agent or the law; and</li>
-      <li>a statement, under penalty of perjury, that the information in your notice is accurate and that you are the copyright owner or authorized to act on their behalf.</li>
+      <li data-i18n="terms.copy.yourPhysicalOrElectronicSignature">your physical or electronic signature;</li>
+      <li data-i18n="terms.copy.aDescriptionOfTheCopyrightedWork">a description of the copyrighted work you believe has been infringed;</li>
+      <li data-i18n="terms.copy.whereTheInfringingMaterialIsLocated">where the infringing material is located on Hasht Cloud, specific enough for us to find it;</li>
+      <li data-i18n="terms.copy.yourNameAddressTelephoneNumberAnd">your name, address, telephone number and email address;</li>
+      <li data-i18n="terms.copy.aStatementThatYouHaveA">a statement that you have a good-faith belief that the use is not authorized by the copyright owner, its agent or the law; and</li>
+      <li data-i18n="terms.copy.aStatementUnderPenaltyOfPerjury">a statement, under penalty of perjury, that the information in your notice is accurate and that you are the copyright owner or authorized to act on their behalf.</li>
     </ul>
-    <p>
+    <p data-i18n="terms.copy.ifYourContentWasRemovedBecause">
       If your content was removed because of a notice and you believe that was a mistake, you can send
       us a counter-notice with the information the DMCA requires. We may restore the content unless the
       complainant tells us they have started legal action. We terminate the accounts of repeat
       infringers in appropriate circumstances.
     </p>
 
-    <h2 id="suspension">8. Suspension and termination</h2>
-    <h3>If you break these terms</h3>
-    <p>
+    <h2 id="suspension" data-i18n="terms.copy.8SuspensionAndTermination">8. Suspension and termination</h2>
+    <h3 data-i18n="terms.copy.ifYouBreakTheseTerms">If you break these terms</h3>
+    <p data-i18n-html="terms.copy.weMayRemoveContentLimitFeatures">
       We may remove content, limit features, suspend or terminate an account, or remove a server if we
       reasonably believe it breaks these terms or the law, puts other people or the services at risk, or
       exposes Hasht LLC to legal liability. Where it's appropriate and safe to do so, we'll tell you what
@@ -304,101 +325,101 @@
       <a href="mailto:abuse@hasht.net">abuse@hasht.net</a> if you think we made a mistake. We may act
       without notice in serious cases, such as child safety, threats of violence or attacks on the services.
     </p>
-    <h3>If you want to leave</h3>
-    <p>
+    <h3 data-i18n="terms.copy.ifYouWantToLeave">If you want to leave</h3>
+    <p data-i18n-html="terms.copy.youCanStopUsingTheServices">
       You can stop using the services and delete your Hasht Cloud account at any time, as described in
       <a href="/privacy/#delete-account">Deleting your account</a>. Before you do, you can export your
       data. Uninstalling an app does not delete your account.
     </p>
-    <h3>What happens after</h3>
-    <p>
+    <h3 data-i18n="terms.copy.whatHappensAfter">What happens after</h3>
+    <p data-i18n-html="terms.copy.whenAnAccountEndsYourRight">
       When an account ends, your right to use Hasht Cloud ends, and we delete your data as our
       <a href="/privacy/#retention">Privacy Policy</a> describes. Sections of these terms that by their
       nature should continue (such as content you've licensed to others, disclaimers, limitation of
       liability, indemnity and governing law) continue to apply.
     </p>
 
-    <h2 id="service">9. Service availability and changes</h2>
-    <p>
+    <h2 id="service" data-i18n="terms.copy.9ServiceAvailabilityAndChanges">9. Service availability and changes</h2>
+    <p data-i18n="terms.copy.weWorkHardToKeepHasht">
       We work hard to keep Hasht Cloud running, but we don't promise it will always be available,
       uninterrupted or free of errors. We may need to pause the service for maintenance, upgrades or
       events outside our control.
     </p>
-    <p>
+    <p data-i18n="terms.copy.weReAlwaysImprovingHashtSo">
       We're always improving hasht, so features may change, be added or be removed. If we make a change
       that significantly reduces what you can do, or if we decide to shut down Hasht Cloud, we'll give
       you reasonable notice in the app or by email, and time to export your data, unless we have to act
       sooner for legal or security reasons.
     </p>
-    <h3>Beta and experimental features</h3>
-    <p>
+    <h3 data-i18n="terms.copy.betaAndExperimentalFeatures">Beta and experimental features</h3>
+    <p data-i18n="terms.copy.someFeaturesMayBeLabeledBeta">
       Some features may be labeled beta, preview or experimental. They may be incomplete, change
       without notice, or be removed, and they may not be as reliable as the rest of the service. Don't
       rely on them for anything critical. Optional AI features, where offered, act only on the content
       you choose to give them and may produce inaccurate results.
     </p>
-    <h3>Limits</h3>
-    <p>
+    <h3 data-i18n="terms.copy.limits">Limits</h3>
+    <p data-i18n="terms.copy.toKeepTheServiceFairAnd">
       To keep the service fair and stable, we may set reasonable limits, for example on file size,
       storage, message rate, call length or the number of servers you can create.
     </p>
 
-    <h2 id="self-hosted">10. Software and self-hosting</h2>
-    <p>
+    <h2 id="self-hosted" data-i18n="terms.copy.10SoftwareAndSelfHosting">10. Software and self-hosting</h2>
+    <p data-i18n="terms.copy.weLicenseTheAppsToYou">
       We license the apps to you so you can use our services. You can’t self-host hasht yet.
     </p>
 
-    <h2 id="trademarks">11. The hasht name and logo</h2>
-    <p>
+    <h2 id="trademarks" data-i18n="terms.copy.11TheHashtNameAndLogo">11. The hasht name and logo</h2>
+    <p data-i18n="terms.copy.theHashtAndHashtCloudNames">
       The "hasht" and "Hasht Cloud" names, the hasht logo and related marks are trademarks of Hasht LLC.
     </p>
     <ul>
-      <li><strong>You may</strong> use the hasht name to refer truthfully to the project, for example to say that your software is compatible with hasht.</li>
-      <li><strong>You may not</strong> use the hasht name or logo in a way that suggests your server, service or product is made, endorsed or operated by us, or that could confuse people about who runs it. That includes naming a hosted service or an app "hasht" or using our logo as its icon.</li>
+      <li data-i18n-html="terms.copy.youMayUseTheHashtName"><strong>You may</strong> use the hasht name to refer truthfully to the project, for example to say that your software is compatible with hasht.</li>
+      <li data-i18n-html="terms.copy.youMayNotUseTheHasht"><strong>You may not</strong> use the hasht name or logo in a way that suggests your server, service or product is made, endorsed or operated by us, or that could confuse people about who runs it. That includes naming a hosted service or an app "hasht" or using our logo as its icon.</li>
     </ul>
-    <p>
+    <p data-i18n-html="terms.copy.forAnyOtherUseAskUs">
       For any other use, ask us at <a href="mailto:hello@hasht.net">hello@hasht.net</a>.
     </p>
 
-    <h2 id="disclaimers">12. Disclaimers</h2>
-    <p>
+    <h2 id="disclaimers" data-i18n="terms.copy.12Disclaimers">12. Disclaimers</h2>
+    <p data-i18n-html="terms.copy.weProvideTheServicesAsIs">
       We provide the services <strong>"as is" and "as available"</strong>. To the fullest extent
       permitted by law, Hasht LLC disclaims all warranties, express or implied, including warranties of
       merchantability, fitness for a particular purpose, title and non-infringement, and any warranty
       that the services will be uninterrupted, secure or error-free, or that content will never be lost.
       Keep your own copies of anything important.
     </p>
-    <p>
+    <p data-i18n="terms.copy.weAreNotResponsibleForContent">
       We are not responsible for content posted by other users, or for
       third-party services you connect to. hasht is not an emergency service; don't rely on it to
       contact emergency services.
     </p>
-    <p>
+    <p data-i18n="terms.copy.somePlacesDonTAllowCertain">
       Some places don't allow certain warranties to be excluded, so some of these disclaimers may not
       apply to you.
     </p>
 
-    <h2 id="liability">13. Limitation of liability</h2>
-    <p>
+    <h2 id="liability" data-i18n="terms.copy.13LimitationOfLiability">13. Limitation of liability</h2>
+    <p data-i18n="terms.copy.toTheFullestExtentPermittedBy">
       To the fullest extent permitted by law, Hasht LLC and its contributors, contractors and suppliers
       will not be liable for any indirect, incidental, special, consequential or punitive damages, or
       for any loss of data, profits, revenue, goodwill or business opportunities, arising from or
       related to these terms or your use of (or inability to use) the services, even if we were told
       such damages were possible.
     </p>
-    <p>
+    <p data-i18n="terms.copy.toTheFullestExtentPermittedBy2">
       To the fullest extent permitted by law, our total liability for any claim related to the services
       is limited to the greater of the amount you paid us for the services in the 12 months before the
       claim, or US $100.
     </p>
-    <p>
+    <p data-i18n="terms.copy.nothingInTheseTermsLimitsLiability">
       Nothing in these terms limits liability that can't be limited by law, such as liability for fraud,
       gross negligence, or death or personal injury caused by negligence, and nothing affects rights you
       have as a consumer that can't be waived.
     </p>
 
-    <h2 id="indemnity">14. Indemnity</h2>
-    <p>
+    <h2 id="indemnity" data-i18n="terms.copy.14Indemnity">14. Indemnity</h2>
+    <p data-i18n="terms.copy.ifYouUseTheServicesFor">
       If you use the services for a business or organization, or if your content or conduct breaks these
       terms or the law, you agree to defend and indemnify Hasht LLC against claims, losses and reasonable
       costs (including legal fees) brought by third parties that arise from your content, your use of
@@ -407,34 +428,34 @@
       the law where you live doesn't allow it.
     </p>
 
-    <h2 id="law">15. Governing law and disputes</h2>
-    <p>
+    <h2 id="law" data-i18n="terms.copy.15GoverningLawAndDisputes">15. Governing law and disputes</h2>
+    <p data-i18n="terms.copy.theseTermsAreGovernedByThe">
       These terms are governed by the laws of the State of Texas and applicable U.S. federal law, without
       regard to conflict-of-law rules. Any dispute arising from these terms or the services will be resolved in
       the state or federal courts located in Texas, and you and Hasht LLC agree to their jurisdiction.
       Either of us may instead bring an individual claim in small claims court if it qualifies.
     </p>
-    <p>
+    <p data-i18n="terms.copy.ifYouAreAConsumerLiving">
       If you are a consumer living in the EEA, UK or another country whose law gives you the right to
       bring claims in your local courts or under your local law, nothing in this section takes away that
       right.
     </p>
-    <p>
+    <p data-i18n-html="terms.copy.beforeStartingAFormalDisputePlease">
       Before starting a formal dispute, please contact us at
       <a href="mailto:hello@hasht.net">hello@hasht.net</a> so we can try to resolve it informally. Most
       problems can be sorted out that way.
     </p>
 
-    <h2 id="changes">16. Changes to these terms</h2>
-    <p>
+    <h2 id="changes" data-i18n="terms.copy.16ChangesToTheseTerms">16. Changes to these terms</h2>
+    <p data-i18n-html="terms.copy.weMayUpdateTheseTermsAs">
       We may update these terms as the services and the law change, and we'll revise the effective date
       above. If a change is significant, we'll notify you in the app or by email before it takes effect.
       If you keep using the services after a change takes effect, you accept the updated terms; if you
       don't agree, you can stop using the services and delete your account. Past versions are available
       in this site's public history on <a href="https://github.com/hasht-net">GitHub</a>.
     </p>
-    <h3>Other legal details</h3>
-    <p>
+    <h3 data-i18n="terms.copy.otherLegalDetails">Other legal details</h3>
+    <p data-i18n-html="terms.copy.theseTermsTogetherWithThePrivacy">
       These terms, together with the <a href="/privacy/">Privacy Policy</a>, are the whole agreement
       between you and Hasht LLC about the services. If any part of these terms is found unenforceable, the
       rest stays in effect. If we don't enforce a part of these terms right away, we haven't waived it.
@@ -442,17 +463,19 @@
       acquisition or sale of assets, as described in the Privacy Policy.
     </p>
 
-    <h2 id="contact">17. Contact us</h2>
-    <p>
+    <h2 id="contact" data-i18n="terms.copy.17ContactUs">17. Contact us</h2>
+    <p data-i18n-html="terms.copy.reportingAbuseOrCopyrightNoticesAbuse">
       Reporting abuse or copyright notices: <a href="mailto:abuse@hasht.net">abuse@hasht.net</a><br />
       Privacy and security issues: <a href="mailto:privacy@hasht.net">privacy@hasht.net</a><br />
       General: <a href="mailto:hello@hasht.net">hello@hasht.net</a><br />
       Legal notices by mail: Hasht LLC, 5900 Balcones Drive, Suite 100, Austin, TX 78731
     </p>
 
-    <footer>
-      © 2026 Hasht LLC · <a href="/">Home</a> · <a href="/privacy/">Privacy</a> · <a href="https://github.com/hasht-net">GitHub</a>
-    </footer>
   </main>
+
+  <footer class="legal-footer">
+    <span data-i18n="common.copyright">© 2026 Hasht LLC.</span>
+    <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav"><a href="/" data-i18n="common.home">Home</a> · <a href="/privacy/" data-i18n="common.privacy">Privacy</a> · <a href="https://github.com/hasht-net" data-i18n="common.github">GitHub</a></nav>
+  </footer>
 </body>
 </html>

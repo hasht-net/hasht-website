@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="bots" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hashtbot — hasht</title>
+  <title data-i18n="bots.meta.title">Hashtbot — hasht</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." />
+  <meta name="description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." data-i18n-attr="content:bots.meta.description" />
   <link rel="canonical" href="https://hasht.net/bots/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hasht.net/bots/" />
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Hashtbot — hasht" />
-  <meta property="og:description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." />
+  <meta property="og:title" content="Hashtbot — hasht" data-i18n-attr="content:bots.meta.ogTitle" />
+  <meta property="og:description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." data-i18n-attr="content:bots.meta.ogDescription" />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:bots.meta.ogImageAlt" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hashtbot — hasht" />
-  <meta name="twitter:description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." />
+  <meta name="twitter:title" content="Hashtbot — hasht" data-i18n-attr="content:bots.meta.ogTitle" />
+  <meta name="twitter:description" content="How Hashtbot fetches link previews and media for hasht, and how website operators can identify and contact us." data-i18n-attr="content:bots.meta.ogDescription" />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:bots.meta.ogImageAlt" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
@@ -61,7 +61,7 @@
       background: radial-gradient(circle at 30% 30%, var(--brand-blue), transparent 70%);
     }
 
-    main { max-width: 720px; margin: 0 auto; }
+    main { max-inline-size: 720px; margin-inline: auto; }
 
     .brand {
       display: inline-flex; align-items: center; gap: 10px; margin-bottom: 40px;
@@ -83,7 +83,7 @@
       margin: 48px 0 12px; scroll-margin-top: 24px;
     }
     p, ul { margin-bottom: 14px; }
-    ul { padding-left: 22px; }
+    ul { padding-inline-start: 22px; }
     li { margin-bottom: 6px; }
     a { color: var(--brand-bright); text-underline-offset: 3px; }
     a:hover { color: var(--text-bright); }
@@ -100,58 +100,81 @@
 
     ::selection { background: var(--brand-blue); color: #fff; }
   </style>
+  <link rel="alternate" hreflang="x-default" href="https://hasht.net/bots/" />
+  <link rel="alternate" hreflang="en" href="https://hasht.net/bots/?lang=en" />
+  <link rel="alternate" hreflang="de" href="https://hasht.net/bots/?lang=de" />
+  <link rel="alternate" hreflang="es" href="https://hasht.net/bots/?lang=es" />
+  <link rel="alternate" hreflang="fr" href="https://hasht.net/bots/?lang=fr" />
+  <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/bots/?lang=pt-BR" />
+  <link rel="alternate" hreflang="ja" href="https://hasht.net/bots/?lang=ja" />
+  <link rel="stylesheet" href="/assets/i18n.css" />
+  <script src="/assets/i18n.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
   <div class="mesh" aria-hidden="true"><span></span></div>
-  <main>
-    <a href="/" class="brand">
+  <header class="legal-header">
+    <a href="/" class="brand" data-i18n-html="bots.copy.hasht">
       <img src="/assets/logo-mark.png" alt="" width="39" height="34" />
       hasht
     </a>
-    <h1>Hashtbot</h1>
-    <p class="updated">Link previews and media for hasht · Updated December 30, 2026</p>
+    <div class="lang-switcher" hidden>
+      <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+      <select id="site-language"></select>
+    </div>
+    <p id="language-status" class="sr-only" aria-live="polite"></p>
+  </header>
+  <div class="i18n-beta-banner" hidden>
+    <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+    <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+  </div>
+  <main id="main-content" tabindex="-1">
+    <h1 data-i18n="common.hashtbot">Hashtbot</h1>
+    <p class="updated" data-i18n="bots.copy.linkPreviewsAndMediaForHasht">Link previews and media for hasht · Updated December 30, 2026</p>
 
     <div class="summary">
-      <h2>Why you may see a request</h2>
-      <p>Hashtbot fetches pages and media for links shared in hasht chats. It reads page metadata to
+      <h2 data-i18n="bots.copy.whyYouMaySeeARequest">Why you may see a request</h2>
+      <p data-i18n="bots.copy.hashtbotFetchesPagesAndMediaFor">Hashtbot fetches pages and media for links shared in hasht chats. It reads page metadata to
       build previews and proxies images and videos so viewers do not have to connect directly to
       the linked website for those previews.</p>
     </div>
 
-    <h2>Identity</h2>
-    <p>The embed preview fetcher identifies itself with this HTTP user agent:</p>
-    <p><code>Hashtbot/1.0 (+https://hasht.net/bots)</code></p>
-    <p>The bot name is <code>Hashtbot</code>. Older versions may use a different user agent.</p>
+    <h2 data-i18n="bots.copy.identity">Identity</h2>
+    <p data-i18n="bots.copy.theEmbedPreviewFetcherIdentifiesItself">The embed preview fetcher identifies itself with this HTTP user agent:</p>
+    <p><code data-i18n="bots.copy.hashtbot10HttpsHashtNet">Hashtbot/1.0 (+https://hasht.net/bots)</code></p>
+    <p data-i18n-html="bots.copy.theBotNameIsHashtbotOlder">The bot name is <code>Hashtbot</code>. Older versions may use a different user agent.</p>
 
-    <h2>What it fetches</h2>
+    <h2 data-i18n="bots.copy.whatItFetches">What it fetches</h2>
     <ul>
-      <li>Pages linked in chats, including redirects, to read titles, descriptions, and preview metadata.</li>
-      <li>Associated metadata endpoints used to build previews.</li>
-      <li>Image headers to determine dimensions, and images or videos displayed through the media proxy.
+      <li data-i18n="bots.copy.pagesLinkedInChatsIncludingRedirects">Pages linked in chats, including redirects, to read titles, descriptions, and preview metadata.</li>
+      <li data-i18n="bots.copy.associatedMetadataEndpointsUsedToBuild">Associated metadata endpoints used to build previews.</li>
+      <li data-i18n="bots.copy.imageHeadersToDetermineDimensionsAnd">Image headers to determine dimensions, and images or videos displayed through the media proxy.
       Video playback may make range requests.</li>
     </ul>
-    <p>Requests support previews and media shown in chats, including when people view shared links
+    <p data-i18n="bots.copy.requestsSupportPreviewsAndMediaShown">Requests support previews and media shown in chats, including when people view shared links
     again. This fetcher does not crawl links recursively or build a web search index. It is separate
     from hasht's AI-agent web fetching.</p>
-    <p>Preview results are cached to reduce repeated fetching. Requests come from the chat server,
+    <p data-i18n="bots.copy.previewResultsAreCachedToReduce">Preview results are cached to reduce repeated fetching. Requests come from the chat server,
     rather than forwarding the viewer's IP address to the destination website.</p>
 
-    <h2>Who operates it</h2>
-    <p>Hasht LLC operates Hasht Cloud. Self-hosting isn't available yet; when it becomes available,
+    <h2 data-i18n="bots.copy.whoOperatesIt">Who operates it</h2>
+    <p data-i18n="bots.copy.hashtLlcOperatesHashtCloudSelf">Hasht LLC operates Hasht Cloud. Self-hosting isn't available yet; when it becomes available,
     we'll update this page to explain how self-hosted servers identify themselves.</p>
-    <p>A user-agent string alone does not prove that a request came from Hasht LLC, since any
+    <p data-i18n="bots.copy.aUserAgentStringAloneDoes">A user-agent string alone does not prove that a request came from Hasht LLC, since any
     client can send the same header. This page does not assert verified-bot status with any
     provider. We do not currently publish an outbound IP list or signing-key directory here.</p>
 
-    <h2>For website operators</h2>
-    <p>If you need help identifying requests, reporting abuse, or requesting a change to access
+    <h2 data-i18n="bots.copy.forWebsiteOperators">For website operators</h2>
+    <p data-i18n-html="bots.copy.ifYouNeedHelpIdentifyingRequests">If you need help identifying requests, reporting abuse, or requesting a change to access
     from our operated service, email <a href="mailto:abuse@hasht.net">abuse@hasht.net</a>.
     Include the request time and time zone, source IP address, requested URL, and user agent if
     available. Please remove sensitive URL parameters before sending.</p>
 
-    <footer>
-      © 2026 Hasht LLC · <a href="/">Home</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
-    </footer>
   </main>
+
+  <footer class="legal-footer">
+    <span data-i18n="common.copyright">© 2026 Hasht LLC.</span>
+    <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav"><a href="/" data-i18n="common.home">Home</a> · <a href="/privacy/" data-i18n="common.privacy">Privacy</a> · <a href="/terms/" data-i18n="common.terms">Terms</a></nav>
+  </footer>
 </body>
 </html>

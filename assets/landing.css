@@ -26,14 +26,14 @@ a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 .nav .wrap { display: flex; align-items: center; height: 60px; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.3rem; color: var(--text-bright); text-decoration: none; }
 .brand img { width: 39px; height: 34px; }
-.nav-links { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.nav-links { display: flex; align-items: center; gap: 4px; margin-inline-start: auto; }
 .nav-links a:not(.btn) { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 8px 12px; border-radius: 6px; }
 .nav-links a:not(.btn):hover, .nav-links a[aria-current] { color: var(--text-bright); background: var(--bg-hover); }
-.nav-links .btn { margin-left: 8px; }
+.nav-links .btn { margin-inline-start: 8px; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.92rem; padding: 10px 18px; border-radius: 10px; text-decoration: none; border: 1px solid transparent; }
 .btn-primary { background: var(--brand-gradient); color: #fff; }
-.btn-primary:hover { filter: brightness(1.12); }
+.btn-primary:hover { filter: brightness(1.04); }
 .btn-ghost { background: var(--bg-input); border-color: var(--border-strong); }
 .btn-ghost:hover { color: var(--text-bright); border-color: var(--brand-text); }
 
@@ -51,16 +51,16 @@ h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.15; letter-spacing:
 .card { background: var(--bg-primary); border: 1px solid var(--border); border-radius: 16px; padding: 26px; }
 .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
 .card p, .card li { color: var(--text-muted); }
-.card ul { padding-left: 20px; display: grid; gap: 8px; }
+.card ul { padding-inline-start: 20px; display: grid; gap: 8px; }
 .card a, .note a { color: var(--brand-text); text-underline-offset: 3px; }
 .note { background: var(--bg-primary); border: 1px solid var(--border-strong); border-radius: 16px; padding: 26px; }
-.note ul { padding-left: 20px; display: grid; gap: 8px; }
+.note ul { padding-inline-start: 20px; display: grid; gap: 8px; }
 
 .cta { margin-top: 88px; text-align: center; background: var(--bg-primary); border: 1px solid var(--border); border-radius: 24px; padding: 56px 24px; }
 .cta p { color: var(--text-muted); margin-bottom: 24px; }
 footer { margin-top: 72px; border-top: 1px solid var(--border); padding: 32px 0 40px; }
 footer .wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-footer nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
+footer nav { display: flex; gap: 20px; flex-wrap: wrap; margin-inline-start: auto; }
 footer nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
 footer small { color: var(--text-muted); font-size: 0.85rem; width: 100%; }
 
@@ -72,5 +72,5 @@ footer small { color: var(--text-muted); font-size: 0.85rem; width: 100%; }
   header.intro { padding-top: 48px; }
   section { padding-top: 56px; }
   .card, .note { padding: 22px; }
-  footer nav { margin-left: 0; }
+  footer nav { margin-inline-start: 0; }
 }

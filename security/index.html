@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="security" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hasht Security: Passkeys, Disappearing Messages &amp; Privacy</title>
+    <title data-i18n="security.meta.title">Hasht Security: Passkeys, Disappearing Messages &amp; Privacy</title>
     <link
       rel="preload"
       href="/assets/fonts/manrope-latin.woff2"
@@ -17,6 +17,7 @@
     <meta
       name="description"
       content="How Hasht protects chat: passkeys, email sign-in codes, session control, disappearing messages, relayed calls, and clear limits."
+      data-i18n-attr="content:security.meta.description"
     />
     <meta name="theme-color" content="#131417" />
     <link rel="canonical" href="https://hasht.net/security/" />
@@ -27,10 +28,12 @@
     <meta
       property="og:title"
       content="Hasht Security: Passkeys, Disappearing Messages &amp; Privacy"
+      data-i18n-attr="content:security.meta.ogTitle"
     />
     <meta
       property="og:description"
       content="How Hasht protects chat: passkeys, email sign-in codes, session control, disappearing messages, relayed calls, and clear limits."
+      data-i18n-attr="content:security.meta.ogDescription"
     />
     <meta property="og:image" content="https://hasht.net/assets/security-card.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -39,20 +42,24 @@
     <meta
       property="og:image:alt"
       content="Hasht security: passkeys, disappearing messages and relayed calls."
+      data-i18n-attr="content:security.meta.ogImageAlt"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="Hasht Security: Passkeys, Disappearing Messages &amp; Privacy"
+      data-i18n-attr="content:security.meta.ogTitle"
     />
     <meta
       name="twitter:description"
       content="How Hasht protects chat: passkeys, email sign-in codes, session control, disappearing messages, relayed calls, and clear limits."
+      data-i18n-attr="content:security.meta.ogDescription"
     />
     <meta name="twitter:image" content="https://hasht.net/assets/security-card.jpg" />
     <meta
       name="twitter:image:alt"
       content="Hasht security: passkeys, disappearing messages and relayed calls."
+      data-i18n-attr="content:security.meta.ogImageAlt"
     />
     <script type="application/ld+json">
       {
@@ -107,33 +114,56 @@
       sizes="180x180"
       href="/assets/apple-touch-icon.png"
     />
+    <link rel="alternate" hreflang="x-default" href="https://hasht.net/security/" />
+    <link rel="alternate" hreflang="en" href="https://hasht.net/security/?lang=en" />
+    <link rel="alternate" hreflang="de" href="https://hasht.net/security/?lang=de" />
+    <link rel="alternate" hreflang="es" href="https://hasht.net/security/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://hasht.net/security/?lang=fr" />
+    <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/security/?lang=pt-BR" />
+    <link rel="alternate" hreflang="ja" href="https://hasht.net/security/?lang=ja" />
+    <link rel="stylesheet" href="/assets/i18n.css" />
+    <script src="/assets/i18n.js" defer></script>
   </head>
   <body>
-    <nav class="nav" aria-label="Main">
-      <div class="wrap">
-        <a href="/" class="brand"
-          ><img
-            src="/assets/logo-mark.png"
-            alt=""
-            width="39"
-            height="34"
-          />hasht</a
-        >
-        <div class="nav-links">
-          <a href="/#features">Features</a>
-          <a href="/security/" aria-current="page">Security</a>
-          <a href="/agents/">Agents &amp; bots</a>
-          <a href="/download/">Download</a>
-          <a href="https://chat.hasht.net" class="btn btn-primary">Log in</a>
+    <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main" data-i18n-attr="aria-label:common.mainNav">
+        <div class="wrap">
+          <a href="/" class="brand"
+            data-i18n-html="security.copy.hasht" ><img
+              src="/assets/logo-mark.png"
+              alt=""
+              width="39"
+              height="34"
+            />hasht</a
+          >
+          <div class="nav-links">
+            <a href="/#features" data-i18n="common.features">Features</a>
+            <a href="/security/" aria-current="page" data-i18n="common.security">Security</a>
+            <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+            <a href="/download/" data-i18n="common.download">Download</a>
+            <a href="https://chat.hasht.net" class="btn btn-primary" data-i18n="common.logIn">Log in</a>
+          </div>
+          <div class="lang-switcher" hidden>
+            <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+            <select id="site-language"></select>
+          </div>
+          <p id="language-status" class="sr-only" aria-live="polite"></p>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </header>
+    <div class="i18n-beta-banner" hidden>
+      <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+      <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+    </div>
+
+    <main id="main-content" tabindex="-1">
 
     <header class="intro">
       <div class="wrap">
-        <span class="kicker">Security</span>
-        <h1>Privacy and security, in plain terms</h1>
-        <p class="lede">
+        <span class="kicker" data-i18n="common.security">Security</span>
+        <h1 data-i18n="security.copy.privacyAndSecurityInPlainTerms">Privacy and security, in plain terms</h1>
+        <p class="lede" data-i18n="security.copy.whatProtectsYourAccountAndConversations">
           What protects your account and conversations on Hasht, and where the
           limits are.
         </p>
@@ -141,35 +171,34 @@
           <a
             href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
             class="btn btn-primary"
-            >Join the open beta</a
+            data-i18n="common.joinBeta" >Join the open beta</a
           >
-          <a href="https://chat.hasht.net" class="btn btn-ghost">Log in</a>
+          <a href="https://chat.hasht.net" class="btn btn-ghost" data-i18n="common.logIn">Log in</a>
         </div>
       </div>
     </header>
 
-    <main>
       <div class="wrap">
         <section id="sign-in" aria-labelledby="sign-in-heading">
-          <h2 id="sign-in-heading">Sign-in and sessions</h2>
-          <p class="section-intro">
+          <h2 id="sign-in-heading" data-i18n="security.copy.signInAndSessions">Sign-in and sessions</h2>
+          <p class="section-intro" data-i18n="security.copy.protectTheAccountAndSeeWhere">
             Protect the account, and see where it’s signed in.
           </p>
           <div class="cards">
             <article class="card">
-              <h3>Passkeys</h3>
-              <p>Sign up and sign in with a passkey instead of a password.</p>
+              <h3 data-i18n="security.copy.passkeys">Passkeys</h3>
+              <p data-i18n="security.copy.signUpAndSignInWith">Sign up and sign in with a passkey instead of a password.</p>
             </article>
             <article class="card">
-              <h3>Email sign-in codes</h3>
-              <p>
+              <h3 data-i18n="security.copy.emailSignInCodes">Email sign-in codes</h3>
+              <p data-i18n="security.copy.turnOnAOneTimeEmail">
                 Turn on a one-time email code as a second step for password
                 sign-in.
               </p>
             </article>
             <article class="card">
-              <h3>Session control</h3>
-              <p>
+              <h3 data-i18n="security.copy.sessionControl">Session control</h3>
+              <p data-i18n="security.copy.reviewYourSignedInDevicesAnd">
                 Review your signed-in devices and sign out one or all of them.
                 Passwords are stored only as salted Argon2 hashes.
               </p>
@@ -180,30 +209,30 @@
           id="disappearing-messages"
           aria-labelledby="disappearing-messages-heading"
         >
-          <h2 id="disappearing-messages-heading">Disappearing messages</h2>
-          <p class="section-intro">
+          <h2 id="disappearing-messages-heading" data-i18n="security.copy.disappearingMessages">Disappearing messages</h2>
+          <p class="section-intro" data-i18n="security.copy.chooseARetentionSettingForEach">
             Choose a retention setting for each message, channel or DM.
           </p>
           <div class="cards">
             <article class="card">
-              <h3>Timed retention</h3>
-              <p>
+              <h3 data-i18n="security.copy.timedRetention">Timed retention</h3>
+              <p data-i18n="security.copy.keepHistoryForAnywhereFrom1">
                 Keep history for anywhere from 1 second to 100 years. Older
                 messages disappear from history, search and pins. In a DM, any
                 participant can change the setting for everyone.
               </p>
             </article>
             <article class="card">
-              <h3>Live-only mode</h3>
-              <p>
+              <h3 data-i18n="security.copy.liveOnlyMode">Live-only mode</h3>
+              <p data-i18n="security.copy.messagesAreDeliveredWithoutBeingKept">
                 Messages are delivered without being kept as chat history. In a
                 DM, a message for someone who is offline waits up to 30 days to
                 be delivered.
               </p>
             </article>
             <article class="card">
-              <h3>Disappearing messages</h3>
-              <p>
+              <h3 data-i18n="security.copy.disappearingMessages">Disappearing messages</h3>
+              <p data-i18n="security.copy.messagesAndAttachmentsCanBeSent">
                 Messages and attachments can be sent individually with a timed
                 expiration, or as view-once messages.
               </p>
@@ -211,45 +240,45 @@
           </div>
         </section>
         <section id="privacy" aria-labelledby="privacy-heading">
-          <h2 id="privacy-heading">Privacy in everyday use</h2>
+          <h2 id="privacy-heading" data-i18n="security.copy.privacyInEverydayUse">Privacy in everyday use</h2>
           <div class="cards">
             <article class="card">
-              <h3>Calls hide your IP from other participants</h3>
-              <p>
+              <h3 data-i18n="security.copy.callsHideYourIpFromOther">Calls hide your IP from other participants</h3>
+              <p data-i18n="security.copy.onHashtCloudVoiceAndVideo">
                 On Hasht Cloud, voice and video go through our relay. Call media
                 is encrypted in transit with DTLS-SRTP, and we don’t record
                 calls.
               </p>
             </article>
             <article class="card">
-              <h3>Cleaner photo uploads</h3>
-              <p>
+              <h3 data-i18n="security.copy.cleanerPhotoUploads">Cleaner photo uploads</h3>
+              <p data-i18n="security.copy.locationAndCameraMetadataIsRemoved">
                 Location and camera metadata is removed from JPEG, PNG and WebP
                 uploads by default. Other file types are uploaded as they are.
               </p>
             </article>
             <article class="card">
-              <h3>Private link previews</h3>
-              <p>
+              <h3 data-i18n="security.copy.privateLinkPreviews">Private link previews</h3>
+              <p data-i18n="security.copy.yourIpAddressIsProtectedAnd">
                 Your IP address is protected and link previews are viewed
                 anonymously on Hasht Cloud. You can also turn off link previews
                 entirely.
               </p>
             </article>
             <article class="card">
-              <h3>Lock screen privacy</h3>
-              <p>Choose to hide message content in push notifications.</p>
+              <h3 data-i18n="security.copy.lockScreenPrivacy">Lock screen privacy</h3>
+              <p data-i18n="security.copy.chooseToHideMessageContentIn">Choose to hide message content in push notifications.</p>
             </article>
             <article class="card">
-              <h3>Who can reach you</h3>
-              <p>
+              <h3 data-i18n="security.copy.whoCanReachYou">Who can reach you</h3>
+              <p data-i18n="security.copy.chooseWhoCanSendYouDirect">
                 Choose who can send you direct messages, and block people you
                 don’t want to hear from.
               </p>
             </article>
             <article class="card">
-              <h3>Server moderation</h3>
-              <p>
+              <h3 data-i18n="security.copy.serverModeration">Server moderation</h3>
+              <p data-i18n="security.copy.rolesAndChannelPermissionsMessageReports">
                 Roles and channel permissions, message reports, and an audit log
                 of administrative actions.
               </p>
@@ -258,8 +287,8 @@
         </section>
 
         <div class="cta">
-          <h2>Keep chat on your terms.</h2>
-          <p>
+          <h2 data-i18n="security.copy.keepChatOnYourTerms">Keep chat on your terms.</h2>
+          <p data-i18n="security.copy.hashtCloudIsInOpenBeta">
             Hasht Cloud is in open beta with limited seats. Self-hosting isn’t
             available yet but is coming soon.
           </p>
@@ -267,9 +296,9 @@
             <a
               href="https://chat.hasht.net/invite/SMVUGVNEAQPY"
               class="btn btn-primary"
-              >Join the open beta</a
+              data-i18n="common.joinBeta" >Join the open beta</a
             >
-            <a href="/agents/" class="btn btn-ghost">Explore agents and bots</a>
+            <a href="/agents/" class="btn btn-ghost" data-i18n="security.copy.exploreAgentsAndBots">Explore agents and bots</a>
           </div>
         </div>
       </div>
@@ -278,24 +307,24 @@
     <footer>
       <div class="wrap">
         <a href="/" class="brand"
-          ><img
+          data-i18n-html="security.copy.hasht" ><img
             src="/assets/logo-mark.png"
             alt=""
             width="39"
             height="34"
           />hasht</a
         >
-        <nav aria-label="Footer">
-          <a href="https://chat.hasht.net">Log in</a>
-          <a href="/download/">Download</a>
-          <a href="/security/">Security</a>
-          <a href="/agents/">Agents &amp; bots</a>
-          <a href="/support/">Support</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="/bots/">Hashtbot</a>
+        <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav">
+          <a href="https://chat.hasht.net" data-i18n="common.logIn">Log in</a>
+          <a href="/download/" data-i18n="common.download">Download</a>
+          <a href="/security/" aria-current="page" data-i18n="common.security">Security</a>
+          <a href="/agents/" data-i18n="common.agents">Agents &amp; bots</a>
+          <a href="/support/" data-i18n="common.support">Support</a>
+          <a href="/privacy/" data-i18n="common.privacy">Privacy</a>
+          <a href="/terms/" data-i18n="common.terms">Terms</a>
+          <a href="/bots/" data-i18n="common.hashtbot">Hashtbot</a>
         </nav>
-        <small>© 2026 Hasht LLC.</small>
+        <small data-i18n="common.copyright">© 2026 Hasht LLC.</small>
       </div>
     </footer>
   </body>

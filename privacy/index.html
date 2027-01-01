@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-page="privacy" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — hasht</title>
+  <title data-i18n="privacy.meta.title">Privacy Policy — hasht</title>
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <script src="/assets/analytics.js" defer></script>
-  <meta name="description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." />
+  <meta name="description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." data-i18n-attr="content:privacy.meta.description" />
   <link rel="canonical" href="https://hasht.net/privacy/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hasht.net/privacy/" />
   <meta property="og:site_name" content="Hasht" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Privacy Policy — hasht" />
-  <meta property="og:description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." />
+  <meta property="og:title" content="Privacy Policy — hasht" data-i18n-attr="content:privacy.meta.ogTitle" />
+  <meta property="og:description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." data-i18n-attr="content:privacy.meta.ogDescription" />
   <meta property="og:image" content="https://hasht.net/assets/social-card.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta property="og:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:privacy.meta.ogImageAlt" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Privacy Policy — hasht" />
-  <meta name="twitter:description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." />
+  <meta name="twitter:title" content="Privacy Policy — hasht" data-i18n-attr="content:privacy.meta.ogTitle" />
+  <meta name="twitter:description" content="How hasht handles your data across Hasht Cloud, the hasht mobile and desktop apps, and hasht.net." data-i18n-attr="content:privacy.meta.ogDescription" />
   <meta name="twitter:image" content="https://hasht.net/assets/social-card.jpg" />
-  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." />
+  <meta name="twitter:image:alt" content="Hasht: Chat that stays yours. Customizable chat. Privacy by design. A real app screenshot shows a purple theme and message bubbles." data-i18n-attr="content:privacy.meta.ogImageAlt" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
@@ -61,7 +61,7 @@
       background: radial-gradient(circle at 30% 30%, var(--brand-blue), transparent 70%);
     }
 
-    main { max-width: 720px; margin: 0 auto; }
+    main { max-inline-size: 720px; margin-inline: auto; }
 
     .brand {
       display: inline-flex; align-items: center; gap: 10px; margin-bottom: 40px;
@@ -84,7 +84,7 @@
     }
     h3 { color: var(--text-bright); font-size: 1rem; font-weight: 700; margin: 24px 0 6px; }
     p, ul { margin-bottom: 14px; }
-    ul { padding-left: 22px; }
+    ul { padding-inline-start: 22px; }
     li { margin-bottom: 6px; }
     strong { color: var(--text-bright); font-weight: 700; }
     a { color: var(--brand-bright); text-underline-offset: 3px; }
@@ -97,101 +97,122 @@
     .summary h2 { margin-top: 0; font-size: 1.15rem; }
     .summary ul { margin-bottom: 0; }
 
-    .toc { columns: 2; column-gap: 32px; padding-left: 20px; font-size: 0.95rem; }
+    .toc { columns: 2; column-gap: 32px; padding-inline-start: 20px; font-size: 0.95rem; }
     @media (max-width: 560px) { .toc { columns: 1; } }
 
     .table-wrap { overflow-x: auto; margin-bottom: 14px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
-    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
     th { color: var(--text-bright); font-weight: 700; }
 
     footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; }
 
     ::selection { background: var(--brand-blue); color: #fff; }
   </style>
+  <link rel="alternate" hreflang="x-default" href="https://hasht.net/privacy/" />
+  <link rel="alternate" hreflang="en" href="https://hasht.net/privacy/?lang=en" />
+  <link rel="alternate" hreflang="de" href="https://hasht.net/privacy/?lang=de" />
+  <link rel="alternate" hreflang="es" href="https://hasht.net/privacy/?lang=es" />
+  <link rel="alternate" hreflang="fr" href="https://hasht.net/privacy/?lang=fr" />
+  <link rel="alternate" hreflang="pt-BR" href="https://hasht.net/privacy/?lang=pt-BR" />
+  <link rel="alternate" hreflang="ja" href="https://hasht.net/privacy/?lang=ja" />
+  <link rel="stylesheet" href="/assets/i18n.css" />
+  <script src="/assets/i18n.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
   <div class="mesh" aria-hidden="true"><span></span></div>
 
-  <main>
-    <a href="/" class="brand">
+  <header class="legal-header">
+    <a href="/" class="brand" data-i18n-html="privacy.copy.hasht">
       <img src="/assets/logo-mark.png" alt="" width="39" height="34" />
       hasht
     </a>
+    <div class="lang-switcher" hidden>
+      <label class="sr-only" for="site-language" data-i18n="common.languageLabel">Website language</label>
+      <select id="site-language"></select>
+    </div>
+    <p id="language-status" class="sr-only" aria-live="polite"></p>
+  </header>
+  <div class="i18n-beta-banner" hidden>
+    <span data-i18n="common.betaNotice">Translations are in beta and were generated with AI. English is the original language.</span>
+    <button type="button" data-i18n="common.switchToEnglish">Switch to English</button>
+  </div>
+  <main id="main-content" tabindex="-1">
 
-    <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 30, 2026</p>
+    <h1 data-i18n="privacy.copy.privacyPolicy">Privacy Policy</h1>
+    <p class="updated" data-i18n="privacy.copy.effectiveDecember302026">Effective December 30, 2026</p>
 
     <div class="summary">
-      <h2>The short version</h2>
+      <h2 data-i18n="privacy.copy.theShortVersion">The short version</h2>
       <ul>
-        <li>We don't sell your data, share it for advertising, or train AI models on your messages.</li>
-        <li>Hasht Cloud stores the <a href="#messages-and-files">messages and files you send</a> so we can deliver them and you can see your chat history.</li>
-        <li>We <a href="#calls">don't record voice or video calls</a>. We keep a record of who joined and when the call started and ended.</li>
-        <li>The hasht apps contain no ads, ad SDKs or third-party analytics.</li>
-        <li>We ask for your birthday to check you're old enough to use hasht. It stays hidden from other people unless you choose to show it.</li>
-        <li>You can export or delete your data, and delete your account, at any time.</li>
+        <li data-i18n="privacy.copy.weDonTSellYourData">We don't sell your data, share it for advertising, or train AI models on your messages.</li>
+        <li data-i18n-html="privacy.copy.hashtCloudStoresTheMessagesAnd">Hasht Cloud stores the <a href="#messages-and-files">messages and files you send</a> so we can deliver them and you can see your chat history.</li>
+        <li data-i18n-html="privacy.copy.weDonTRecordVoiceOr">We <a href="#calls">don't record voice or video calls</a>. We keep a record of who joined and when the call started and ended.</li>
+        <li data-i18n="privacy.copy.theHashtAppsContainNoAds">The hasht apps contain no ads, ad SDKs or third-party analytics.</li>
+        <li data-i18n="privacy.copy.weAskForYourBirthdayTo">We ask for your birthday to check you're old enough to use hasht. It stays hidden from other people unless you choose to show it.</li>
+        <li data-i18n="privacy.copy.youCanExportOrDeleteYour">You can export or delete your data, and delete your account, at any time.</li>
       </ul>
     </div>
 
-    <h2 id="contents">Contents</h2>
+    <h2 id="contents" data-i18n="privacy.copy.contents">Contents</h2>
     <ol class="toc">
-      <li><a href="#scope">Who we are and what this covers</a></li>
-      <li><a href="#self-hosted">Self-hosting</a></li>
-      <li><a href="#collect">Information we collect</a></li>
-      <li><a href="#calls">Voice and video calls</a></li>
-      <li><a href="#permissions">Device permissions</a></li>
-      <li><a href="#use">How we use information</a></li>
-      <li><a href="#share">How we share information</a></li>
-      <li><a href="#retention">How long we keep it</a></li>
-      <li><a href="#security">Security</a></li>
-      <li><a href="#rights">Your choices and rights</a></li>
-      <li><a href="#delete-account">Deleting your account</a></li>
-      <li><a href="#children">Children and age checks</a></li>
-      <li><a href="#transfers">International transfers</a></li>
-      <li><a href="#changes">Changes to this policy</a></li>
-      <li><a href="#contact">Contact us</a></li>
+      <li><a href="#scope" data-i18n="privacy.copy.whoWeAreAndWhatThis">Who we are and what this covers</a></li>
+      <li><a href="#self-hosted" data-i18n="common.selfHosting">Self-hosting</a></li>
+      <li><a href="#collect" data-i18n="privacy.copy.informationWeCollect">Information we collect</a></li>
+      <li><a href="#calls" data-i18n="privacy.copy.voiceAndVideoCalls">Voice and video calls</a></li>
+      <li><a href="#permissions" data-i18n="privacy.copy.devicePermissions">Device permissions</a></li>
+      <li><a href="#use" data-i18n="privacy.copy.howWeUseInformation">How we use information</a></li>
+      <li><a href="#share" data-i18n="privacy.copy.howWeShareInformation">How we share information</a></li>
+      <li><a href="#retention" data-i18n="privacy.copy.howLongWeKeepIt">How long we keep it</a></li>
+      <li><a href="#security" data-i18n="common.security">Security</a></li>
+      <li><a href="#rights" data-i18n="privacy.copy.yourChoicesAndRights">Your choices and rights</a></li>
+      <li><a href="#delete-account" data-i18n="privacy.copy.deletingYourAccount">Deleting your account</a></li>
+      <li><a href="#children" data-i18n="privacy.copy.childrenAndAgeChecks">Children and age checks</a></li>
+      <li><a href="#transfers" data-i18n="privacy.copy.internationalTransfers">International transfers</a></li>
+      <li><a href="#changes" data-i18n="privacy.copy.changesToThisPolicy">Changes to this policy</a></li>
+      <li><a href="#contact" data-i18n="privacy.copy.contactUs">Contact us</a></li>
     </ol>
 
-    <h2 id="scope">1. Who we are and what this covers</h2>
-    <p>
+    <h2 id="scope" data-i18n="privacy.copy.1WhoWeAreAndWhat">1. Who we are and what this covers</h2>
+    <p data-i18n="privacy.copy.hashtLlcATexasLimitedLiability">
       Hasht LLC, a Texas limited liability company ("Hasht LLC", "we", "us"), builds the hasht chat software with messaging, file sharing,
       voice calls and video calls. This policy explains how we handle personal information when you use:
     </p>
     <ul>
-      <li><strong>Hasht Cloud</strong> — our hosted chat service at <a href="https://chat.hasht.net">chat.hasht.net</a> and hosted plans we run for teams and communities;</li>
-      <li><strong>hasht for iOS and Android</strong> (the "hasht-app" mobile apps);</li>
-      <li><strong>hasht for macOS, Windows and Linux</strong> (the "hasht-desktop" apps); and</li>
-      <li>our website at <a href="https://hasht.net">hasht.net</a>.</li>
+      <li data-i18n-html="privacy.copy.hashtCloudOurHostedChatService"><strong>Hasht Cloud</strong> — our hosted chat service at <a href="https://chat.hasht.net">chat.hasht.net</a> and hosted plans we run for teams and communities;</li>
+      <li data-i18n-html="privacy.copy.hashtForIosAndAndroidThe"><strong>hasht for iOS and Android</strong> (the "hasht-app" mobile apps);</li>
+      <li data-i18n-html="privacy.copy.hashtForMacosWindowsAndLinux"><strong>hasht for macOS, Windows and Linux</strong> (the "hasht-desktop" apps); and</li>
+      <li data-i18n-html="privacy.copy.ourWebsiteAtHashtNet">our website at <a href="https://hasht.net">hasht.net</a>.</li>
     </ul>
-    <p>
+    <p data-i18n="privacy.copy.forHashtCloudHashtLlcIs">
       For Hasht Cloud, Hasht LLC is the controller of the personal information described here. Where we
       run a hosted server on behalf of an organization (for example, a company's workspace), that
       organization decides who can join and may set its own
       policies; we process the workspace's content on its behalf.
     </p>
 
-    <h2 id="self-hosted">2. Self-hosting</h2>
-    <p>
+    <h2 id="self-hosted" data-i18n="privacy.copy.2SelfHosting">2. Self-hosting</h2>
+    <p data-i18n="privacy.copy.youCanTSelfHostHasht">
       You can’t self-host hasht yet. We’ll update this policy to explain who handles your data when
       self-hosting becomes available.
     </p>
-    <p>
+    <p data-i18n="privacy.copy.theAppsStoreYourListOf">
       The apps store your list of servers and your preferences on your device. The desktop app checks
       our public GitHub releases for new versions. This request goes to GitHub and includes your IP
       address and app version; it contains no account information.
     </p>
 
-    <h2 id="collect">3. Information we collect</h2>
+    <h2 id="collect" data-i18n="privacy.copy.3InformationWeCollect">3. Information we collect</h2>
 
-    <h3>Account information</h3>
-    <p>
+    <h3 data-i18n="privacy.copy.accountInformation">Account information</h3>
+    <p data-i18n="privacy.copy.toCreateAHashtCloudAccount">
       To create a Hasht Cloud account, you provide a username, email address, birthday and
       password. We store a salted hash of your password rather than the password itself. You can also
       add a display name, profile picture, banner, bio, status and other profile details. Profile
       information is visible to other people on the servers and in the channels you join.
     </p>
-    <p>
+    <p data-i18n-html="privacy.copy.yourEmailAddressIsNeverShown">
       Your email address is never shown to other users. Your birthday is hidden from other users by
       default; you can choose to show the month and day, or the full date, on your profile, and change
       that at any time in settings. Accounts created before we asked for an email address or birthday
@@ -199,38 +220,38 @@
       for how we use your birthday.
     </p>
 
-    <h3 id="messages-and-files">Messages, files and chat history</h3>
-    <p>
+    <h3 id="messages-and-files" data-i18n="privacy.copy.messagesFilesAndChatHistory">Messages, files and chat history</h3>
+    <p data-i18n="privacy.copy.hashtCloudStoresMessagesReactionsEdits">
       Hasht Cloud stores messages, reactions, edits and attachments, including images and voice
       messages. This lets us deliver what you send and show your chat history. We also keep a record of
       the channels, servers and direct conversations you create or join. Each uploaded file is stored
       with its name, size, type and upload time. The people you share content with can see it.
     </p>
 
-    <h3>Memberships, permissions and blocked users</h3>
-    <p>
+    <h3 data-i18n="privacy.copy.membershipsPermissionsAndBlockedUsers">Memberships, permissions and blocked users</h3>
+    <p data-i18n="privacy.copy.hashtCloudRecordsYourServerAnd">
       Hasht Cloud records your server and channel memberships, who you have direct conversations with,
       your roles and permissions, and who you've blocked. The apps don't access or upload your phone's
       contacts.
     </p>
 
-    <h3>Billing information</h3>
-    <p>
+    <h3 data-i18n="privacy.copy.billingInformation">Billing information</h3>
+    <p data-i18n="privacy.copy.ifYouBuyAPaidPlan">
       If you buy a paid plan, payment is handled by our payment processor. We receive your billing
       name, email, billing address, plan and transaction history, and the last four digits and expiry of
       your card — never your full card number.
     </p>
 
-    <h3>Usage and technical information</h3>
-    <p>When you use Hasht Cloud our servers automatically record:</p>
+    <h3 data-i18n="privacy.copy.usageAndTechnicalInformation">Usage and technical information</h3>
+    <p data-i18n="privacy.copy.whenYouUseHashtCloudOur">When you use Hasht Cloud our servers automatically record:</p>
     <ul>
-      <li>IP address, approximate location derived from it (country/region), and connection times;</li>
-      <li>device type, operating system, app or browser version and language;</li>
-      <li>security and service logs, such as sign-ins, failed sign-in attempts, API requests and errors.</li>
+      <li data-i18n="privacy.copy.ipAddressApproximateLocationDerivedFrom">IP address, approximate location derived from it (country/region), and connection times;</li>
+      <li data-i18n="privacy.copy.deviceTypeOperatingSystemAppOr">device type, operating system, app or browser version and language;</li>
+      <li data-i18n="privacy.copy.securityAndServiceLogsSuchAs">security and service logs, such as sign-ins, failed sign-in attempts, API requests and errors.</li>
     </ul>
 
-    <h3 id="diagnostics">Diagnostics and crash reports</h3>
-    <p>
+    <h3 id="diagnostics" data-i18n="privacy.copy.diagnosticsAndCrashReports">Diagnostics and crash reports</h3>
+    <p data-i18n-html="privacy.copy.hashtCloudMaySendAnError">
       Hasht Cloud may send an error report to <a href="https://sentry.io/privacy/">Sentry</a> to help us
       diagnose bugs and performance problems. The report may include the error and stack trace, the
       page or feature in use, timing, your device and operating system, your app or browser version,
@@ -238,16 +259,16 @@
       We don't use these reports for advertising or profiling.
     </p>
 
-    <h3 id="push">Push notifications</h3>
-    <p>
+    <h3 id="push" data-i18n="privacy.copy.pushNotifications">Push notifications</h3>
+    <p data-i18n="privacy.copy.ifYouAllowNotificationsOnMobile">
       If you allow notifications on mobile, your device receives a push token from Apple (APNs) or
       Google (Firebase Cloud Messaging). We use that token to send alerts about new messages and calls
       to your device. We store the token with your account, and Apple or Google delivers the
       notification contents. When you sign out or turn notifications off, we unregister the token.
     </p>
 
-    <h3 id="website">Website</h3>
-    <p>
+    <h3 id="website" data-i18n="privacy.copy.website">Website</h3>
+    <p data-i18n-html="privacy.copy.hashtNetUsesGoogleAnalyticsTo">
       hasht.net uses Google Analytics to understand how visitors use the site, such as which pages are
       viewed and how people find us. Google Analytics sets cookies (named <code>_ga</code> and <code>_ga_</code> followed by an identifier;
       they last up to two years) and receives your IP address, browser
@@ -262,127 +283,127 @@
       your address so we can reply.
     </p>
 
-    <h2 id="calls">4. Voice and video calls</h2>
-    <p>
+    <h2 id="calls" data-i18n="privacy.copy.4VoiceAndVideoCalls">4. Voice and video calls</h2>
+    <p data-i18n="privacy.copy.callsUseWebrtcAudioAndVideo">
       Calls use WebRTC. Audio and video are encrypted in transit between participants using DTLS-SRTP.
       On Hasht Cloud, calls are routed through our TURN relay so participants never see each other's IP
       addresses; the relay forwards encrypted media and cannot listen to or watch it.
     </p>
-    <p>
+    <p data-i18n-html="privacy.copy.weDoNotRecordCallsWe">
       <strong>We do not record calls.</strong> We keep call metadata — who took part, when the call
       started and ended, and its duration — so we can show call history and diagnose connection issues.
     </p>
 
-    <h2 id="permissions">5. Device permissions</h2>
-    <p>The apps ask for permissions only when a feature needs them, and you can revoke them at any time in your device settings.</p>
+    <h2 id="permissions" data-i18n="privacy.copy.5DevicePermissions">5. Device permissions</h2>
+    <p data-i18n="privacy.copy.theAppsAskForPermissionsOnly">The apps ask for permissions only when a feature needs them, and you can revoke them at any time in your device settings.</p>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <thead><tr><th scope="col" data-i18n="privacy.copy.permission">Permission</th><th scope="col" data-i18n="privacy.copy.why">Why</th></tr></thead>
         <tbody>
-          <tr><td>Microphone</td><td>To speak in voice and video calls and record voice messages. On Android, a foreground notification is shown while a call keeps the microphone active in the background.</td></tr>
-          <tr><td>Camera</td><td>To turn on your video during a call, and to take photos to share if you choose to.</td></tr>
-          <tr><td>Notifications</td><td>To alert you to new messages, mentions and incoming calls.</td></tr>
-          <tr><td>Photos and files</td><td>Only the specific items you choose to attach or upload. The apps don't scan your library.</td></tr>
-          <tr><td>Screen sharing (desktop)</td><td>Only when you start sharing your screen or a window during a call.</td></tr>
+          <tr><td data-i18n="privacy.copy.microphone">Microphone</td><td data-i18n="privacy.copy.toSpeakInVoiceAndVideo">To speak in voice and video calls and record voice messages. On Android, a foreground notification is shown while a call keeps the microphone active in the background.</td></tr>
+          <tr><td data-i18n="privacy.copy.camera">Camera</td><td data-i18n="privacy.copy.toTurnOnYourVideoDuring">To turn on your video during a call, and to take photos to share if you choose to.</td></tr>
+          <tr><td data-i18n="privacy.copy.notifications">Notifications</td><td data-i18n="privacy.copy.toAlertYouToNewMessages">To alert you to new messages, mentions and incoming calls.</td></tr>
+          <tr><td data-i18n="privacy.copy.photosAndFiles">Photos and files</td><td data-i18n="privacy.copy.onlyTheSpecificItemsYouChoose">Only the specific items you choose to attach or upload. The apps don't scan your library.</td></tr>
+          <tr><td data-i18n="privacy.copy.screenSharingDesktop">Screen sharing (desktop)</td><td data-i18n="privacy.copy.onlyWhenYouStartSharingYour">Only when you start sharing your screen or a window during a call.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>We never use the microphone or camera outside a call or a recording you start, and we do not collect precise location.</p>
+    <p data-i18n="privacy.copy.weNeverUseTheMicrophoneOr">We never use the microphone or camera outside a call or a recording you start, and we do not collect precise location.</p>
 
-    <h2 id="use">6. How we use information</h2>
+    <h2 id="use" data-i18n="privacy.copy.6HowWeUseInformation">6. How we use information</h2>
     <ul>
-      <li><strong>To deliver what you send</strong> — sending messages and files, connecting calls, syncing your history across devices, and delivering notifications.</li>
-      <li><strong>To keep it safe</strong> — preventing spam, abuse and fraud, enforcing our terms, and responding to reports.</li>
-      <li><strong>To check your age</strong> — making sure everyone who creates or keeps an account meets the minimum age (see <a href="#children">Children and age checks</a>).</li>
-      <li><strong>To keep it working</strong> — diagnosing errors, monitoring performance and capacity, and fixing bugs.</li>
-      <li><strong>To communicate with you</strong> — account, security, billing and important service notices. We'll send product news only if you opt in, and you can opt out at any time.</li>
-      <li><strong>To meet legal obligations</strong> — tax and accounting records, and lawful requests.</li>
+      <li data-i18n-html="privacy.copy.toDeliverWhatYouSendSending"><strong>To deliver what you send</strong> — sending messages and files, connecting calls, syncing your history across devices, and delivering notifications.</li>
+      <li data-i18n-html="privacy.copy.toKeepItSafePreventingSpam"><strong>To keep it safe</strong> — preventing spam, abuse and fraud, enforcing our terms, and responding to reports.</li>
+      <li data-i18n-html="privacy.copy.toCheckYourAgeMakingSure"><strong>To check your age</strong> — making sure everyone who creates or keeps an account meets the minimum age (see <a href="#children">Children and age checks</a>).</li>
+      <li data-i18n-html="privacy.copy.toKeepItWorkingDiagnosingErrors"><strong>To keep it working</strong> — diagnosing errors, monitoring performance and capacity, and fixing bugs.</li>
+      <li data-i18n-html="privacy.copy.toCommunicateWithYouAccountSecurity"><strong>To communicate with you</strong> — account, security, billing and important service notices. We'll send product news only if you opt in, and you can opt out at any time.</li>
+      <li data-i18n-html="privacy.copy.toMeetLegalObligationsTaxAnd"><strong>To meet legal obligations</strong> — tax and accounting records, and lawful requests.</li>
     </ul>
-    <p>
+    <p data-i18n="privacy.copy.weDoNotUseYourContent">
       We do not use your content for advertising, sell or rent personal information, or use your
       messages, files or calls to train AI models — ours or anyone else's. Optional AI features, where
       offered, act only on the content you or your workspace choose to give them.
     </p>
-    <p>
+    <p data-i18n="privacy.copy.ifYouAreInTheEea">
       If you are in the EEA, UK or Switzerland, our legal bases are: performing our contract with you
       (providing the service), our legitimate interests (security, abuse prevention and diagnostics),
       your consent (such as push notifications and marketing emails, which you can withdraw), and legal
       obligations.
     </p>
 
-    <h2 id="share">7. How we share information</h2>
-    <p>We share personal information only in these cases:</p>
+    <h2 id="share"><span data-i18n="privacy.copy.7HowWeShareInformation">7. How we share information</span></h2>
+    <p data-i18n="privacy.copy.weSharePersonalInformationOnlyIn">We share personal information only in these cases:</p>
     <ul>
-      <li><strong>With the people you communicate with.</strong> Messages, files, profile details and call participation are shared with the members of the conversations, channels and servers you join.</li>
-      <li><strong>With service providers</strong> who process data for us under contract and only on our instructions:
+      <li data-i18n-html="privacy.copy.withThePeopleYouCommunicateWith"><strong>With the people you communicate with.</strong> Messages, files, profile details and call participation are shared with the members of the conversations, channels and servers you join.</li>
+      <li><span data-i18n-html="privacy.copy.withServiceProvidersWhoProcessData"><strong>With service providers</strong> who process data for us under contract and only on our instructions:</span>
         <ul>
-          <li>cloud hosting and storage providers, for running Hasht Cloud and storing messages and files;</li>
-          <li>Apple and Google, for push notifications;</li>
-          <li>Sentry (Functional Software, Inc.), for error and performance diagnostics;</li>
-          <li>Google (Google Analytics), for website analytics on hasht.net;</li>
-          <li>our payment processor, for paid plans;</li>
-          <li>our email provider, for account and service emails.</li>
+          <li data-i18n="privacy.copy.cloudHostingAndStorageProvidersFor">cloud hosting and storage providers, for running Hasht Cloud and storing messages and files;</li>
+          <li data-i18n="privacy.copy.appleAndGoogleForPushNotifications">Apple and Google, for push notifications;</li>
+          <li data-i18n="privacy.copy.sentryFunctionalSoftwareIncForError">Sentry (Functional Software, Inc.), for error and performance diagnostics;</li>
+          <li data-i18n="privacy.copy.googleGoogleAnalyticsForWebsiteAnalytics">Google (Google Analytics), for website analytics on hasht.net;</li>
+          <li data-i18n="privacy.copy.ourPaymentProcessorForPaidPlans">our payment processor, for paid plans;</li>
+          <li data-i18n="privacy.copy.ourEmailProviderForAccountAnd">our email provider, for account and service emails.</li>
         </ul>
       </li>
-      <li><strong>With your organization.</strong> If you use a workspace run by an organization, its administrators may be able to access, export or delete content in that workspace.</li>
-      <li><strong>With AI model providers, MCP servers and bots configured on a server.</strong> When an AI agent runs, the messages and files it uses are sent to the model provider configured for that server (such as OpenAI, Google Gemini or a configured Ollama server), under that provider's terms. Connected MCP servers receive what the agent passes to their tools. Bots added to a server can read the channels their permissions allow, and their developers control what happens to that data. See <a href="/agents/#data">Agents &amp; bots</a> for details.</li>
-      <li><strong>For legal reasons.</strong> When we believe in good faith that the law requires it, or to protect the safety, rights or property of our users, the public or Hasht LLC. Where permitted, we will notify you before disclosing your data.</li>
-      <li><strong>In a business transfer.</strong> If Hasht LLC is involved in a merger, acquisition or sale of assets, personal information may transfer as part of it, subject to this policy. We will notify you before that happens.</li>
+      <li data-i18n-html="privacy.copy.withYourOrganizationIfYouUse"><strong>With your organization.</strong> If you use a workspace run by an organization, its administrators may be able to access, export or delete content in that workspace.</li>
+      <li data-i18n-html="privacy.copy.withAiModelProvidersMcpServers"><strong>With AI model providers, MCP servers and bots configured on a server.</strong> When an AI agent runs, the messages and files it uses are sent to the model provider configured for that server (such as OpenAI, Google Gemini or a configured Ollama server), under that provider's terms. Connected MCP servers receive what the agent passes to their tools. Bots added to a server can read the channels their permissions allow, and their developers control what happens to that data. See <a href="/agents/#data">Agents &amp; bots</a> for details.</li>
+      <li data-i18n-html="privacy.copy.forLegalReasonsWhenWeBelieve"><strong>For legal reasons.</strong> When we believe in good faith that the law requires it, or to protect the safety, rights or property of our users, the public or Hasht LLC. Where permitted, we will notify you before disclosing your data.</li>
+      <li data-i18n-html="privacy.copy.inABusinessTransferIfHasht"><strong>In a business transfer.</strong> If Hasht LLC is involved in a merger, acquisition or sale of assets, personal information may transfer as part of it, subject to this policy. We will notify you before that happens.</li>
     </ul>
 
-    <h2 id="retention">8. How long we keep it</h2>
+    <h2 id="retention"><span data-i18n="privacy.copy.8HowLongWeKeepIt">8. How long we keep it</span></h2>
     <ul>
-      <li><strong>Messages and files</strong> are kept until you delete them, a server or channel admin deletes them, or your account is deleted. Workspaces on paid plans may set their own retention periods.</li>
-      <li><strong>Deleted messages and files</strong> disappear for everyone as soon as they're deleted. We keep the deleted content for up to 30 days so server admins and our team can review abuse reports, then erase it permanently. It's overwritten in our backups within 30 days after that, so it's fully gone within 60 days.</li>
-      <li><strong>Legal holds.</strong> We keep specific content longer only when the law requires it: for example, up to 180 days after a valid U.S. legal preservation request, or one year after we report child sexual abuse material to the National Center for Missing &amp; Exploited Children, as federal law requires.</li>
-      <li><strong>Website analytics data</strong> (Google Analytics, hasht.net only) is kept for up to 14 months, then deleted automatically.</li>
-      <li><strong>Server and security logs</strong> are kept for up to 90 days.</li>
-      <li><strong>Diagnostic reports</strong> are kept for up to 90 days.</li>
-      <li><strong>Billing records</strong> are kept for as long as tax and accounting law requires.</li>
-      <li><strong>Your birthday</strong> is kept with your account until you delete it. If you're too young to sign up, we don't create an account or keep the birthday you entered.</li>
+      <li data-i18n-html="privacy.copy.messagesAndFilesAreKeptUntil"><strong>Messages and files</strong> are kept until you delete them, a server or channel admin deletes them, or your account is deleted. Workspaces on paid plans may set their own retention periods.</li>
+      <li data-i18n-html="privacy.copy.deletedMessagesAndFilesDisappearFor"><strong>Deleted messages and files</strong> disappear for everyone as soon as they're deleted. We keep the deleted content for up to 30 days so server admins and our team can review abuse reports, then erase it permanently. It's overwritten in our backups within 30 days after that, so it's fully gone within 60 days.</li>
+      <li data-i18n-html="privacy.copy.legalHoldsWeKeepSpecificContent"><strong>Legal holds.</strong> We keep specific content longer only when the law requires it: for example, up to 180 days after a valid U.S. legal preservation request, or one year after we report child sexual abuse material to the National Center for Missing &amp; Exploited Children, as federal law requires.</li>
+      <li data-i18n-html="privacy.copy.websiteAnalyticsDataGoogleAnalyticsHasht"><strong>Website analytics data</strong> (Google Analytics, hasht.net only) is kept for up to 14 months, then deleted automatically.</li>
+      <li data-i18n-html="privacy.copy.serverAndSecurityLogsAreKept"><strong>Server and security logs</strong> are kept for up to 90 days.</li>
+      <li data-i18n-html="privacy.copy.diagnosticReportsAreKeptForUp"><strong>Diagnostic reports</strong> are kept for up to 90 days.</li>
+      <li data-i18n-html="privacy.copy.billingRecordsAreKeptForAs"><strong>Billing records</strong> are kept for as long as tax and accounting law requires.</li>
+      <li data-i18n-html="privacy.copy.yourBirthdayIsKeptWithYour"><strong>Your birthday</strong> is kept with your account until you delete it. If you're too young to sign up, we don't create an account or keep the birthday you entered.</li>
     </ul>
 
-    <h2 id="security">9. Security</h2>
-    <p>
+    <h2 id="security" data-i18n="privacy.copy.9Security">9. Security</h2>
+    <p data-i18n="privacy.copy.allTrafficBetweenTheAppsAnd">
       All traffic between the apps and Hasht Cloud is encrypted in transit with TLS, and call media is
       encrypted with DTLS-SRTP. Passwords are stored as salted hashes. Access to production systems is
       restricted to the people who need it to run the service.
     </p>
-    <p>
+    <p data-i18n-html="privacy.copy.noSystemIsPerfectlySecureIf">
       No system is perfectly secure. If we learn of a breach affecting your personal information, we
       will notify you and the relevant authorities as the law requires. To report a vulnerability,
       email <a href="mailto:privacy@hasht.net">privacy@hasht.net</a>.
     </p>
 
-    <h2 id="rights">10. Your choices and rights</h2>
-    <p>Wherever you live, you can:</p>
+    <h2 id="rights" data-i18n="privacy.copy.10YourChoicesAndRights">10. Your choices and rights</h2>
+    <p data-i18n="privacy.copy.whereverYouLiveYouCan">Wherever you live, you can:</p>
     <ul>
-      <li><strong>Access and export</strong> your account information and content;</li>
-      <li><strong>Correct</strong> your profile and account details in settings;</li>
-      <li><strong>Delete</strong> individual messages and files, or your whole account;</li>
-      <li><strong>Turn off</strong> notifications and revoke device permissions at any time;</li>
-      <li><strong>Object to or restrict</strong> certain processing, and withdraw consent you've given.</li>
+      <li data-i18n-html="privacy.copy.accessAndExportYourAccountInformation"><strong>Access and export</strong> your account information and content;</li>
+      <li data-i18n-html="privacy.copy.correctYourProfileAndAccountDetails"><strong>Correct</strong> your profile and account details in settings;</li>
+      <li data-i18n-html="privacy.copy.deleteIndividualMessagesAndFilesOr"><strong>Delete</strong> individual messages and files, or your whole account;</li>
+      <li data-i18n-html="privacy.copy.turnOffNotificationsAndRevokeDevice"><strong>Turn off</strong> notifications and revoke device permissions at any time;</li>
+      <li data-i18n-html="privacy.copy.objectToOrRestrictCertainProcessing"><strong>Object to or restrict</strong> certain processing, and withdraw consent you've given.</li>
     </ul>
-    <p>
+    <p data-i18n="privacy.copy.dependingOnWhereYouLiveFor">
       Depending on where you live (for example under the GDPR, UK GDPR or California's CCPA/CPRA), you
       may have further rights, including data portability and the right to complain to your local data
       protection authority. We don't sell or "share" personal information for cross-context behavioral
       advertising as those terms are defined under California law, and we won't discriminate against you
       for exercising your rights.
     </p>
-    <p>
+    <p data-i18n-html="privacy.copy.toMakeARequestEmailPrivacy">
       To make a request, email <a href="mailto:privacy@hasht.net">privacy@hasht.net</a> from the address
       on your account. We'll respond within 30 days. For content in an organization's workspace, we may
       refer you to that organization.
     </p>
 
-    <h2 id="delete-account">11. Deleting your account</h2>
-    <p>You can delete your Hasht Cloud account at any time:</p>
+    <h2 id="delete-account" data-i18n="privacy.copy.11DeletingYourAccount">11. Deleting your account</h2>
+    <p data-i18n="privacy.copy.youCanDeleteYourHashtCloud">You can delete your Hasht Cloud account at any time:</p>
     <ul>
-      <li><strong>In the app or on the web:</strong> open <em>Settings → Account → Delete account</em> and confirm.</li>
-      <li><strong>By email:</strong> write to <a href="mailto:privacy@hasht.net?subject=Delete%20my%20account">privacy@hasht.net</a> from the address on your account and ask us to delete it.</li>
+      <li data-i18n-html="privacy.copy.inTheAppOrOnThe"><strong>In the app or on the web:</strong> open <em>Settings → Account → Delete account</em> and confirm.</li>
+      <li data-i18n-html="privacy.copy.byEmailWriteToPrivacyHasht"><strong>By email:</strong> write to <a href="mailto:privacy@hasht.net?subject=Delete%20my%20account">privacy@hasht.net</a> from the address on your account and ask us to delete it.</li>
     </ul>
-    <p>
+    <p data-i18n-html="privacy.copy.deletingYourAccountRemovesYourProfile">
       Deleting your account removes your profile, push tokens, direct messages and files you uploaded.
       Like other deleted content, they're erased within 30 days and overwritten in backups within 30 days
       after that (see <a href="#retention">How long we keep it</a>). Messages you posted in shared channels
@@ -390,55 +411,57 @@
       keeping them. We keep billing records as required by law and may keep minimal records needed to
       prevent abuse (for example, of banned accounts).
     </p>
-    <p>
+    <p data-i18n="privacy.copy.uninstallingAnAppDoesNotDelete">
       Uninstalling an app does not delete your account.
     </p>
 
-    <h2 id="children">12. Children and age checks</h2>
-    <p>
+    <h2 id="children" data-i18n="privacy.copy.12ChildrenAndAgeChecks">12. Children and age checks</h2>
+    <p data-i18n="privacy.copy.hashtCloudIsNotDirectedAt">
       Hasht Cloud is not directed at children under 13, and you must be at least 13 years old (or the
       minimum age of digital consent in your country, if higher) to create an account. We don't knowingly
       collect personal information from children under that age.
     </p>
-    <p>
+    <p data-i18n="privacy.copy.toCheckThisWeAskFor">
       To check this, we ask for your date of birth when you sign up, and ask existing accounts that don't
       have one on file the next time they sign in. We use your birthday to work out your age, and we
       compare it against the latest time zone on Earth, so you can't sign up before your 13th birthday has
       begun everywhere. We don't ask for ID, photos or face scans.
     </p>
     <ul>
-      <li><strong>At sign-up</strong>, if your birthday shows you're under the minimum age, we don't create the account and we don't keep the birthday you entered.</li>
-      <li><strong>On an existing account</strong>, if the birthday entered shows the account holder is under the minimum age, we lock the account immediately, sign it out on every device, and don't save the birthday. We then delete the account's personal information as described in <a href="#delete-account">Deleting your account</a>.</li>
+      <li data-i18n-html="privacy.copy.atSignUpIfYourBirthday"><strong>At sign-up</strong>, if your birthday shows you're under the minimum age, we don't create the account and we don't keep the birthday you entered.</li>
+      <li data-i18n-html="privacy.copy.onAnExistingAccountIfThe"><strong>On an existing account</strong>, if the birthday entered shows the account holder is under the minimum age, we lock the account immediately, sign it out on every device, and don't save the birthday. We then delete the account's personal information as described in <a href="#delete-account">Deleting your account</a>.</li>
     </ul>
-    <p>
+    <p data-i18n-html="privacy.copy.ifYouBelieveAChildHas">
       If you believe a child has given us personal information, contact
       <a href="mailto:privacy@hasht.net">privacy@hasht.net</a> and we will delete it.
     </p>
 
-    <h2 id="transfers">13. International transfers</h2>
-    <p>
+    <h2 id="transfers" data-i18n="privacy.copy.13InternationalTransfers">13. International transfers</h2>
+    <p data-i18n="privacy.copy.weAndOurServiceProvidersMay">
       We and our service providers may process information in countries other than your own, including
       the United States. Where we transfer personal information out of the EEA, UK or Switzerland, we
       rely on appropriate safeguards such as the European Commission's Standard Contractual Clauses.
     </p>
 
-    <h2 id="changes">14. Changes to this policy</h2>
-    <p>
+    <h2 id="changes" data-i18n="privacy.copy.14ChangesToThisPolicy">14. Changes to this policy</h2>
+    <p data-i18n-html="privacy.copy.weLlUpdateThisPageWhen">
       We'll update this page when our practices change and revise the effective date above. If a change
       is significant, we'll notify you in the app or by email before it takes effect. Past versions are
       available in this site's public history on <a href="https://github.com/hasht-net">GitHub</a>.
     </p>
 
-    <h2 id="contact">15. Contact us</h2>
-    <p>
+    <h2 id="contact" data-i18n="privacy.copy.15ContactUs">15. Contact us</h2>
+    <p data-i18n-html="privacy.copy.questionsOrRequestsAboutPrivacyPrivacy">
       Questions or requests about privacy: <a href="mailto:privacy@hasht.net">privacy@hasht.net</a><br />
       General: <a href="mailto:hello@hasht.net">hello@hasht.net</a><br />
       By mail: Hasht LLC, 5900 Balcones Drive, Suite 100, Austin, TX 78731
     </p>
 
-    <footer>
-      © 2026 Hasht LLC · <a href="/">Home</a> · <a href="/terms/">Terms</a> · <a href="https://github.com/hasht-net">GitHub</a>
-    </footer>
   </main>
+
+  <footer class="legal-footer">
+    <span data-i18n="common.copyright">© 2026 Hasht LLC.</span>
+    <nav aria-label="Footer" data-i18n-attr="aria-label:common.footerNav"><a href="/" data-i18n="common.home">Home</a> · <a href="/terms/" data-i18n="common.terms">Terms</a> · <a href="https://github.com/hasht-net" data-i18n="common.github">GitHub</a></nav>
+  </footer>
 </body>
 </html>
